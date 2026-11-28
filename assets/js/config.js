@@ -11,6 +11,11 @@ export const APP = {
   /** Bump when shipping breaking offline-shape changes (invalidates IndexedDB). */
   schemaVersion: 1,
   storageBucket: 'festival-media',
+  /** Official Colours feed, mirrored into the repo by a scheduled GitHub Action. */
+  officialEventsApi:
+    'https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027',
+  officialEventsSite: 'https://colours.adityauniversity.in/events',
+  officialEventsFile: 'assets/data/official-events.json',
   /** Optional CDN for @supabase/supabase-js, used by the admin dashboard only. */
   supabaseJsUrl:
     'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/+esm',

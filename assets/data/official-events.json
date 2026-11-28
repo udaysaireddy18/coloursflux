@@ -1,0 +1,1707 @@
+{
+  "fetchedAt": "2026-11-28T13:50:02.159Z",
+  "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
+  "data": [
+    {
+      "_id": "6b091659f97581d382878cf6",
+      "slug": "dance-non-classical-solo",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647753",
+      "categoryName": "Culturals Events",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Dance(Western/folk/HipHop )Solo",
+      "description": "<p data-pm-slice=\"1 1 []\">Get ready to groove, express yourself, and set the stage on fire! The Non-Classical Dance Competition offers an exciting platform for participants to showcase their creativity, energy, rhythm, and dancing talent through various dance styles.</p><p>From energetic freestyle to contemporary, hip-hop, Bollywood, and western dance, bring your unique moves and electrifying performances to the stage.</p>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "VISWESWARAYA BHAVAN - SEMINAR HALL",
+        "address": "VISWESWARAYA BHAVAN - SEMINAR HALL",
+        "link": "",
+        "venueType": "Indoor",
+        "building": "6a9162c6e149b8fc25f1a9f9",
+        "floor": "6a717ad8bad3214145097b7d",
+        "ground": null,
+        "roomNo": ""
+      },
+      "participation": {
+        "type": "SINGLE",
+        "minTeamSize": 1,
+        "maxTeamSize": 1
+      },
+      "fee": {
+        "amount": 30000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2026-01-07T04:30:00.000Z",
+        "toDate": "2026-01-08T10:30:00.000Z",
+        "regDeadline": "2026-01-08T10:30:00.000Z",
+        "startTime": "10:00",
+        "endTime": "16:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "DR. NALADI RAM BABU",
+            "empId": "5225",
+            "phone": "8500664941",
+            "email": "naladirambabu@adityauniversity.in",
+            "designation": "Asst. Professor",
+            "department": ""
+          },
+          {
+            "name": "ABDUL ARIF",
+            "empId": "3590",
+            "phone": "7036358658",
+            "email": "arif309mech@gmail.com",
+            "designation": "Assistant Professor",
+            "department": ""
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1795861252927-426e1f2d-Colours_Youth_Festival__Solo_Dance_Show.png",
+        "key": "1795861252927-426e1f2d-Colours_Youth_Festival__Solo_Dance_Show.png"
+      },
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-11-27T05:34:17.240Z"
+    },
+    {
+      "_id": "6afa921bb89566e95c2e590b",
+      "slug": "running",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647754",
+      "categoryName": "Sports & Games",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Running",
+      "description": "100 Mts (Men) Running",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "rule 1"
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "INCUBATION CENTRE - FOURTH FLOOR - Room: 101",
+        "address": "INCUBATION CENTRE - FOURTH FLOOR - Room: 101",
+        "link": "",
+        "venueType": "Indoor",
+        "building": "6a92650624e42c26fe3c0e27",
+        "floor": "6a927fd5e5ada1d6486c58f8",
+        "ground": null,
+        "roomNo": "101"
+      },
+      "participation": {
+        "type": "SINGLE",
+        "minTeamSize": 1,
+        "maxTeamSize": 1
+      },
+      "fee": {
+        "amount": 20000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-07T02:30:00.000Z",
+        "toDate": "2027-01-09T11:30:00.000Z",
+        "regDeadline": "2027-01-09T11:30:00.000Z",
+        "startTime": "08:00",
+        "endTime": "17:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "empId": "2842",
+            "name": "DR. NEMUKURI RAVI",
+            "designation": "Hod",
+            "department": "PHYSICAL EDUCATION",
+            "phone": "9912393905",
+            "email": "2842@adityauniversity.in"
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1794806273886-f4dfd900-University_Campus_Running_Event.png",
+        "key": "1794806273886-f4dfd900-University_Campus_Running_Event.png"
+      },
+      "capacity": 100,
+      "registrationCount": 1,
+      "status": "PUBLISHED",
+      "createdAt": "2026-11-16T05:18:19.408Z"
+    },
+    {
+      "_id": "6b0664bc461094d392bf6568",
+      "slug": "spot-photography",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647755",
+      "categoryName": "Creo Events",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Spot Photography",
+      "description": "<span lang=\"EN-US\" style=\"font-size:11.0pt;font-family:\n&quot;Calibri&quot;,&quot;sans-serif&quot;;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:\nCalibri;mso-fareast-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;\nmso-bidi-font-family:&quot;Times New Roman&quot;;mso-bidi-theme-font:minor-bidi;\nmso-ansi-language:EN-US;mso-fareast-language:EN-US;mso-bidi-language:AR-SA\">Spot\nphotography refers to a style or technique of photography that focuses on\ncapturing specific subjects or moments with precision and clarity. It\nemphasizes isolating a subject from its surroundings, often using techniques\nlike Selective Focus: Highlighting a particular object while blurring the\nbackground (shallow depth of field). Spot Lighting: Using focused light to draw\nattention to the subject, creating dramatic contrast. Composition: Carefully\nframing the subject to make it the central point of interest in the image. Spot\nphotography can be used to tell a story, emphasize details, or evoke strong\nemotions by concentrating on a single subject, object, or scene in a larger\ncontext. Come and show case your photography talent and win exciting prizes in colours\n2027.</span>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "The team size can be of minimum 1 to maximum 2 participant(s).",
+        "Participant(s) must be of age 18+.",
+        "Teams should bring their own camera (e.g., DSLR, digital camera, or smartphone etc.) and accessories (e.g., tripods, flashes, or drones etc.).",
+        "The photos need to be original work and align with the contest’s intended theme that will be revealed only at the start of the event.",
+        "Participants may be given a set amount of time (e.g., 1 hour, 3 hours) to complete their submissions.",
+        "Photographers need to capture designated subjects or scenes within the Aditya University, Surampalem campus only.",
+        "Submissions must be digital images (JPEG, TIFF, PNG, etc.).",
+        "Each team should submit two photos, a geo-tagged photo and a non geo-tagged one.",
+        "The digital photos need to be submitted physically to the event coordinators only.",
+        "Images need to be of high-definition resolution.",
+        "The image should be unaltered, editing and digital enhancements are not allowed.",
+        "Photos need to be submitted without watermarks or logos.",
+        "By entering the event, photographers may consent to have their photos used in promotional materials.",
+        "Submitted photos are often judged by a panel of expert judges based on composition, creativity, originality in relation to the theme.",
+        "Organizers may disqualify entries for not following rules, including inappropriate content (e.g., offensive material).",
+        "Participants should respect other photographers, event organizers, and people in the environment. Disruptive behavior may lead to disqualification.",
+        "Safety should be a priority, especially when taking photos in crowded or potentially dangerous environments."
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "RATAN TATA BHAVAN - SECOND FLOOR - Room: 210",
+        "address": "RATAN TATA BHAVAN - SECOND FLOOR - Room: 210",
+        "link": "",
+        "venueType": "Indoor",
+        "building": "6a7177ecbad3214145097b74",
+        "floor": "6a717ab0bad3214145097b7b",
+        "ground": null,
+        "roomNo": "210"
+      },
+      "participation": {
+        "type": "TEAM",
+        "minTeamSize": 1,
+        "maxTeamSize": 2
+      },
+      "fee": {
+        "amount": 30000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-07T04:00:00.000Z",
+        "toDate": "2027-01-07T11:00:00.000Z",
+        "regDeadline": "2027-01-07T11:00:00.000Z",
+        "startTime": "09:30",
+        "endTime": "16:30"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "BLESSON JABEZ DORSEE B",
+            "empId": "6698",
+            "phone": "9498813160",
+            "email": "jabezsrinivasab@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "6a2d21c680eaed50f356d3a5"
+          },
+          {
+            "name": "DASARI NAGASEN",
+            "empId": "4390",
+            "phone": "9000818073",
+            "email": "nagasenpharma@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "6a23f57eb547202ffc189d47"
+          },
+          {
+            "name": "DR. SANTHOSHKUMAR R",
+            "empId": "6016",
+            "phone": "9092551311",
+            "email": "santhoshsrinivasar@gmail.com",
+            "designation": "Asst. Professor Of Physics",
+            "department": "6a8573e488bbb42c76f206cb"
+          }
+        ],
+        "student": []
+      },
+      "banner": null,
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-11-25T04:31:56.396Z"
+    },
+    {
+      "_id": "6b067704461094d392bf677b",
+      "slug": "sahityam",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647755",
+      "categoryName": "Creo Events",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Sahityam",
+      "description": "<p class=\"MsoNormal\" style=\"margin-bottom:0cm;margin-bottom:.0001pt;text-align:\njustify;line-height:normal\"><span style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,&quot;serif&quot;;\nmso-fareast-font-family:&quot;Times New Roman&quot;;color:black;mso-fareast-language:\nEN-IN\">\"Sahityam\" is a Sanskrit word that broadly translates to\n\"literature\" in English. It refers to any form of written or oral\nexpression that has literary, cultural, or artistic value. It encompasses a\nwide range of genres, including poetry, prose, drama, essays, and epics.<br>\n<br>\nIn Indian tradition, sahityam is often associated with works that convey\nbeauty, truth, and emotions while adhering to linguistic and aesthetic\nprinciples. It is an integral part of Indian culture, showcasing the richness\nof languages like Sanskrit, Hindi, Tamil, Telugu, and many others.<br>\n<br>\nAs a part of Colours Youth Cultural fest 2027 held at Aditya University, We invite\ninterested candidates who can express their talent in sahityam in Telugu/Hindi.<o:p></o:p></span></p>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "There will be 3 categories in sahityam event: Stories, Poems, and Cartoons.",
+        "Your literature must be either in Telugu or Hindi.",
+        "A participant cannot send more than 1 entry in each category.",
+        "Your literature should be close to nativity of either Telugu/Hindi.",
+        "Stories must not exceed 1000 words, poems must not exceed 500 words.",
+        "Stories /Poems/ Cartoons that you present must not have printed elsewhere.",
+        "Poems/Stories/ Cartoons must be of your own.",
+        "Submissions should be hand written and in PDF format only."
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "RATAN TATA BHAVAN - SECOND FLOOR - Room: 212",
+        "address": "RATAN TATA BHAVAN - SECOND FLOOR - Room: 212",
+        "link": "",
+        "venueType": "Indoor",
+        "building": "6a7177ecbad3214145097b74",
+        "floor": "6a717ab0bad3214145097b7b",
+        "ground": null,
+        "roomNo": "212"
+      },
+      "participation": {
+        "type": "SINGLE",
+        "minTeamSize": 1,
+        "maxTeamSize": 1
+      },
+      "fee": {
+        "amount": 10000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-07T04:00:00.000Z",
+        "toDate": "2027-01-07T11:00:00.000Z",
+        "regDeadline": "2027-01-07T11:00:00.000Z",
+        "startTime": "09:30",
+        "endTime": "16:30"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "MARISETTI SRI DURGA",
+            "empId": "6010",
+            "phone": "8309536263",
+            "email": "sridurga815@gmail.com",
+            "designation": "Assistant Professor",
+            "department": "6a85765b88bbb42c76f206cc"
+          },
+          {
+            "name": "VANGALA V SRIMANNARAYANA",
+            "empId": "3620",
+            "phone": "9000966106",
+            "email": "srimannarayana.94@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "6a264f796316f193692d78b1"
+          }
+        ],
+        "student": []
+      },
+      "banner": null,
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-11-25T05:49:56.550Z"
+    },
+    {
+      "_id": "6b06796c461094d392bf67af",
+      "slug": "mehandi",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647755",
+      "categoryName": "Creo Events",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Mehandi",
+      "description": "<p class=\"MsoNormal\" style=\"margin-bottom:0cm;margin-bottom:.0001pt;text-align:\njustify;line-height:normal\"><span style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,&quot;serif&quot;;\nmso-fareast-font-family:&quot;Times New Roman&quot;;color:black;mso-fareast-language:\nEN-IN\">A Mehandi competition is an exciting and creative event where\nparticipants compete to create the most intricate, beautiful, and unique henna\ndesigns. This competition highlights the art of henna and bring out the\nparticipants' skill, creativity, and artistry.<o:p></o:p></span></p>\n\n<span style=\"font-size:12.0pt;line-height:107%;font-family:&quot;Times New Roman&quot;,&quot;serif&quot;;\nmso-fareast-font-family:&quot;Times New Roman&quot;;color:black;mso-ansi-language:EN-IN;\nmso-fareast-language:EN-IN;mso-bidi-language:AR-SA\"><br>\nGet ready to showcase your creativity and skills at the Mehandi Competition\nduring our exciting National level Youth Cultural Fest COLOURS 2027. This event\ncelebrates the timeless art of henna, where participants compete to create\nstunning, intricate designs in a lively and energetic atmosphere.</span>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "Participation should be Solo",
+        "Participants can apply Mehandi on their own hand or any other person’s hand, Participant should bring other person.",
+        "Mehandi design should be creative and unique.",
+        "Participants must start with a blank canvas (clean hands).",
+        "Mehandi design should be portrayed on one hand till elbow.",
+        "Mehandi design must cover one hand and also must be covering both side of palm.",
+        "The participants need to bring their own materials (Mehandi cones & other materials).",
+        "Time duration to complete the Mehandi will be one hour. No extra time will be provided.",
+        "Judging will be based on overall appearance, creativity and design."
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "RAMANUJAN BHAVAN - FIRST FLOOR - Room: 111",
+        "address": "RAMANUJAN BHAVAN - FIRST FLOOR - Room: 111",
+        "link": "",
+        "venueType": "Indoor",
+        "building": "6a8fce698883cdf968eba4ff",
+        "floor": "6a717aa5bad3214145097b7a",
+        "ground": null,
+        "roomNo": "111"
+      },
+      "participation": {
+        "type": "SINGLE",
+        "minTeamSize": 1,
+        "maxTeamSize": 1
+      },
+      "fee": {
+        "amount": 20000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-07T04:00:00.000Z",
+        "toDate": "2027-01-07T11:00:00.000Z",
+        "regDeadline": "2027-01-07T11:00:00.000Z",
+        "startTime": "09:30",
+        "endTime": "16:30"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "KROVVIDI  S B AMBIKA",
+            "empId": "2720",
+            "phone": "9542364482",
+            "email": "ksbambika@gmail.com",
+            "designation": "Assistant Professor",
+            "department": "6a85765b88bbb42c76f206cc"
+          },
+          {
+            "name": "P NAGA SESHA LAKSHMI",
+            "empId": "1727",
+            "phone": "9640381333",
+            "email": "lakshmipokanati@gmail.com",
+            "designation": "Assistant Professor",
+            "department": "6a85766a88bbb42c76f206cd"
+          },
+          {
+            "name": "JUVVALA SAILAJA",
+            "empId": "5070",
+            "phone": "8341485222",
+            "email": "sailaja.juvvala@acet.ac.in",
+            "designation": "Assistant Professor",
+            "department": "6a8576c288bbb42c76f206cf"
+          },
+          {
+            "name": "AANCHAL SAKARKAR",
+            "empId": "5910",
+            "phone": "6264329700",
+            "email": "sakarkarsrinivasasakarkar@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "6a2d21c680eaed50f356d3a5"
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1795771899906-c32ff6f6-artist-applying-intricate-traditional-henna-mehndi-design-on-a-brides-hand-during-a-wedding-ceremony-photo.jpg",
+        "key": "1795771899906-c32ff6f6-artist-applying-intricate-traditional-henna-mehndi-design-on-a-brides-hand-during-a-wedding-ceremony-photo.jpg"
+      },
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-11-25T06:00:12.772Z"
+    },
+    {
+      "_id": "6b067be4461094d392bf67d0",
+      "slug": "fashion-show",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647755",
+      "categoryName": "Creo Events",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Fashion Show",
+      "description": "<span style=\"font-size:12.0pt;line-height:107%;\nfont-family:&quot;Times New Roman&quot;,&quot;serif&quot;;mso-fareast-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-ansi-language:EN-IN;mso-fareast-language:EN-IN;mso-bidi-language:\nAR-SA\">Fashion show competitions are a vibrant highlight of college cultural\nfestivals, blending creativity, cultural expression, and collaboration. They\noffer students a platform to showcase their individuality and explore themes\nsuch as tradition, modernity, sustainability, or social issues, fostering\ninnovation and awareness. These events bring together students of varied\ncultures, promoting teamwork, leadership, and cross-disciplinary collaboration.\nBeyond entertainment, they serve as a stage for aspiring students to gain\nrecognition, develop confidence. By captivating audiences with striking\ncostumes, creative themes, and dynamic performances, fashion shows add to the\nfestive spirit and celebrate cultural diversity. Ultimately, they are more than\njust a display of glamour; they embody creativity, art, and cultural identity,\nenriching the overall college experience for everyone involved.</span>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "Participation should be Solo.",
+        "Participants should adhere to the Theme – Traditional, Retro, Indo western, Professional attires.",
+        "The attires should be relevant and the costumes to be aligned according to the theme.",
+        "Participant should carry their own costumes, makeup kit and should make their own arrangements for other necessary details.",
+        "Time limit – 5 to 10 minutes.",
+        "Green room will be provided at the venue for costume change.",
+        "Every participant should maintain decency and avoid vulgarity.",
+        "No political, religious, or offensive symbols should be used in any form.",
+        "Outfits must be of complete covering of body with good appearance, no sheer exposure is entertained.",
+        "If any disparities participant will be expelled from participation.",
+        "Criteria for judging will be based on costume, theme, makeup and walking distance."
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "SCHOOL OF PHARMACY - SEMINAR HALL - Room: 19",
+        "address": "SCHOOL OF PHARMACY - SEMINAR HALL - Room: 19",
+        "link": "",
+        "venueType": "Indoor",
+        "building": "6a91236824e42c26fe382b52",
+        "floor": "6a717ad8bad3214145097b7d",
+        "ground": null,
+        "roomNo": "19"
+      },
+      "participation": {
+        "type": "SINGLE",
+        "minTeamSize": 1,
+        "maxTeamSize": 1
+      },
+      "fee": {
+        "amount": 20000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-07T04:00:00.000Z",
+        "toDate": "2027-01-08T11:00:00.000Z",
+        "regDeadline": "2027-01-08T11:00:00.000Z",
+        "startTime": "09:30",
+        "endTime": "16:30"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "DR. JILLELLA M KANTHI THILAKA",
+            "empId": "4000",
+            "phone": "9490480262",
+            "email": "mkanthithilakaj@adityauniversity.in",
+            "designation": "Asst. Professor Of English",
+            "department": "6a8573a388bbb42c76f206ca"
+          },
+          {
+            "name": "MALAVIKA SHIBU",
+            "empId": "6836",
+            "phone": "8078243070",
+            "email": "shibusrinivasashibu@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "6a2d21c680eaed50f356d3a5"
+          },
+          {
+            "name": "VIROTULA SANTHI SWAROOPA",
+            "empId": "2066",
+            "phone": "9059839082",
+            "email": "santhisrinivasaswaroopa@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "6a23f57eb547202ffc189d47"
+          },
+          {
+            "name": "MOHAMMAD SABIHA",
+            "empId": "7076",
+            "phone": "7396788272",
+            "email": "",
+            "designation": "Asst. Professor",
+            "department": "6a606789279a06cbbc35491c"
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1795772151638-d53f7d24-image_23308fae.jpg",
+        "key": "1795772151638-d53f7d24-image_23308fae.jpg"
+      },
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-11-25T06:10:44.246Z"
+    },
+    {
+      "_id": "6ad1a60d22da32557b05fdcc",
+      "slug": "singing--solo",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647753",
+      "categoryName": "Culturals Events",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Singing (Solo)",
+      "description": "A singing event is a gathering or performance centered around vocal music, where individuals showcase their singing talents.\n",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "Choice of song is open to the participants but the song should not have any slangs or derogatory language.",
+        "On-the-spot entries will not be entertained unless stated otherwise by the organizers.",
+        "Each participant will be allotted a maximum of 3-4 minutes for their performance and they need to bring tracks for the song.",
+        "Participants will be judged based on the song selection, voice quality, clarity, rhythm."
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 201",
+        "address": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 201",
+        "link": "",
+        "venueType": "Indoor",
+        "building": "6a8fce698883cdf968eba4ff",
+        "floor": "6a717ad8bad3214145097b7d",
+        "ground": null,
+        "roomNo": "201"
+      },
+      "participation": {
+        "type": "SINGLE",
+        "minTeamSize": 1,
+        "maxTeamSize": 1
+      },
+      "fee": {
+        "amount": 30000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-07T04:30:00.000Z",
+        "toDate": "2027-01-09T10:30:00.000Z",
+        "regDeadline": "2027-01-09T10:30:00.000Z",
+        "startTime": "10:00",
+        "endTime": "16:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "empId": "5225",
+            "name": "DR. NALADI RAM BABU",
+            "designation": "Asst. Professor",
+            "department": "",
+            "phone": "8500664941",
+            "email": "naladirambabu@adityauniversity.in"
+          },
+          {
+            "empId": "3590",
+            "name": "ABDUL ARIF",
+            "designation": "Assistant Professor",
+            "department": "",
+            "phone": "7036358658",
+            "email": "arif309mech@gmail.com"
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1795861782029-1c28264a-Colours_Youth_Festival__Solo_Singing.png",
+        "key": "1795861782029-1c28264a-Colours_Youth_Festival__Solo_Singing.png"
+      },
+      "capacity": 100,
+      "registrationCount": 4,
+      "status": "PUBLISHED",
+      "createdAt": "2026-10-16T04:20:29.180Z"
+    },
+    {
+      "_id": "6ad1c00ec25496c92d510a29",
+      "slug": "instrumental--group",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647753",
+      "categoryName": "Culturals Events",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Instrumental (Group)",
+      "description": "<p>Unleash your passion for music and let the stage be your canvas at the Rock Band Competition. Get ready to witness a mesmerizing blend of musical talent as students showcase their skills in Rock Band Performances. From soulful melodies to adrenaline-pumping rock anthems, this event promises to captivate every music lover in the audience. Experience the raw energy and unmatched synergy of student bands as they set the stage ablaze with 30-minute performances filled with dynamic rhythms and electrifying vibes.</p>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "Each performance is limited to 30 minutes, including setup and sound check.",
+        "Each band must consist of 4-10 members.",
+        "Participants must bring their own instruments, accessories, and required gear.",
+        "Power sockets, microphones, amplifiers, and a basic sound setup will be provided.",
+        "Participants must ensure their instruments are compatible with the provided setup.",
+        "Performances must be instrumental only—no vocals are allowed.",
+        "Any genre (classical, western, fusion, etc.) is allowed.",
+        "Participants can perform original compositions or cover existing music.",
+        "Participants must report to the venue 30 minutes before their scheduled time slot.",
+        "All participants are expected to maintain discipline and adhere to the organizer's instructions.",
+        "All equipment must be safely installed. Any issues with power or sound setup must be reported to the organizing team.",
+        "Participants are encouraged to bring backup gear to avoid delays.",
+        "Participants are responsible for their belongings. The organizers and the college are not liable for any loss or damage to personal items.",
+        "Exceeding the time limit, inappropriate behavior, or causing damage to the venue/equipment may result in disqualification."
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 011",
+        "address": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 011",
+        "link": "",
+        "venueType": "Indoor",
+        "building": "6a8fce698883cdf968eba4ff",
+        "floor": "6a717ad8bad3214145097b7d",
+        "ground": null,
+        "roomNo": "011"
+      },
+      "participation": {
+        "type": "TEAM",
+        "minTeamSize": 3,
+        "maxTeamSize": 15
+      },
+      "fee": {
+        "amount": 100000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-07T04:30:00.000Z",
+        "toDate": "2027-01-07T10:30:00.000Z",
+        "regDeadline": "2027-01-07T10:30:00.000Z",
+        "startTime": "10:00",
+        "endTime": "16:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "empId": "5225",
+            "name": "DR. NALADI RAM BABU",
+            "designation": "Asst. Professor",
+            "department": "",
+            "phone": "8500664941",
+            "email": "naladirambabu@adityauniversity.in"
+          },
+          {
+            "empId": "3590",
+            "name": "ABDUL ARIF",
+            "designation": "Assistant Professor",
+            "department": "",
+            "phone": "7036358658",
+            "email": "arif309mech@gmail.com"
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1795860549798-421d0817-Colours_Youth_Festival__Instrumental_Group.png",
+        "key": "1795860549798-421d0817-Colours_Youth_Festival__Instrumental_Group.png"
+      },
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-10-16T06:11:26.665Z"
+    },
+    {
+      "_id": "6af80140f23efdc17e9a3097",
+      "slug": "skit---drama",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647753",
+      "categoryName": "Culturals Events",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Skit or Drama",
+      "description": "<p data-pm-slice=\"1 1 []\">Lights, camera, action! The Skit / Drama Competition provides a creative platform for participants to showcase their acting skills, storytelling abilities, and stage presence. Bring your ideas to life through powerful performances, meaningful dialogues, humour, emotions, and thought-provoking stories.&nbsp;<span style=\"font-family: inherit; letter-spacing: -0.01em;\">Whether it's comedy, social awareness, mythology, or a creative storyline, captivate the audience and leave a lasting impression!</span></p>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "rule1"
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "Cotton Bhavan - SEMINAR HALL - Room: 501",
+        "address": "Cotton Bhavan - SEMINAR HALL - Room: 501",
+        "link": "",
+        "venueType": "Indoor",
+        "building": "6b091261f97581d382878ca3",
+        "floor": "6a717ad8bad3214145097b7d",
+        "ground": null,
+        "roomNo": "501"
+      },
+      "participation": {
+        "type": "TEAM",
+        "minTeamSize": 3,
+        "maxTeamSize": 15
+      },
+      "fee": {
+        "amount": 100000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-07T04:30:00.000Z",
+        "toDate": "2027-01-07T10:30:00.000Z",
+        "regDeadline": "2027-01-07T10:30:00.000Z",
+        "startTime": "10:00",
+        "endTime": "16:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "empId": "5225",
+            "name": "DR. NALADI RAM BABU",
+            "designation": "Asst. Professor",
+            "department": "",
+            "phone": "8500664941",
+            "email": "naladirambabu@adityauniversity.in"
+          },
+          {
+            "empId": "3590",
+            "name": "ABDUL ARIF",
+            "designation": "Assistant Professor",
+            "department": "",
+            "phone": "7036358658",
+            "email": "arif309mech@gmail.com"
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1795861928752-188772eb-Spotlight_Stories__Youth_Drama_Festival.png",
+        "key": "1795861928752-188772eb-Spotlight_Stories__Youth_Drama_Festival.png"
+      },
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-11-14T06:35:44.205Z"
+    },
+    {
+      "_id": "6b091493f97581d382878cd1",
+      "slug": "dance-classical-solo",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647753",
+      "categoryName": "Culturals Events",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Dance(Classical-solo)",
+      "description": "<p data-pm-slice=\"1 1 []\">Showcase your talent, grace, and passion for Indian classical dance! The Classical Dance Competition provides a vibrant platform for participants to express their artistic skills through traditional movements, rhythmic footwork, expressive gestures, and captivating performances.</p>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "RATAN TATA BHAVAN - SEMINAR HALL",
+        "address": "RATAN TATA BHAVAN - SEMINAR HALL",
+        "link": "",
+        "venueType": "Indoor",
+        "building": "6a7177ecbad3214145097b74",
+        "floor": "6a717ad8bad3214145097b7d",
+        "ground": null,
+        "roomNo": ""
+      },
+      "participation": {
+        "type": "SINGLE",
+        "minTeamSize": 1,
+        "maxTeamSize": 1
+      },
+      "fee": {
+        "amount": 30000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-07T04:30:00.000Z",
+        "toDate": "2027-01-07T10:30:00.000Z",
+        "regDeadline": "2027-01-07T10:30:00.000Z",
+        "startTime": "10:00",
+        "endTime": "16:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "DR. NALADI RAM BABU",
+            "empId": "5225",
+            "phone": "8500664941",
+            "email": "naladirambabu@adityauniversity.in",
+            "designation": "Asst. Professor",
+            "department": ""
+          },
+          {
+            "name": "ABDUL ARIF",
+            "empId": "3590",
+            "phone": "7036358658",
+            "email": "arif309mech@gmail.com",
+            "designation": "Assistant Professor",
+            "department": ""
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1795862255824-7dae10d9-Vibrant_Classical_Dance_Solo_Festival_Poster.png",
+        "key": "1795862255824-7dae10d9-Vibrant_Classical_Dance_Solo_Festival_Poster.png"
+      },
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-11-27T05:26:43.148Z"
+    },
+    {
+      "_id": "6b091526f97581d382878ce2",
+      "slug": "dance-classical-group",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647753",
+      "categoryName": "Culturals Events",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Dance(Classical-Group)",
+      "description": "<p data-pm-slice=\"1 1 []\">Showcase your talent, grace, and passion for Indian classical dance! The Classical Dance Competition provides a vibrant platform for participants to express their artistic skills through traditional movements, rhythmic footwork, expressive gestures, and captivating performances.</p>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "RATAN TATA BHAVAN - SEMINAR HALL",
+        "address": "RATAN TATA BHAVAN - SEMINAR HALL",
+        "link": "",
+        "venueType": "Indoor",
+        "building": "6a7177ecbad3214145097b74",
+        "floor": "6a717ad8bad3214145097b7d",
+        "ground": null,
+        "roomNo": ""
+      },
+      "participation": {
+        "type": "TEAM",
+        "minTeamSize": 3,
+        "maxTeamSize": 15
+      },
+      "fee": {
+        "amount": 100000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-07T04:30:00.000Z",
+        "toDate": "2027-01-07T10:30:00.000Z",
+        "regDeadline": "2027-01-07T10:30:00.000Z",
+        "startTime": "10:00",
+        "endTime": "16:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "DR. NALADI RAM BABU",
+            "empId": "5225",
+            "phone": "8500664941",
+            "email": "naladirambabu@adityauniversity.in",
+            "designation": "Asst. Professor",
+            "department": ""
+          },
+          {
+            "name": "ABDUL ARIF",
+            "empId": "3590",
+            "phone": "7036358658",
+            "email": "arif309mech@gmail.com",
+            "designation": "Assistant Professor",
+            "department": ""
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1795861076979-e4143689-Classical_Dance_Group_at_Youth_Festival.png",
+        "key": "1795861076979-e4143689-Classical_Dance_Group_at_Youth_Festival.png"
+      },
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-11-27T05:29:10.791Z"
+    },
+    {
+      "_id": "6b0a9ac459b7959a8ac5c3a5",
+      "slug": "dance-western-folk-hiphop--group",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647753",
+      "categoryName": "Culturals Events",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Dance(Western/folk/HipHop) Group",
+      "description": "<p data-pm-slice=\"1 1 []\">Get ready to groove, express yourself, and set the stage on fire! The Non-Classical Dance Competition offers an exciting platform for participants to showcase their creativity, energy, rhythm, and dancing talent through various dance styles.</p><p>From energetic freestyle to contemporary, hip-hop, Bollywood, and western dance, bring your unique moves and electrifying performances to the stage.</p>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "VISWESWARAYA BHAVAN - SEMINAR HALL - Room: 011",
+        "address": "VISWESWARAYA BHAVAN - SEMINAR HALL - Room: 011",
+        "link": "",
+        "venueType": "Indoor",
+        "building": "6a9162c6e149b8fc25f1a9f9",
+        "floor": "6a717ad8bad3214145097b7d",
+        "ground": null,
+        "roomNo": "011"
+      },
+      "participation": {
+        "type": "TEAM",
+        "minTeamSize": 3,
+        "maxTeamSize": 15
+      },
+      "fee": {
+        "amount": 100000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-07T04:30:00.000Z",
+        "toDate": "2027-01-08T10:30:00.000Z",
+        "regDeadline": "2027-01-08T10:30:00.000Z",
+        "startTime": "10:00",
+        "endTime": "16:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "DR. NALADI RAM BABU",
+            "empId": "5225",
+            "phone": "8500664941",
+            "email": "naladirambabu@adityauniversity.in",
+            "designation": "Asst. Professor",
+            "department": ""
+          },
+          {
+            "name": "ABDUL ARIF",
+            "empId": "3590",
+            "phone": "7036358658",
+            "email": "arif309mech@gmail.com",
+            "designation": "Assistant Professor",
+            "department": ""
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1795862341823-13ad3479-Colours_Youth_Festival_Dance_Crew.png",
+        "key": "1795862341823-13ad3479-Colours_Youth_Festival_Dance_Crew.png"
+      },
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-11-28T09:11:32.858Z"
+    },
+    {
+      "_id": "6ad1bdaac25496c92d510a22",
+      "slug": "instrumental--solo",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647753",
+      "categoryName": "Culturals Events",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Instrumental (Solo)",
+      "description": "Unleash your passion for music and let the stage be your canvas at the Instrumental Competition. Get ready to witness a mesmerizing blend of musical talent as students showcase their skills in Solo Instrumental Performances. From soulful melodies to adrenaline-pumping rock anthems, this event promises to captivate every music lover in the audience.",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "Each performance is limited to 5-7 minutes, including setup and sound check.",
+        "Participants must bring their own instruments, accessories, and required gear.",
+        "Power sockets, microphones, amplifiers, and a basic sound setup will be provided.",
+        "Participants must ensure their instruments are compatible with the provided setup.",
+        "Performances must be instrumental only—no vocals are allowed.",
+        "Any genre (classical, western, fusion, etc.) is allowed.",
+        "Participants can perform original compositions or cover existing music.",
+        "Participants must report to the venue 30 minutes before their scheduled time slot.",
+        "All participants are expected to maintain discipline and adhere to the organizer's instructions.",
+        "All equipment must be safely installed. Any issues with power or sound setup must be reported to the organizing team.",
+        "Participants are encouraged to bring backup gear to avoid delays.",
+        "Participants are responsible for their belongings. The organizers and the college are not liable for any loss or damage to personal items.",
+        "Exceeding the time limit, inappropriate behavior, or causing damage to the venue/equipment may result in disqualification."
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 100",
+        "address": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 100",
+        "link": "",
+        "venueType": "Indoor",
+        "building": "6a8fce698883cdf968eba4ff",
+        "floor": "6a717ad8bad3214145097b7d",
+        "ground": null,
+        "roomNo": "100"
+      },
+      "participation": {
+        "type": "SINGLE",
+        "minTeamSize": 1,
+        "maxTeamSize": 1
+      },
+      "fee": {
+        "amount": 30000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-08T03:30:00.000Z",
+        "toDate": "2027-01-08T11:00:00.000Z",
+        "regDeadline": "2027-01-08T11:00:00.000Z",
+        "startTime": "09:00",
+        "endTime": "16:30"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "ABDUL ARIF",
+            "empId": "3590",
+            "phone": "7036358658",
+            "email": "arif309mech@gmail.com",
+            "designation": "Assistant Professor",
+            "department": "6a8576c288bbb42c76f206cf"
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1795863521124-e76f6e6a-Instrumental_Solo__Colours_Youth_Festival.png",
+        "key": "1795863521124-e76f6e6a-Instrumental_Solo__Colours_Youth_Festival.png"
+      },
+      "capacity": 100,
+      "registrationCount": 2,
+      "status": "PUBLISHED",
+      "createdAt": "2026-10-16T06:01:14.802Z"
+    },
+    {
+      "_id": "6b067e54461094d392bf680b",
+      "slug": "movie-making",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647755",
+      "categoryName": "Creo Events",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Movie Making",
+      "description": "<p class=\"MsoNormal\" style=\"text-align:justify\"><span style=\"font-size:12.0pt;\nline-height:107%;font-family:&quot;Times New Roman&quot;,&quot;serif&quot;;mso-fareast-font-family:\n&quot;Times New Roman&quot;;color:black;mso-fareast-language:EN-IN\">A Movie-making event\nis a creative platform that encourages students to showcase their film making\nskills. This event usually involves teams of participants who conceptualize,\nshoot, and edit short films within a stipulated time. This event enhances\ncreative and technical skills like storytelling, direction, and video editing and\npromotes collaboration and leadership among participants. It is a platform for opportunities\nto connect with peers and mentors with similar interests and also a medium for\nstudents to voice opinions on social, cultural, or personal topics.&nbsp;</span><span style=\"color: black; font-family: &quot;Times New Roman&quot;, &quot;serif&quot;; font-size: 12pt; text-indent: 36pt; letter-spacing: -0.01em;\">This event not only\ncelebrates filmmaking as an art form but also nurtures young talent, offering\nthem a platform to shine and inspire others. Come and show case your talent and\nwin exciting prizes in colours 2027.</span></p>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "The maximum number of participants for each team is 3 members.",
+        "Multiple entries from the same team are accepted, but each movie must be accompanied by a separate form and entry fee.",
+        "The movie can be in any language. However, all movies must include sub-titles in English.",
+        "The theme for the movie will be intimated to the registered participants before 3 days of the event.",
+        "The total runtime of the movie, including opening & closing credits, should strictly be a minimum of 3 minutes and a maximum of 8 minutes.",
+        "The movie must be of highest quality possible.",
+        "Adult content of any kind will not be entertained and would lead to direct disqualification.",
+        "Any Animated and/or Documentary movies will not be accepted.",
+        "Movies once entered cannot be withdrawn.",
+        "Event organizers reserve the right to change / modify / alter any rule or its part or event of this competition anytime.",
+        "Judges’ decision will be final and binding.",
+        "The event will be held on 08-01-2027 and the movies should be submitted to the organizers before 10:00 AM on the same day."
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "RATAN TATA BHAVAN - SECOND FLOOR - Room: 210",
+        "address": "RATAN TATA BHAVAN - SECOND FLOOR - Room: 210",
+        "link": "",
+        "venueType": "Indoor",
+        "building": "6a7177ecbad3214145097b74",
+        "floor": "6a717ab0bad3214145097b7b",
+        "ground": null,
+        "roomNo": "210"
+      },
+      "participation": {
+        "type": "TEAM",
+        "minTeamSize": 1,
+        "maxTeamSize": 3
+      },
+      "fee": {
+        "amount": 50000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-08T04:00:00.000Z",
+        "toDate": "2027-01-08T11:00:00.000Z",
+        "regDeadline": "2027-01-08T11:00:00.000Z",
+        "startTime": "09:30",
+        "endTime": "16:30"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "TADI SATYA KUMARI",
+            "empId": "1628",
+            "phone": "9848724625",
+            "email": "satyakumari.t@gmail.com",
+            "designation": "Assistant Professor",
+            "department": "6a85766a88bbb42c76f206cd"
+          },
+          {
+            "name": "ZISHAN ALAM KHAN",
+            "empId": "6886",
+            "phone": "9315893892",
+            "email": "alamsrinivasakhan@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "6a2d21c680eaed50f356d3a5"
+          }
+        ],
+        "student": []
+      },
+      "banner": null,
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-11-25T06:21:08.263Z"
+    },
+    {
+      "_id": "6b068204461094d392bf6818",
+      "slug": "rangoli",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647755",
+      "categoryName": "Creo Events",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Rangoli",
+      "description": "<span style=\"font-size:12.0pt;line-height:107%;\nfont-family:&quot;Times New Roman&quot;,&quot;serif&quot;;mso-fareast-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-ansi-language:EN-IN;mso-fareast-language:EN-IN;mso-bidi-language:\nAR-SA\">Step into a world of creativity and culture at the vibrancy of Colours Rangoli\nCompetition, a highlight of the Colours Youth Cultural Fest 2027. Celebrate the\nartistry of traditional and modern Rangoli designs as participants craft\nstunning patterns using a spectrum of vibrant hues. This event showcases skill,\nimagination, and cultural heritage through mesmerizing floor art.</span>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "The theme for the Rangoli will be PONGAL OR MAKARA SANSKRANTHI.",
+        "Participants must adhere to the theme.",
+        "Each participant/team will be given 2 hours to complete their Rangoli.",
+        "The competition will take place at venue and each team will be given a specific area.",
+        "The Rangoli must fit within 3X3 ft area.",
+        "Participants need to bring own materials for Rangoli and allowed materials such as colour powders, flowers, rice, etc.",
+        "Pre-drawn designs and use of stencils are not allowed unless explicitly permitted.",
+        "Participants must maintain cleanliness and avoid spillage outside the designated area.",
+        "The design must be original and created on the spot. Any indication of plagiarism will result in disqualification.",
+        "Use of paints, artificial adhesives, or materials other than the ones allowed is strictly forbidden",
+        "Judging Criteria: Innovative designs and unique ideas, how well the Rangoli represents the given theme, effective and harmonious use of colours, clean lines, overall presentation and tidiness, visual appeal and the overall impact of the design."
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "Tower Ground (In Between CV Raman Bhavan & Ramanujan Bhavan)",
+        "address": "Tower Ground (In Between CV Raman Bhavan & Ramanujan Bhavan)",
+        "link": "",
+        "venueType": "Outdoor",
+        "building": null,
+        "floor": null,
+        "ground": "6aa2b53850b05b722c8c9bb3",
+        "roomNo": ""
+      },
+      "participation": {
+        "type": "TEAM",
+        "minTeamSize": 1,
+        "maxTeamSize": 2
+      },
+      "fee": {
+        "amount": 30000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-08T04:00:00.000Z",
+        "toDate": "2027-01-08T11:00:00.000Z",
+        "regDeadline": "2027-01-08T11:00:00.000Z",
+        "startTime": "09:30",
+        "endTime": "16:30"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "KASICHAINULA VYDEHI",
+            "empId": "3202",
+            "phone": "8790112092",
+            "email": "kasichainulasrinivasavydehi@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "6a60689c279a06cbbc35491d"
+          },
+          {
+            "name": "SOMITA CHAKRABORTY",
+            "empId": "6838",
+            "phone": "9009782171",
+            "email": "chakrabortysrinivasachakraborty@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "6a2d21c680eaed50f356d3a5"
+          },
+          {
+            "name": "G K S P PARVATHI DEVI",
+            "empId": "5627",
+            "phone": "8099797959",
+            "email": "5627@adityauniversity.in",
+            "designation": "LECTURER",
+            "department": ""
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1795772416492-280bbb7a-image_8e68410e.jpg",
+        "key": "1795772416492-280bbb7a-image_8e68410e.jpg"
+      },
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-11-25T06:36:52.733Z"
+    },
+    {
+      "_id": "6b068413461094d392bf682b",
+      "slug": "dumb-charades",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647755",
+      "categoryName": "Creo Events",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Dumb Charades",
+      "description": "<span style=\"font-size:12.0pt;line-height:107%;\nfont-family:&quot;Times New Roman&quot;,&quot;serif&quot;;mso-fareast-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-ansi-language:EN-IN;mso-fareast-language:EN-IN;mso-bidi-language:\nAR-SA\">It is a word Guessing game where there will be participants (minimum of\n2 and maximum of 4) who will make a team among themselves and they will be\ngiven the title of a movie/phrase and they should guess the title through\nmiming. One person should give the gestures and the other two should guess the\ntitle. Each team will be given a speculated time. The person enacting the name\nof movie/phrase is not supposed to speak anything.</span>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "The players can form a team of at least 2 people and maximum of 4.",
+        "Total 3 rounds will be there in the game.",
+        "One team chooses a word or phrase and secretly tells it to a member of the other team. The player on the other team acts out the word or phrase without speaking.",
+        "The other team members guess the word or phrase by following the actor's gestures.",
+        "Each team is given a time limit to act out or guess the word or phrase according to the level of the game.",
+        "Participants can use gestures to convey the word or phrase, but they can't break the gestures down into letters.",
+        "An umpire can help keep track of time, score, and ensure that everyone follows the rules.",
+        "Participants can have additional rules or variations to make the game more challenging or fun. For example, you could have a round where two team members perform an action and the other team member guesses the movie title."
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "RATAN TATA BHAVAN - SEMINAR HALL - Room: 411",
+        "address": "RATAN TATA BHAVAN - SEMINAR HALL - Room: 411",
+        "link": "",
+        "venueType": "Indoor",
+        "building": "6a7177ecbad3214145097b74",
+        "floor": "6a717ad8bad3214145097b7d",
+        "ground": null,
+        "roomNo": "411"
+      },
+      "participation": {
+        "type": "TEAM",
+        "minTeamSize": 1,
+        "maxTeamSize": 4
+      },
+      "fee": {
+        "amount": 40000,
+        "currency": "INR"
+      },
+      "rounds": 3,
+      "schedule": {
+        "fromDate": "2027-01-08T04:00:00.000Z",
+        "toDate": "2027-01-08T11:00:00.000Z",
+        "regDeadline": "2027-01-08T11:00:00.000Z",
+        "startTime": "09:30",
+        "endTime": "16:30"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "CHALLAPALLI SUJANA",
+            "empId": "5250",
+            "phone": "8885815941",
+            "email": "sujana.challapalli@gmail.com",
+            "designation": "Assistant Professor",
+            "department": "6a85766a88bbb42c76f206cd"
+          },
+          {
+            "name": "KOLAPARTHI SAI MEENAKSHI",
+            "empId": "6822",
+            "phone": "6300919709",
+            "email": "saisrinivasameenakshi@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "6a60689c279a06cbbc35491d"
+          },
+          {
+            "name": "ANGEL ROSE",
+            "empId": "6951",
+            "phone": "8281263217",
+            "email": "rosesrinivasarose@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "6a2d21c680eaed50f356d3a5"
+          }
+        ],
+        "student": []
+      },
+      "banner": null,
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-11-25T06:45:39.363Z"
+    },
+    {
+      "_id": "6ad1bbc5c25496c92d510a1b",
+      "slug": "singing--group",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647753",
+      "categoryName": "Culturals Events",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Singing (Group)",
+      "description": " group singing event focuses on a collaborative performance where multiple singers come together to create harmonized, collective music. These events often emphasize unity, teamwork, and the blending of voices to produce a richer, fuller sound.",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "Each team will be allotted a maximum of 4-8 minutes for their performance and they need to bring tracks for the song.",
+        "Choice of song is open, but the song should not have any slangs or derogatory language.\\r\\n",
+        "Participants will be judged based on the song selection, voice quality, clarity, rhythm."
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "K L RAO BHAVAN - SEMINAR HALL - Room: 301",
+        "address": "K L RAO BHAVAN - SEMINAR HALL - Room: 301",
+        "link": "",
+        "venueType": "Indoor",
+        "building": "6a9157e024e42c26fe39ce22",
+        "floor": "6a717ad8bad3214145097b7d",
+        "ground": null,
+        "roomNo": "301"
+      },
+      "participation": {
+        "type": "TEAM",
+        "minTeamSize": 3,
+        "maxTeamSize": 15
+      },
+      "fee": {
+        "amount": 100000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-08T04:30:00.000Z",
+        "toDate": "2027-01-08T10:30:00.000Z",
+        "regDeadline": "2027-01-08T10:30:00.000Z",
+        "startTime": "10:00",
+        "endTime": "16:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "empId": "5225",
+            "name": "DR. NALADI RAM BABU",
+            "designation": "Asst. Professor",
+            "department": "",
+            "phone": "8500664941",
+            "email": "naladirambabu@adityauniversity.in"
+          },
+          {
+            "empId": "3590",
+            "name": "ABDUL ARIF",
+            "designation": "Assistant Professor",
+            "department": "",
+            "phone": "7036358658",
+            "email": "arif309mech@gmail.com"
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1795862441650-de87b8b4-Colours_Youth_Festival__Group_Singing.png",
+        "key": "1795862441650-de87b8b4-Colours_Youth_Festival__Group_Singing.png"
+      },
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-10-16T05:53:09.851Z"
+    },
+    {
+      "_id": "6b0a9bb959b7959a8ac5c3dc",
+      "slug": "dance-duet",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647753",
+      "categoryName": "Culturals Events",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Dance Duet",
+      "description": "<p data-pm-slice=\"1 1 []\">Double the energy, double the excitement! The Dance Duet Competition is a platform for two performers to showcase their coordination, creativity, chemistry, and dancing skills. Participants can explore various dance styles, including Bollywood, freestyle, hip-hop, contemporary, and western dance.</p><p>Bring your best moves, perfect your synchronization, and create a spectacular performance together!</p>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "RATAN TATA BHAVAN - SEMINAR HALL - Room: 001",
+        "address": "RATAN TATA BHAVAN - SEMINAR HALL - Room: 001",
+        "link": "",
+        "venueType": "Indoor",
+        "building": "6a7177ecbad3214145097b74",
+        "floor": "6a717ad8bad3214145097b7d",
+        "ground": null,
+        "roomNo": "001"
+      },
+      "participation": {
+        "type": "TEAM",
+        "minTeamSize": 2,
+        "maxTeamSize": 2
+      },
+      "fee": {
+        "amount": 60000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-08T04:30:00.000Z",
+        "toDate": "2027-01-08T10:30:00.000Z",
+        "regDeadline": "2027-01-08T10:30:00.000Z",
+        "startTime": "10:00",
+        "endTime": "16:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "DR. NALADI RAM BABU",
+            "empId": "5225",
+            "phone": "8500664941",
+            "email": "naladirambabu@adityauniversity.in",
+            "designation": "Asst. Professor",
+            "department": ""
+          },
+          {
+            "name": "ABDUL ARIF",
+            "empId": "3590",
+            "phone": "7036358658",
+            "email": "arif309mech@gmail.com",
+            "designation": "Assistant Professor",
+            "department": ""
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1795862484421-9958bf12-Colours_Youth_Festival__Dance_Duet.png",
+        "key": "1795862484421-9958bf12-Colours_Youth_Festival__Dance_Duet.png"
+      },
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-11-28T09:15:37.359Z"
+    },
+    {
+      "_id": "6b068649461094d392bf683e",
+      "slug": "spot-painting",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647755",
+      "categoryName": "Creo Events",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Spot Painting",
+      "description": "<p class=\"MsoNormal\" style=\"text-align:justify\"><span style=\"font-size:12.0pt;\nline-height:107%;font-family:&quot;Times New Roman&quot;,&quot;serif&quot;;mso-fareast-font-family:\n&quot;Times New Roman&quot;;color:black;mso-fareast-language:EN-IN\">Get ready for an\nexciting artistic challenge where your creativity takes center stage! In this\nunique Painting Competition, participants will be given a concept on the spot\nand asked to express it through the medium of painting. This event challenges\nyou to think quickly, adapt your ideas instantly, and translate them into a\npowerful visual representation.<o:p></o:p></span></p>\n\n<p class=\"MsoNormal\" style=\"text-align:justify\"><span style=\"font-size:12.0pt;\nline-height:107%;font-family:&quot;Times New Roman&quot;,&quot;serif&quot;;mso-fareast-font-family:\n&quot;Times New Roman&quot;;color:black;mso-fareast-language:EN-IN\">Whether you're an\nexperienced artist or a passionate enthusiast, this competition offers a chance\nto showcase your skills in interpreting and visualizing concepts under\npressure. The themes may range from abstract to literal, emotional to\nconceptual, giving you the freedom to explore diverse styles and approaches.\nYou’ll have limited time to paint, making this an exhilarating test of both\nyour creativity and your ability to communicate a story visually.<o:p></o:p></span></p>\n\n<span style=\"font-size:12.0pt;line-height:107%;font-family:&quot;Times New Roman&quot;,&quot;serif&quot;;\nmso-fareast-font-family:&quot;Times New Roman&quot;;color:black;mso-ansi-language:EN-IN;\nmso-fareast-language:EN-IN;mso-bidi-language:AR-SA\">The competition celebrates\ninnovation, spontaneity, and the unique power of art to express complex ideas\nin a short period. Join us and let your imagination flow onto the canvas!</span>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "The event will take place on the spot, and participants will be assigned a theme by the competition In-charges for their painting.",
+        "The maximum time allowed to complete the painting is 1 hour and 30 minutes.",
+        "The painting must be done on an A3 size paper.",
+        "Participants can use either oil paints, wax crayons or water colours for their artwork.",
+        "Participants are required to bring their own materials, including brushes, paints, drawing sheets, and any other necessary supplies."
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "K L RAO BHAVAN - FOURTH FLOOR - Room: 406",
+        "address": "K L RAO BHAVAN - FOURTH FLOOR - Room: 406",
+        "link": "",
+        "venueType": "Indoor",
+        "building": "6a9157e024e42c26fe39ce22",
+        "floor": "6a927fd5e5ada1d6486c58f8",
+        "ground": null,
+        "roomNo": "406"
+      },
+      "participation": {
+        "type": "SINGLE",
+        "minTeamSize": 1,
+        "maxTeamSize": 1
+      },
+      "fee": {
+        "amount": 20000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-09T04:00:00.000Z",
+        "toDate": "2027-01-09T11:00:00.000Z",
+        "regDeadline": "2027-01-09T11:00:00.000Z",
+        "startTime": "09:30",
+        "endTime": "16:30"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "B V V L KALA BHARATHI",
+            "empId": "534",
+            "phone": "7731051118",
+            "email": "kalabharathi.bvvl@adityauiniversity.in",
+            "designation": "Asst. Professor",
+            "department": "6a85739788bbb42c76f206c9"
+          },
+          {
+            "name": "BELLAPUKONDA SANTHI ANUSHA",
+            "empId": "6460",
+            "phone": "9550840707",
+            "email": "santhisrinivasaanusha@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "6a2d21c680eaed50f356d3a5"
+          },
+          {
+            "name": "P UMA MAHESWARA RAO",
+            "empId": "4508",
+            "phone": "8919477900",
+            "email": "umasrinivasarao@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "6a85913688bbb42c76f211d0"
+          },
+          {
+            "name": "G K S P PARVATHI DEVI",
+            "empId": "5627",
+            "phone": "8099797959",
+            "email": "5627@adityauniversity.in",
+            "designation": "LECTURER",
+            "department": "Computer Engineering"
+          }
+        ],
+        "student": []
+      },
+      "banner": null,
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-11-25T06:55:05.434Z"
+    },
+    {
+      "_id": "6b0687e3461094d392bf6843",
+      "slug": "treasure-hunt",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647755",
+      "categoryName": "Creo Events",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Treasure Hunt",
+      "description": "<span style=\"font-size:12.0pt;line-height:107%;\nfont-family:&quot;Times New Roman&quot;,&quot;serif&quot;;mso-fareast-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-ansi-language:EN-IN;mso-fareast-language:EN-IN;mso-bidi-language:\nAR-SA\">A treasure hunt is a game, activity, or adventure that involves\nsearching for hidden objects or solving clues to find a \"treasure\" or\nreward. In this game mainly the teams have to identify and collect the clues\nwhich are hidden in so many places near college surroundings. They have to come\nwith the identified clues and reach the coordinators within the given time. It\nis often used for entertainment, education, team-building, or even promotional\npurposes. The concept of a treasure hunt captures a sense of mystery,\nchallenge, and discovery, making it popular across ages and cultures.</span>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "Maximum 4 members in each team are allowed.",
+        "Event will be conducted on the Spot.",
+        "There is a time limit of 2 1/2 Hrs for all the competing teams to find the treasure.",
+        "The clues are to be found in a particular order. A team cannot skip a clue. Skipping a clue leads to disqualification of the team.",
+        "An entire team must stay together. It cannot split up to find different clues. If a team splits, it will be penalized by a point penalty.",
+        "Participants must not interfere with other teams' progress or tamper with clues/items that do not belong to their team.",
+        "All the means used by the teams should be fair, in case of any violation of the rules or any use of unfair means, teams will be disqualified from the contest.",
+        "Any disputes must be reported to the organizers immediately; their decision is final.",
+        "Organizers reserve the right to modify the rules and regulations at any time.",
+        "The first team to find the final treasure and complete all tasks wins.",
+        "In case of a tie, additional tie-breaking rules or challenges will be announced."
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "RAMANUJAN BHAVAN - FIRST FLOOR - Room: 101",
+        "address": "RAMANUJAN BHAVAN - FIRST FLOOR - Room: 101",
+        "link": "",
+        "venueType": "Indoor",
+        "building": "6a8fce698883cdf968eba4ff",
+        "floor": "6a717aa5bad3214145097b7a",
+        "ground": null,
+        "roomNo": "101"
+      },
+      "participation": {
+        "type": "TEAM",
+        "minTeamSize": 1,
+        "maxTeamSize": 4
+      },
+      "fee": {
+        "amount": 50000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-09T04:00:00.000Z",
+        "toDate": "2027-01-09T11:00:00.000Z",
+        "regDeadline": "2027-01-09T11:00:00.000Z",
+        "startTime": "09:30",
+        "endTime": "16:30"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "CHALANATI DURGA VENKATA PEDDINTLA KUMARI",
+            "empId": "5363",
+            "phone": "7989432687",
+            "email": "kumarichalanati30@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "6a611610493b4d49ae3146f5"
+          },
+          {
+            "name": "DR.A SRAVANTHI PEDDINTI",
+            "empId": "4568",
+            "phone": "9618144449",
+            "email": "sravanthi.angara@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "6a253271ce2068d0f5a843f4"
+          }
+        ],
+        "student": []
+      },
+      "banner": null,
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-11-25T07:01:55.763Z"
+    }
+  ]
+}

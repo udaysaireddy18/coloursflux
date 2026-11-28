@@ -12,7 +12,7 @@
  *  - /admin/ is network-only by design.
  */
 
-const VERSION = 'v2.0.66';
+const VERSION = 'v2.0.67';
 const SHELL_CACHE = `coloursflux-shell-${VERSION}`;
 const IMAGE_CACHE = `coloursflux-images-${VERSION}`;
 const OFFLINE_URL = 'offline.html';
@@ -32,9 +32,9 @@ const SHELL = [
   './terms.html',
   './offline.html',
   './manifest.webmanifest',
-  './assets/css/base.css?v=2.0.66',
-  './assets/css/components.css?v=2.0.66',
-  './assets/css/pages.css?v=2.0.66',
+  './assets/css/base.css?v=2.0.67',
+  './assets/css/components.css?v=2.0.67',
+  './assets/css/pages.css?v=2.0.67',
   './assets/css/intro.css?v=9',
   './assets/js/env.js',
   './assets/js/config.js',
@@ -43,6 +43,7 @@ const SHELL = [
   './assets/js/idb.js',
   './assets/js/sample-data.js',
   './assets/js/api.js',
+  './assets/js/official-events.js',
   './assets/js/store.js',
   './assets/js/ui.js',
   './assets/js/intro.js?v=12',

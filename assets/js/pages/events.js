@@ -205,6 +205,12 @@ function bind() {
   );
 
   store.subscribe((type) => {
+    if (type === 'sync' || type === 'wipe') {
+      allEvents = store.publishedEvents();
+      buildControls();
+      render();
+      return;
+    }
     if (type === 'bookmarks' && filters.saved) render();
   });
 

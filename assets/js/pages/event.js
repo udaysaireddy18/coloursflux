@@ -13,6 +13,7 @@ import {
   previewButton,
   mountMotion,
 } from '../ui.js';
+import { officialLink } from '../official-events.js';
 import { mountIcons, icon } from '../icons.js';
 import { esc, param, formatDay, formatTimeRange, slugify } from '../util.js';
 
@@ -156,6 +157,7 @@ function render(ev) {
           </button>
           <button class="btn" data-calendar>${icon('calendar', { size: 16 })} Add to calendar</button>
           <button class="btn btn-ghost" data-share>${icon('share', { size: 16 })} Share</button>
+          ${ev.official_url ? officialLink('View on official site', ev.official_url) : ''}
         </div>
 
         <div class="pill-note" style="margin-top:20px">
@@ -171,6 +173,17 @@ function render(ev) {
           ${loc ? `<a class="btn btn-sm btn-outline btn-block" href="map.html?location=${encodeURIComponent(loc.id)}">${icon('map', { size: 15 })} Open campus map</a>` : ''}
           ${mapsUrl ? `<a class="btn btn-sm btn-ghost btn-block" href="${esc(mapsUrl)}" target="_blank" rel="noopener noreferrer">${icon('navigation', { size: 15 })} Open in maps</a>` : `<p class="micro dim">Directions appear once the organiser adds verified map coordinates for this venue.</p>`}
         </div>
+        ${ev.participation || ev.registration_fee || (ev.coordinators || []).length
+          ? `<div class="divider"></div>
+             <h3>Official details</h3>
+             <div class="stack" style="--gap:8px">
+               ${ev.participation ? `<div class="meta-row" style="align-items:flex-start">${icon('users', { size: 16 })}<span style="white-space:normal">${esc(ev.participation)}</span></div>` : ''}
+               ${ev.registration_fee ? `<div class="meta-row" style="align-items:flex-start">${icon('ticket', { size: 16 })}<span style="white-space:normal">Registration: ${esc(ev.registration_fee)}</span></div>` : ''}
+               ${(ev.coordinators || [])
+                 .map((c) => `<div class="meta-row" style="align-items:flex-start">${icon('phone', { size: 16 })}<span style="white-space:normal">${esc(c)}</span></div>`)
+                 .join('')}
+             </div>`
+          : ''}
         <div class="divider"></div>
         <h3>Status</h3>
         <div class="stack" style="--gap:8px">
@@ -218,6 +231,13 @@ async function boot() {
       mountSyncBar($('#event-status'));
     }
   }
+
+  store.subscribe((type) => {
+    if (type !== 'sync' && type !== 'wipe') return;
+    const next = findEvent();
+    if (next) render(next);
+    else renderNotFound();
+  });
 
   mountMotion(document);
   wireBookmarks(document);
