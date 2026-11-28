@@ -36,9 +36,9 @@
   <link rel="icon" href="assets/icons/favicon.png" sizes="64x64" type="image/png" />
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
-  <link rel="stylesheet" href="assets/css/base.css?v=2.0.67" />
-  <link rel="stylesheet" href="assets/css/components.css?v=2.0.67" />
-  <link rel="stylesheet" href="assets/css/pages.css?v=2.0.67" />
+  <link rel="stylesheet" href="assets/css/base.css?v=2.0.68" />
+  <link rel="stylesheet" href="assets/css/components.css?v=2.0.68" />
+  <link rel="stylesheet" href="assets/css/pages.css?v=2.0.68" />
   <script type="module" src="assets/js/pages/events.js"></script>
 </head>
 <body class="events-page">
@@ -79,6 +79,14 @@
         </div>
         <div class="chip-row" id="category-chips" role="group" aria-label="Filter by category"></div>
       </div>
+
+      <section class="day-nav-wrap" id="day-nav-wrap" aria-label="Jump to a festival day" hidden>
+        <div class="day-nav-heading">
+          <span class="day-nav-kicker"><i data-icon="calendar" data-size="14"></i> Pick your day</span>
+          <span class="day-nav-hint">Tap a day to jump straight to its schedule</span>
+        </div>
+        <div class="day-nav" id="day-nav"></div>
+      </section>
 
       <div class="results-line">
         <span id="results-count" aria-live="polite">Loading schedule…</span>
