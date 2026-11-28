@@ -1750,26 +1750,6 @@ body.stalls-page .aurora-shimmer {
   color: var(--gold-deep);
 }
 
-/* fee chip on schedule rows */
-.fee-chip {
-  display: inline-flex;
-  align-items: center;
-  margin-left: 7px;
-  padding: 1px 7px;
-  border-radius: 999px;
-  border: 1px solid rgba(113, 30, 201, 0.24);
-  background: rgba(124, 58, 217, 0.09);
-  color: var(--gold-deep);
-  font-size: 0.69rem;
-  font-weight: 650;
-  font-variant-numeric: tabular-nums;
-}
-.fee-chip[data-free="true"] {
-  border-color: rgba(183, 32, 155, 0.26);
-  background: rgba(183, 32, 155, 0.08);
-  color: #9c1c86;
-}
-
 /* day sections anchor cleanly after a jump */
 .day-block { scroll-margin-top: 16px; }
 
@@ -1808,7 +1788,7 @@ body.stalls-page .aurora-shimmer {
 
 .quick-facts {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px;
   margin-top: 20px;
 }
@@ -1851,12 +1831,6 @@ body.stalls-page .aurora-shimmer {
   font-size: 0.7rem;
   color: var(--muted-dim);
 }
-.qfact-fee .qfact-ico {
-  background: rgba(183, 32, 155, 0.11);
-  color: #a61d8f;
-}
-.qfact-fee b { color: var(--gold-ink); }
-
 .info-heading,
 .rules-head h2 {
   display: flex;

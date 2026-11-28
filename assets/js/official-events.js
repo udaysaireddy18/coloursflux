@@ -163,14 +163,6 @@ function participationOf(row) {
   return min === max ? `Team (${min})` : `Team (${min}-${max})`;
 }
 
-function feeOf(row) {
-  const amount = Number(row.fee?.amount ?? row.price ?? 0);
-  if (!Number.isFinite(amount) || amount <= 0) return 'Free';
-  // The official feed stores fees in paise, like the official site does.
-  const rupees = amount >= 100 ? Math.round(amount / 100) : amount;
-  return `₹${new Intl.NumberFormat('en-IN').format(rupees)}`;
-}
-
 /** Build the same detail URL the official events page uses. */
 export function officialEventUrl(row) {
   const key = String(row.categoryName || row.category || '').toLowerCase();
@@ -226,7 +218,6 @@ export function mapOfficialEvent(row) {
     start_time: clockTime(schedule.startTime),
     end_time: clockTime(schedule.endTime),
     registration_deadline: dateOnly(schedule.regDeadline),
-    registration_fee: feeOf(row),
     participation: participationOf(row),
     venue_name: venue.name,
     venue_address: cleanText(row.venue?.address) || venue.name,
@@ -269,7 +260,6 @@ export function feedVersion(events) {
       e.event_date,
       e.start_time,
       e.venue_name,
-      e.registration_fee,
       e.description,
     ].join(':'))
     .join('|');

@@ -158,7 +158,6 @@ function render(ev) {
   const dayLabel = formatDay(ev.event_date, { long: true });
   const timeLabel = formatTimeRange(ev.start_time, ev.end_time) || 'Time to be announced';
   const venueName = loc?.name || 'Venue to be announced';
-  const feeLabel = ev.registration_fee || 'Free';
   const mapsUrl =
     loc && loc.latitude != null && loc.longitude != null
       ? `https://www.google.com/maps/search/?api=1&query=${loc.latitude},${loc.longitude}`
@@ -208,11 +207,6 @@ function render(ev) {
             <span class="qfact-ico">${icon('map-pin', { size: 17 })}</span>
             <b title="${esc(venueName)}">${esc(venueName)}</b>
             <small>Venue</small>
-          </div>
-          <div class="qfact qfact-fee">
-            <span class="qfact-ico">${icon('ticket', { size: 17 })}</span>
-            <b>${esc(feeLabel)}</b>
-            <small>Registration</small>
           </div>
         </div>
 

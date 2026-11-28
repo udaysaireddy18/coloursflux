@@ -1204,7 +1204,6 @@ export function scheduleRow(ev) {
       <small>
         ${icon('map-pin', { size: 12 })} ${esc(loc?.name || 'TBA')}
         <span aria-hidden="true">·</span> <i class="cat-dot" style="--dot:${cat.color}" aria-hidden="true"></i>${esc(cat.label)}
-        ${ev.registration_fee ? `<span class="fee-chip" data-free="${ev.registration_fee === 'Free'}">${esc(ev.registration_fee)}</span>` : ''}
         ${ev.status === 'cancelled' ? '<span class="badge badge-red" style="margin-left:6px">Cancelled</span>' : ''}
         ${ev.featured ? '<span class="badge badge-magenta" style="margin-left:6px">Featured</span>' : ''}
       </small>
