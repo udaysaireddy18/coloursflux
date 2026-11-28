@@ -187,13 +187,15 @@ function coordinatorList(row) {
     ['Faculty', row.coordinators?.faculty],
     ['Student', row.coordinators?.student],
   ];
-  return groups.flatMap(([label, list]) =>
+  return groups.flatMap(([role, list]) =>
     (Array.isArray(list) ? list : [])
       .map((c) => {
         const name = cleanText(c.name);
         const phone = cleanText(c.phone);
-        if (!name && !phone) return '';
-        return `${label}: ${[name, phone].filter(Boolean).join(' · ')}`;
+        const email = cleanText(c.email);
+        const designation = cleanText(c.designation);
+        if (!name && !phone && !email) return null;
+        return { role, name: name || 'Coordinator', phone, email, designation };
       })
       .filter(Boolean)
   );

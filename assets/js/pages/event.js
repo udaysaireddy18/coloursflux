@@ -15,7 +15,7 @@ import {
 } from '../ui.js';
 import { officialLink } from '../official-events.js';
 import { mountIcons, icon } from '../icons.js';
-import { esc, param, formatDay, formatTimeRange, slugify } from '../util.js';
+import { esc, param, formatDay, formatDayShort, formatTimeRange, slugify } from '../util.js';
 
 const $ = (sel) => document.querySelector(sel);
 
@@ -29,6 +29,56 @@ function findEvent() {
     store.state.events.find((e) => e.id === key) ||
     null
   );
+}
+
+/** Split the official description into readable copy, rules and contacts. */
+function infoParts(ev) {
+  const raw = String(ev.description || '');
+  const chunks = raw.split(/\n\s*\nRules:\s*/i);
+  const intro = (chunks[0] || 'Full description will be published by the organisers.').trim();
+  const inlineRules = chunks[1] || '';
+
+  let rules = (Array.isArray(ev.rules) ? ev.rules : [])
+    .map((r) => String(r || '').trim())
+    .filter(Boolean);
+  if (!rules.length && inlineRules) {
+    rules = inlineRules
+      .split(/\s*(?:•|\n)\s*/)
+      .map((r) => r.trim())
+      .filter(Boolean);
+  }
+
+  // Older cached records stored coordinators as "Faculty: Name · phone" strings.
+  const coords = (Array.isArray(ev.coordinators) ? ev.coordinators : []).map((c) => {
+    if (c && typeof c === 'object') return c;
+    const [rolePart, rest = ''] = String(c || '').split(':');
+    const bits = rest
+      .split('·')
+      .map((b) => b.trim())
+      .filter(Boolean);
+    return {
+      role: rolePart.trim(),
+      name: bits[0] || 'Coordinator',
+      phone: bits.find((b) => /^\+?\d[\d\s-]{6,}$/.test(b)) || '',
+      email: '',
+      designation: '',
+    };
+  });
+
+  return { intro, rules, coords };
+}
+
+function initialsOf(name) {
+  const clean = String(name || '?')
+    .replace(/^(?:Dr\.?|Mr\.?|Mrs\.?|Ms\.?|Prof\.?)\s+/i, '')
+    .trim();
+  const letters = clean
+    .split(/\s+/)
+    .slice(0, 2)
+    .map((word) => word[0])
+    .join('')
+    .toUpperCase();
+  return letters || '?';
 }
 
 function icsFor(ev) {
@@ -103,6 +153,12 @@ function render(ev) {
   const loc = store.locationOf(ev);
   const saved = store.isBookmarked(ev.id);
   const isCancelled = ev.status === 'cancelled';
+  const { intro, rules, coords } = infoParts(ev);
+  const foldAt = 5;
+  const dayLabel = formatDay(ev.event_date, { long: true });
+  const timeLabel = formatTimeRange(ev.start_time, ev.end_time) || 'Time to be announced';
+  const venueName = loc?.name || 'Venue to be announced';
+  const feeLabel = ev.registration_fee || 'Free';
   const mapsUrl =
     loc && loc.latitude != null && loc.longitude != null
       ? `https://www.google.com/maps/search/?api=1&query=${loc.latitude},${loc.longitude}`
@@ -137,19 +193,54 @@ function render(ev) {
             </div>`
           : ''}
 
-        <p class="detail-desc">${esc(ev.description || 'Full description will be published by the organisers.')}</p>
-
-        <div class="detail-facts">
-          <div class="fact">${icon('calendar', { size: 18 })}
-            <div><b>${esc(formatDay(ev.event_date, { long: true }))}</b><small>Festival day</small></div>
+        <div class="quick-facts" aria-label="Event at a glance">
+          <div class="qfact">
+            <span class="qfact-ico">${icon('calendar', { size: 17 })}</span>
+            <b>${esc(formatDayShort(ev.event_date))}</b>
+            <small>${esc(dayLabel.split(',')[0] || 'Day')} · Festival day</small>
           </div>
-          <div class="fact">${icon('clock', { size: 18 })}
-            <div><b>${esc(formatTimeRange(ev.start_time, ev.end_time) || 'Time to be announced')}</b><small>Local campus time</small></div>
+          <div class="qfact">
+            <span class="qfact-ico">${icon('clock', { size: 17 })}</span>
+            <b>${esc(timeLabel)}</b>
+            <small>Campus time</small>
           </div>
-          <div class="fact">${icon('map-pin', { size: 18 })}
-            <div><b>${esc(loc?.name || 'Venue to be announced')}</b><small>${esc(loc?.description || 'Campus venue')}</small></div>
+          <div class="qfact">
+            <span class="qfact-ico">${icon('map-pin', { size: 17 })}</span>
+            <b title="${esc(venueName)}">${esc(venueName)}</b>
+            <small>Venue</small>
+          </div>
+          <div class="qfact qfact-fee">
+            <span class="qfact-ico">${icon('ticket', { size: 17 })}</span>
+            <b>${esc(feeLabel)}</b>
+            <small>Registration</small>
           </div>
         </div>
+
+        <section class="about-panel" aria-labelledby="about-heading">
+          <h2 id="about-heading" class="info-heading">${icon('sparkles', { size: 15 })} About this event</h2>
+          <p>${esc(intro)}</p>
+        </section>
+
+        ${rules.length
+          ? `<section class="rules-panel" aria-labelledby="rules-heading">
+              <div class="rules-head">
+                <h2 id="rules-heading">${icon('list', { size: 16 })} Format &amp; rules</h2>
+                <span class="rules-count">${rules.length} points</span>
+              </div>
+              <ol class="rule-list">
+                ${rules
+                  .map(
+                    (rule, i) => `<li class="rule-item"${i >= foldAt && rules.length > foldAt ? ' hidden' : ''}>
+                      <span class="rule-num">${String(i + 1).padStart(2, '0')}</span><span>${esc(rule)}</span>
+                    </li>`
+                  )
+                  .join('')}
+              </ol>
+              ${rules.length > foldAt
+                ? `<button type="button" class="rules-more" data-rules-more>${icon('chevron-down', { size: 14 })} Show ${rules.length - foldAt} more rules</button>`
+                : ''}
+            </section>`
+          : ''}
 
         <div class="cluster" style="margin-top:22px">
           <button class="btn btn-primary" data-save-event aria-pressed="${saved}">
@@ -173,14 +264,35 @@ function render(ev) {
           ${loc ? `<a class="btn btn-sm btn-outline btn-block" href="map.html?location=${encodeURIComponent(loc.id)}">${icon('map', { size: 15 })} Open campus map</a>` : ''}
           ${mapsUrl ? `<a class="btn btn-sm btn-ghost btn-block" href="${esc(mapsUrl)}" target="_blank" rel="noopener noreferrer">${icon('navigation', { size: 15 })} Open in maps</a>` : `<p class="micro dim">Directions appear once the organiser adds verified map coordinates for this venue.</p>`}
         </div>
-        ${ev.participation || ev.registration_fee || (ev.coordinators || []).length
+        ${ev.participation || ev.arena || ev.registration_deadline
           ? `<div class="divider"></div>
-             <h3>Official details</h3>
-             <div class="stack" style="--gap:8px">
-               ${ev.participation ? `<div class="meta-row" style="align-items:flex-start">${icon('users', { size: 16 })}<span style="white-space:normal">${esc(ev.participation)}</span></div>` : ''}
-               ${ev.registration_fee ? `<div class="meta-row" style="align-items:flex-start">${icon('ticket', { size: 16 })}<span style="white-space:normal">Registration: ${esc(ev.registration_fee)}</span></div>` : ''}
-               ${(ev.coordinators || [])
-                 .map((c) => `<div class="meta-row" style="align-items:flex-start">${icon('phone', { size: 16 })}<span style="white-space:normal">${esc(c)}</span></div>`)
+             <h3>Good to know</h3>
+             <div class="info-chips">
+               ${ev.participation ? `<span class="info-chip">${icon('users', { size: 14 })} ${esc(ev.participation)}</span>` : ''}
+               ${ev.arena ? `<span class="info-chip">${icon('layers', { size: 14 })} ${esc(ev.arena)} arena</span>` : ''}
+               ${ev.registration_deadline ? `<span class="info-chip">${icon('clock', { size: 14 })} Register by ${esc(formatDayShort(ev.registration_deadline))}</span>` : ''}
+             </div>`
+          : ''}
+        ${coords.length
+          ? `<div class="divider"></div>
+             <h3>Organiser contacts</h3>
+             <div class="contact-list">
+               ${coords
+                 .map((c) => {
+                   const name = esc(c.name || 'Coordinator');
+                   const phone = String(c.phone || '').replace(/[^\d+]/g, '');
+                   return `<div class="contact-card">
+                     <span class="contact-avatar" aria-hidden="true">${esc(initialsOf(c.name))}</span>
+                     <div class="contact-body">
+                       <b>${name}</b>
+                       <small>${esc(c.role || 'Contact')}${c.designation ? ` · ${esc(c.designation)}` : ''}</small>
+                       <div class="contact-links">
+                         ${phone ? `<a href="tel:${esc(phone)}" aria-label="Call ${name}">${icon('phone', { size: 13 })} Call</a>` : ''}
+                         ${c.email ? `<a href="mailto:${esc(c.email)}" aria-label="Email ${name}">${icon('mail', { size: 13 })} Email</a>` : ''}
+                       </div>
+                     </div>
+                   </div>`;
+                 })
                  .join('')}
              </div>`
           : ''}
@@ -210,6 +322,12 @@ function render(ev) {
 
   document.querySelector('[data-calendar]')?.addEventListener('click', () => downloadIcs(ev));
   document.querySelector('[data-share]')?.addEventListener('click', () => share(ev));
+  document.querySelector('[data-rules-more]')?.addEventListener('click', (e) => {
+    document.querySelectorAll('.rule-item[hidden]').forEach((li) => {
+      li.hidden = false;
+    });
+    e.currentTarget.remove();
+  });
   mountIcons($('#event-root'));
 }
 
