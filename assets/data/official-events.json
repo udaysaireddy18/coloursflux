@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T23:03:56.508Z",
+  "fetchedAt": "2026-12-01T11:43:30.148Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -51,20 +51,12 @@
       "coordinators": {
         "faculty": [
           {
-            "name": "DR. NALADI RAM BABU",
-            "empId": "5225",
-            "phone": "8500664941",
-            "email": "naladirambabu@adityauniversity.in",
-            "designation": "Asst. Professor",
-            "department": ""
-          },
-          {
-            "name": "ABDUL ARIF",
-            "empId": "3590",
-            "phone": "7036358658",
-            "email": "arif309mech@gmail.com",
+            "name": "PARAMESWARAKUMAR GOTTALA",
+            "empId": "5663",
+            "phone": "9030611337",
+            "email": "gottalasrinivasagottala@gmail.com",
             "designation": "Assistant Professor",
-            "department": ""
+            "department": "6a85766a88bbb42c76f206cd"
           }
         ],
         "student": []
@@ -77,6 +69,149 @@
       "registrationCount": 0,
       "status": "PUBLISHED",
       "createdAt": "2026-11-27T05:34:17.240Z"
+    },
+    {
+      "_id": "6b0e9d3a59b7959a8ac62575",
+      "slug": "100-mts--women",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647754",
+      "categoryName": "Sports & Games",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Relay",
+      "description": "Relay",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "rule1",
+        "rule2"
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "KLB GROUND",
+        "address": "KLB GROUND",
+        "link": "",
+        "venueType": "Outdoor",
+        "building": null,
+        "floor": null,
+        "ground": "6a717bbfbad3214145097b7f",
+        "roomNo": ""
+      },
+      "participation": {
+        "type": "SINGLE",
+        "minTeamSize": 1,
+        "maxTeamSize": 1
+      },
+      "fee": {
+        "amount": 20000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-07T00:30:00.000Z",
+        "toDate": "2027-01-09T04:30:00.000Z",
+        "regDeadline": "2027-01-09T04:30:00.000Z",
+        "startTime": "06:00",
+        "endTime": "10:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "GOLLAPALLI VEERA SATYA SRINIVAS",
+            "empId": "4720",
+            "phone": "9959406080",
+            "email": "veerasrinivasasrinivas@gmail.com",
+            "designation": "Assistant Professor",
+            "department": "6a8576c288bbb42c76f206cf"
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1796122522693-9a8732b0-Girls____Sports_Relay_Baton_Handoff.png",
+        "key": "1796122522693-9a8732b0-Girls____Sports_Relay_Baton_Handoff.png"
+      },
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-12-01T10:11:06.188Z"
+    },
+    {
+      "_id": "6b0ea86459b7959a8ac62aa9",
+      "slug": "jumping---throwing",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647754",
+      "categoryName": "Sports & Games",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Jumping & Throwing",
+      "description": "Jumping &amp; Throwing",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "rule1",
+        "rule2"
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "BPD GROUND",
+        "address": "BPD GROUND",
+        "link": "",
+        "venueType": "Outdoor",
+        "building": null,
+        "floor": null,
+        "ground": "6a717bacbad3214145097b7e",
+        "roomNo": ""
+      },
+      "participation": {
+        "type": "SINGLE",
+        "minTeamSize": 1,
+        "maxTeamSize": 1
+      },
+      "fee": {
+        "amount": 20000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-07T01:30:00.000Z",
+        "toDate": "2027-01-09T04:30:00.000Z",
+        "regDeadline": "2027-01-09T04:30:00.000Z",
+        "startTime": "07:00",
+        "endTime": "10:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "GOKEDA SIMHADRI",
+            "empId": "6981",
+            "phone": "9553451345",
+            "email": "simhadri.g@adityauniversity.in",
+            "designation": "Web Developer",
+            "department": "6a28f757d5029481a02b577e"
+          }
+        ],
+        "student": [],
+        "school": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1796122722260-b40b0d3e-Jumping_and_Throwing_Champions.png",
+        "key": "1796122722260-b40b0d3e-Jumping_and_Throwing_Champions.png"
+      },
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-12-01T10:58:44.037Z"
     },
     {
       "_id": "6afa921bb89566e95c2e590b",
@@ -135,13 +270,21 @@
             "department": "PHYSICAL EDUCATION",
             "phone": "9912393905",
             "email": "2842@adityauniversity.in"
+          },
+          {
+            "empId": "5615",
+            "name": "BANDA S N V RAMANAMURTHY",
+            "designation": "Assistant Professor",
+            "department": "",
+            "phone": "9989591150",
+            "email": "ramanamurthy.banda@gmail.com"
           }
         ],
         "student": []
       },
       "banner": {
-        "url": "/uploads/central_events/2026-2027/events/1794806273886-f4dfd900-University_Campus_Running_Event.png",
-        "key": "1794806273886-f4dfd900-University_Campus_Running_Event.png"
+        "url": "/uploads/central_events/2026-2027/events/1796122550940-36a54067-Women___s_Running_Event_Sprint.png",
+        "key": "1796122550940-36a54067-Women___s_Running_Event_Sprint.png"
       },
       "capacity": 100,
       "registrationCount": 1,
@@ -680,20 +823,12 @@
       "coordinators": {
         "faculty": [
           {
-            "empId": "5225",
-            "name": "DR. NALADI RAM BABU",
+            "name": "B.K.VIDYASAGAR",
+            "empId": "3815",
+            "phone": "9959741857",
+            "email": "bkvidyasagar@adityauniversity.in",
             "designation": "Asst. Professor",
-            "department": "",
-            "phone": "8500664941",
-            "email": "naladirambabu@adityauniversity.in"
-          },
-          {
-            "empId": "3590",
-            "name": "ABDUL ARIF",
-            "designation": "Assistant Professor",
-            "department": "",
-            "phone": "7036358658",
-            "email": "arif309mech@gmail.com"
+            "department": "6a2d21c680eaed50f356d3a5"
           }
         ],
         "student": []
@@ -758,20 +893,12 @@
       "coordinators": {
         "faculty": [
           {
-            "empId": "5225",
-            "name": "DR. NALADI RAM BABU",
-            "designation": "Asst. Professor",
-            "department": "",
-            "phone": "8500664941",
-            "email": "naladirambabu@adityauniversity.in"
-          },
-          {
-            "empId": "3590",
-            "name": "ABDUL ARIF",
+            "name": "NANDAVARAPU RAVEENDRA REDDY",
+            "empId": "4812",
+            "phone": "8374663389",
+            "email": "raveendrareddy6793@gmail.com",
             "designation": "Assistant Professor",
-            "department": "",
-            "phone": "7036358658",
-            "email": "arif309mech@gmail.com"
+            "department": "6a25302cce2068d0f5a843f0"
           }
         ],
         "student": []
@@ -834,20 +961,12 @@
       "coordinators": {
         "faculty": [
           {
-            "name": "DR. NALADI RAM BABU",
-            "empId": "5225",
-            "phone": "8500664941",
-            "email": "naladirambabu@adityauniversity.in",
+            "name": "BOTAMANCHI PRAMEELA RANI",
+            "empId": "5924",
+            "phone": "9133487316",
+            "email": "prameela566@gmail.com",
             "designation": "Asst. Professor",
-            "department": ""
-          },
-          {
-            "name": "ABDUL ARIF",
-            "empId": "3590",
-            "phone": "7036358658",
-            "email": "arif309mech@gmail.com",
-            "designation": "Assistant Professor",
-            "department": ""
+            "department": "6a8590f988bbb42c76f211cf"
           }
         ],
         "student": []
@@ -910,20 +1029,12 @@
       "coordinators": {
         "faculty": [
           {
-            "name": "DR. NALADI RAM BABU",
-            "empId": "5225",
-            "phone": "8500664941",
-            "email": "naladirambabu@adityauniversity.in",
+            "name": "BOTAMANCHI PRAMEELA RANI",
+            "empId": "5924",
+            "phone": "9133487316",
+            "email": "prameela566@gmail.com",
             "designation": "Asst. Professor",
-            "department": ""
-          },
-          {
-            "name": "ABDUL ARIF",
-            "empId": "3590",
-            "phone": "7036358658",
-            "email": "arif309mech@gmail.com",
-            "designation": "Assistant Professor",
-            "department": ""
+            "department": "6a8590f988bbb42c76f211cf"
           }
         ],
         "student": []
@@ -986,20 +1097,12 @@
       "coordinators": {
         "faculty": [
           {
-            "name": "DR. NALADI RAM BABU",
-            "empId": "5225",
-            "phone": "8500664941",
-            "email": "naladirambabu@adityauniversity.in",
-            "designation": "Asst. Professor",
-            "department": ""
-          },
-          {
-            "name": "ABDUL ARIF",
-            "empId": "3590",
-            "phone": "7036358658",
-            "email": "arif309mech@gmail.com",
+            "name": "PARAMESWARAKUMAR GOTTALA",
+            "empId": "5663",
+            "phone": "9030611337",
+            "email": "gottalasrinivasagottala@gmail.com",
             "designation": "Assistant Professor",
-            "department": ""
+            "department": "6a85766a88bbb42c76f206cd"
           }
         ],
         "student": []
@@ -1012,88 +1115,6 @@
       "registrationCount": 0,
       "status": "PUBLISHED",
       "createdAt": "2026-11-28T09:11:32.858Z"
-    },
-    {
-      "_id": "6ad1bdaac25496c92d510a22",
-      "slug": "instrumental--solo",
-      "typeId": "6ac48691504ea7a3d264774a",
-      "typeCode": "COLORS",
-      "categoryId": "6ac48691504ea7a3d2647753",
-      "categoryName": "Culturals Events",
-      "subcategoryId": null,
-      "subcategoryCode": null,
-      "subcategoryName": null,
-      "level": null,
-      "activityType": null,
-      "organizer": null,
-      "title": "Instrumental (Solo)",
-      "description": "Unleash your passion for music and let the stage be your canvas at the Instrumental Competition. Get ready to witness a mesmerizing blend of musical talent as students showcase their skills in Solo Instrumental Performances. From soulful melodies to adrenaline-pumping rock anthems, this event promises to captivate every music lover in the audience.",
-      "inAssociationWith": [],
-      "outcomes": [],
-      "rules": [
-        "Each performance is limited to 5-7 minutes, including setup and sound check.",
-        "Participants must bring their own instruments, accessories, and required gear.",
-        "Power sockets, microphones, amplifiers, and a basic sound setup will be provided.",
-        "Participants must ensure their instruments are compatible with the provided setup.",
-        "Performances must be instrumental only—no vocals are allowed.",
-        "Any genre (classical, western, fusion, etc.) is allowed.",
-        "Participants can perform original compositions or cover existing music.",
-        "Participants must report to the venue 30 minutes before their scheduled time slot.",
-        "All participants are expected to maintain discipline and adhere to the organizer's instructions.",
-        "All equipment must be safely installed. Any issues with power or sound setup must be reported to the organizing team.",
-        "Participants are encouraged to bring backup gear to avoid delays.",
-        "Participants are responsible for their belongings. The organizers and the college are not liable for any loss or damage to personal items.",
-        "Exceeding the time limit, inappropriate behavior, or causing damage to the venue/equipment may result in disqualification."
-      ],
-      "mode": "OFFLINE",
-      "venue": {
-        "name": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 100",
-        "address": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 100",
-        "link": "",
-        "venueType": "Indoor",
-        "building": "6a8fce698883cdf968eba4ff",
-        "floor": "6a717ad8bad3214145097b7d",
-        "ground": null,
-        "roomNo": "100"
-      },
-      "participation": {
-        "type": "SINGLE",
-        "minTeamSize": 1,
-        "maxTeamSize": 1
-      },
-      "fee": {
-        "amount": 30000,
-        "currency": "INR"
-      },
-      "rounds": 1,
-      "schedule": {
-        "fromDate": "2027-01-08T03:30:00.000Z",
-        "toDate": "2027-01-08T11:00:00.000Z",
-        "regDeadline": "2027-01-08T11:00:00.000Z",
-        "startTime": "09:00",
-        "endTime": "16:30"
-      },
-      "coordinators": {
-        "faculty": [
-          {
-            "name": "ABDUL ARIF",
-            "empId": "3590",
-            "phone": "7036358658",
-            "email": "arif309mech@gmail.com",
-            "designation": "Assistant Professor",
-            "department": "6a8576c288bbb42c76f206cf"
-          }
-        ],
-        "student": []
-      },
-      "banner": {
-        "url": "/uploads/central_events/2026-2027/events/1795863521124-e76f6e6a-Instrumental_Solo__Colours_Youth_Festival.png",
-        "key": "1795863521124-e76f6e6a-Instrumental_Solo__Colours_Youth_Festival.png"
-      },
-      "capacity": 100,
-      "registrationCount": 2,
-      "status": "PUBLISHED",
-      "createdAt": "2026-10-16T06:01:14.802Z"
     },
     {
       "_id": "6b067e54461094d392bf680b",
@@ -1448,6 +1469,88 @@
       "createdAt": "2026-10-16T05:53:09.851Z"
     },
     {
+      "_id": "6ad1bdaac25496c92d510a22",
+      "slug": "instrumental--solo",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647753",
+      "categoryName": "Culturals Events",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Instrumental (Solo)",
+      "description": "Unleash your passion for music and let the stage be your canvas at the Instrumental Competition. Get ready to witness a mesmerizing blend of musical talent as students showcase their skills in Solo Instrumental Performances. From soulful melodies to adrenaline-pumping rock anthems, this event promises to captivate every music lover in the audience.",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "Each performance is limited to 5-7 minutes, including setup and sound check.",
+        "Participants must bring their own instruments, accessories, and required gear.",
+        "Power sockets, microphones, amplifiers, and a basic sound setup will be provided.",
+        "Participants must ensure their instruments are compatible with the provided setup.",
+        "Performances must be instrumental only—no vocals are allowed.",
+        "Any genre (classical, western, fusion, etc.) is allowed.",
+        "Participants can perform original compositions or cover existing music.",
+        "Participants must report to the venue 30 minutes before their scheduled time slot.",
+        "All participants are expected to maintain discipline and adhere to the organizer's instructions.",
+        "All equipment must be safely installed. Any issues with power or sound setup must be reported to the organizing team.",
+        "Participants are encouraged to bring backup gear to avoid delays.",
+        "Participants are responsible for their belongings. The organizers and the college are not liable for any loss or damage to personal items.",
+        "Exceeding the time limit, inappropriate behavior, or causing damage to the venue/equipment may result in disqualification."
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 100",
+        "address": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 100",
+        "link": "",
+        "venueType": "Indoor",
+        "building": "6a8fce698883cdf968eba4ff",
+        "floor": "6a717ad8bad3214145097b7d",
+        "ground": null,
+        "roomNo": "100"
+      },
+      "participation": {
+        "type": "SINGLE",
+        "minTeamSize": 1,
+        "maxTeamSize": 1
+      },
+      "fee": {
+        "amount": 30000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-08T04:30:00.000Z",
+        "toDate": "2027-01-08T10:30:00.000Z",
+        "regDeadline": "2027-01-08T10:30:00.000Z",
+        "startTime": "10:00",
+        "endTime": "16:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "B.K.VIDYASAGAR",
+            "empId": "3815",
+            "phone": "9959741857",
+            "email": "bkvidyasagar@adityauniversity.in",
+            "designation": "Asst. Professor",
+            "department": "6a2d21c680eaed50f356d3a5"
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1795863521124-e76f6e6a-Instrumental_Solo__Colours_Youth_Festival.png",
+        "key": "1795863521124-e76f6e6a-Instrumental_Solo__Colours_Youth_Festival.png"
+      },
+      "capacity": 100,
+      "registrationCount": 2,
+      "status": "PUBLISHED",
+      "createdAt": "2026-10-16T06:01:14.802Z"
+    },
+    {
       "_id": "6b0a9bb959b7959a8ac5c3dc",
       "slug": "dance-duet",
       "typeId": "6ac48691504ea7a3d264774a",
@@ -1496,20 +1599,12 @@
       "coordinators": {
         "faculty": [
           {
-            "name": "DR. NALADI RAM BABU",
-            "empId": "5225",
-            "phone": "8500664941",
-            "email": "naladirambabu@adityauniversity.in",
+            "name": "GUBBALA MOUNIKA",
+            "empId": "6154",
+            "phone": "7680855136",
+            "email": "mounikasrinivasamounika@gmail.com",
             "designation": "Asst. Professor",
-            "department": ""
-          },
-          {
-            "name": "ABDUL ARIF",
-            "empId": "3590",
-            "phone": "7036358658",
-            "email": "arif309mech@gmail.com",
-            "designation": "Assistant Professor",
-            "department": ""
+            "department": "6a606789279a06cbbc35491c"
           }
         ],
         "student": []
@@ -1522,186 +1617,6 @@
       "registrationCount": 0,
       "status": "PUBLISHED",
       "createdAt": "2026-11-28T09:15:37.359Z"
-    },
-    {
-      "_id": "6b068649461094d392bf683e",
-      "slug": "spot-painting",
-      "typeId": "6ac48691504ea7a3d264774a",
-      "typeCode": "COLORS",
-      "categoryId": "6ac48691504ea7a3d2647755",
-      "categoryName": "Creo Events",
-      "subcategoryId": null,
-      "subcategoryCode": null,
-      "subcategoryName": null,
-      "level": null,
-      "activityType": null,
-      "organizer": null,
-      "title": "Spot Painting",
-      "description": "<p><br></p><p>Get ready for an exciting artistic challenge where your creativity takes center stage! In this unique Painting Competition, participants will be given a concept on the spot and asked to express it through the medium of painting. This event challenges you to think quickly, adapt your ideas instantly, and translate them into a powerful visual representation.</p><p><br></p><p>Whether you're an experienced artist or a passionate enthusiast, this competition offers a chance to showcase your skills in interpreting and visualizing concepts under pressure. The themes may range from abstract to literal, emotional to conceptual, giving you the freedom to explore diverse styles and approaches. You’ll have limited time to paint, making this an exhilarating test of both your creativity and your ability to communicate a story visually.</p><p><br></p><p>The competition celebrates innovation, spontaneity, and the unique power of art to express complex ideas in a short period. Join us and let your imagination flow onto the canvas!</p>",
-      "inAssociationWith": [],
-      "outcomes": [],
-      "rules": [
-        "The event will take place on the spot, and participants will be assigned a theme by the competition In-charges for their painting.",
-        "The maximum time allowed to complete the painting is 1 hour and 30 minutes.",
-        "The painting must be done on an A3 size paper.",
-        "Participants can use either oil paints, wax crayons or water colours for their artwork.",
-        "Participants are required to bring their own materials, including brushes, paints, drawing sheets, and any other necessary supplies."
-      ],
-      "mode": "OFFLINE",
-      "venue": {
-        "name": "K L RAO BHAVAN - FOURTH FLOOR - Room: 406",
-        "address": "K L RAO BHAVAN - FOURTH FLOOR - Room: 406",
-        "link": "",
-        "venueType": "Indoor",
-        "building": "6a9157e024e42c26fe39ce22",
-        "floor": "6a927fd5e5ada1d6486c58f8",
-        "ground": null,
-        "roomNo": "406"
-      },
-      "participation": {
-        "type": "SINGLE",
-        "minTeamSize": 1,
-        "maxTeamSize": 1
-      },
-      "fee": {
-        "amount": 20000,
-        "currency": "INR"
-      },
-      "rounds": 1,
-      "schedule": {
-        "fromDate": "2027-01-09T04:00:00.000Z",
-        "toDate": "2027-01-09T11:00:00.000Z",
-        "regDeadline": "2027-01-09T11:00:00.000Z",
-        "startTime": "09:30",
-        "endTime": "16:30"
-      },
-      "coordinators": {
-        "faculty": [
-          {
-            "name": "B V V L KALA BHARATHI",
-            "empId": "534",
-            "phone": "7731051118",
-            "email": "kalabharathi.bvvl@adityauiniversity.in",
-            "designation": "Asst. Professor",
-            "department": "6a85739788bbb42c76f206c9"
-          },
-          {
-            "name": "BELLAPUKONDA SANTHI ANUSHA",
-            "empId": "6460",
-            "phone": "9550840707",
-            "email": "santhisrinivasaanusha@gmail.com",
-            "designation": "Asst. Professor",
-            "department": "6a2d21c680eaed50f356d3a5"
-          },
-          {
-            "name": "P UMA MAHESWARA RAO",
-            "empId": "4508",
-            "phone": "8919477900",
-            "email": "umasrinivasarao@gmail.com",
-            "designation": "Asst. Professor",
-            "department": "6a85913688bbb42c76f211d0"
-          },
-          {
-            "name": "G K S P PARVATHI DEVI",
-            "empId": "5627",
-            "phone": "8099797959",
-            "email": "5627@adityauniversity.in",
-            "designation": "LECTURER",
-            "department": "Computer Engineering"
-          }
-        ],
-        "student": []
-      },
-      "banner": null,
-      "capacity": 100,
-      "registrationCount": 0,
-      "status": "PUBLISHED",
-      "createdAt": "2026-11-25T06:55:05.434Z"
-    },
-    {
-      "_id": "6b0687e3461094d392bf6843",
-      "slug": "treasure-hunt",
-      "typeId": "6ac48691504ea7a3d264774a",
-      "typeCode": "COLORS",
-      "categoryId": "6ac48691504ea7a3d2647755",
-      "categoryName": "Creo Events",
-      "subcategoryId": null,
-      "subcategoryCode": null,
-      "subcategoryName": null,
-      "level": null,
-      "activityType": null,
-      "organizer": null,
-      "title": "Treasure Hunt",
-      "description": "<span style=\"font-size:12.0pt;line-height:107%;\nfont-family:&quot;Times New Roman&quot;,&quot;serif&quot;;mso-fareast-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-ansi-language:EN-IN;mso-fareast-language:EN-IN;mso-bidi-language:\nAR-SA\">A treasure hunt is a game, activity, or adventure that involves\nsearching for hidden objects or solving clues to find a \"treasure\" or\nreward. In this game mainly the teams have to identify and collect the clues\nwhich are hidden in so many places near college surroundings. They have to come\nwith the identified clues and reach the coordinators within the given time. It\nis often used for entertainment, education, team-building, or even promotional\npurposes. The concept of a treasure hunt captures a sense of mystery,\nchallenge, and discovery, making it popular across ages and cultures.</span>",
-      "inAssociationWith": [],
-      "outcomes": [],
-      "rules": [
-        "Maximum 4 members in each team are allowed.",
-        "Event will be conducted on the Spot.",
-        "There is a time limit of 2 1/2 Hrs for all the competing teams to find the treasure.",
-        "The clues are to be found in a particular order. A team cannot skip a clue. Skipping a clue leads to disqualification of the team.",
-        "An entire team must stay together. It cannot split up to find different clues. If a team splits, it will be penalized by a point penalty.",
-        "Participants must not interfere with other teams' progress or tamper with clues/items that do not belong to their team.",
-        "All the means used by the teams should be fair, in case of any violation of the rules or any use of unfair means, teams will be disqualified from the contest.",
-        "Any disputes must be reported to the organizers immediately; their decision is final.",
-        "Organizers reserve the right to modify the rules and regulations at any time.",
-        "The first team to find the final treasure and complete all tasks wins.",
-        "In case of a tie, additional tie-breaking rules or challenges will be announced."
-      ],
-      "mode": "OFFLINE",
-      "venue": {
-        "name": "RAMANUJAN BHAVAN - FIRST FLOOR - Room: 101",
-        "address": "RAMANUJAN BHAVAN - FIRST FLOOR - Room: 101",
-        "link": "",
-        "venueType": "Indoor",
-        "building": "6a8fce698883cdf968eba4ff",
-        "floor": "6a717aa5bad3214145097b7a",
-        "ground": null,
-        "roomNo": "101"
-      },
-      "participation": {
-        "type": "TEAM",
-        "minTeamSize": 1,
-        "maxTeamSize": 4
-      },
-      "fee": {
-        "amount": 50000,
-        "currency": "INR"
-      },
-      "rounds": 1,
-      "schedule": {
-        "fromDate": "2027-01-09T04:00:00.000Z",
-        "toDate": "2027-01-09T11:00:00.000Z",
-        "regDeadline": "2027-01-09T11:00:00.000Z",
-        "startTime": "09:30",
-        "endTime": "16:30"
-      },
-      "coordinators": {
-        "faculty": [
-          {
-            "name": "CHALANATI DURGA VENKATA PEDDINTLA KUMARI",
-            "empId": "5363",
-            "phone": "7989432687",
-            "email": "kumarichalanati30@gmail.com",
-            "designation": "Asst. Professor",
-            "department": "6a611610493b4d49ae3146f5"
-          },
-          {
-            "name": "DR.A SRAVANTHI PEDDINTI",
-            "empId": "4568",
-            "phone": "9618144449",
-            "email": "sravanthi.angara@gmail.com",
-            "designation": "Asst. Professor",
-            "department": "6a253271ce2068d0f5a843f4"
-          }
-        ],
-        "student": []
-      },
-      "banner": null,
-      "capacity": 100,
-      "registrationCount": 0,
-      "status": "PUBLISHED",
-      "createdAt": "2026-11-25T07:01:55.763Z"
     }
   ]
 }
