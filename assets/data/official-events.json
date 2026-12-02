@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T11:43:30.148Z",
+  "fetchedAt": "2026-12-02T09:29:03.780Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -22,14 +22,14 @@
       "rules": [],
       "mode": "OFFLINE",
       "venue": {
-        "name": "VISWESWARAYA BHAVAN - SEMINAR HALL",
-        "address": "VISWESWARAYA BHAVAN - SEMINAR HALL",
+        "name": "VISWESWARAYA BHAVAN - SEMINAR HALL - Room: 011",
+        "address": "VISWESWARAYA BHAVAN - SEMINAR HALL - Room: 011",
         "link": "",
         "venueType": "Indoor",
         "building": "6a9162c6e149b8fc25f1a9f9",
         "floor": "6a717ad8bad3214145097b7d",
         "ground": null,
-        "roomNo": ""
+        "roomNo": "011"
       },
       "participation": {
         "type": "SINGLE",
@@ -703,14 +703,14 @@
       ],
       "mode": "OFFLINE",
       "venue": {
-        "name": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 201",
-        "address": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 201",
+        "name": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 005",
+        "address": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 005",
         "link": "",
         "venueType": "Indoor",
         "building": "6a8fce698883cdf968eba4ff",
         "floor": "6a717ad8bad3214145097b7d",
         "ground": null,
-        "roomNo": "201"
+        "roomNo": "005"
       },
       "participation": {
         "type": "SINGLE",
@@ -794,14 +794,14 @@
       ],
       "mode": "OFFLINE",
       "venue": {
-        "name": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 011",
-        "address": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 011",
+        "name": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 005",
+        "address": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 005",
         "link": "",
         "venueType": "Indoor",
         "building": "6a8fce698883cdf968eba4ff",
         "floor": "6a717ad8bad3214145097b7d",
         "ground": null,
-        "roomNo": "011"
+        "roomNo": "005"
       },
       "participation": {
         "type": "TEAM",
@@ -864,14 +864,14 @@
       ],
       "mode": "OFFLINE",
       "venue": {
-        "name": "Cotton Bhavan - SEMINAR HALL - Room: 501",
-        "address": "Cotton Bhavan - SEMINAR HALL - Room: 501",
+        "name": "Cotton Bhavan - SEMINAR HALL - Room: 208",
+        "address": "Cotton Bhavan - SEMINAR HALL - Room: 208",
         "link": "",
         "venueType": "Indoor",
         "building": "6b091261f97581d382878ca3",
         "floor": "6a717ad8bad3214145097b7d",
         "ground": null,
-        "roomNo": "501"
+        "roomNo": "208"
       },
       "participation": {
         "type": "TEAM",
@@ -932,14 +932,14 @@
       "rules": [],
       "mode": "OFFLINE",
       "venue": {
-        "name": "RATAN TATA BHAVAN - SEMINAR HALL",
-        "address": "RATAN TATA BHAVAN - SEMINAR HALL",
+        "name": "RATAN TATA BHAVAN - SEMINAR HALL - Room: 006",
+        "address": "RATAN TATA BHAVAN - SEMINAR HALL - Room: 006",
         "link": "",
         "venueType": "Indoor",
         "building": "6a7177ecbad3214145097b74",
         "floor": "6a717ad8bad3214145097b7d",
         "ground": null,
-        "roomNo": ""
+        "roomNo": "006"
       },
       "participation": {
         "type": "SINGLE",
@@ -1000,14 +1000,14 @@
       "rules": [],
       "mode": "OFFLINE",
       "venue": {
-        "name": "RATAN TATA BHAVAN - SEMINAR HALL",
-        "address": "RATAN TATA BHAVAN - SEMINAR HALL",
+        "name": "RATAN TATA BHAVAN - SEMINAR HALL - Room: 006",
+        "address": "RATAN TATA BHAVAN - SEMINAR HALL - Room: 006",
         "link": "",
         "venueType": "Indoor",
         "building": "6a7177ecbad3214145097b74",
         "floor": "6a717ad8bad3214145097b7d",
         "ground": null,
-        "roomNo": ""
+        "roomNo": "006"
       },
       "participation": {
         "type": "TEAM",
@@ -1412,14 +1412,14 @@
       ],
       "mode": "OFFLINE",
       "venue": {
-        "name": "K L RAO BHAVAN - SEMINAR HALL - Room: 301",
-        "address": "K L RAO BHAVAN - SEMINAR HALL - Room: 301",
+        "name": "Cotton Bhavan - SEMINAR HALL - Room: 208",
+        "address": "Cotton Bhavan - SEMINAR HALL - Room: 208",
         "link": "",
         "venueType": "Indoor",
-        "building": "6a9157e024e42c26fe39ce22",
+        "building": "6b091261f97581d382878ca3",
         "floor": "6a717ad8bad3214145097b7d",
         "ground": null,
-        "roomNo": "301"
+        "roomNo": "208"
       },
       "participation": {
         "type": "TEAM",
@@ -1502,14 +1502,14 @@
       ],
       "mode": "OFFLINE",
       "venue": {
-        "name": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 100",
-        "address": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 100",
+        "name": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 005",
+        "address": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 005",
         "link": "",
         "venueType": "Indoor",
         "building": "6a8fce698883cdf968eba4ff",
         "floor": "6a717ad8bad3214145097b7d",
         "ground": null,
-        "roomNo": "100"
+        "roomNo": "005"
       },
       "participation": {
         "type": "SINGLE",
@@ -1570,14 +1570,14 @@
       "rules": [],
       "mode": "OFFLINE",
       "venue": {
-        "name": "RATAN TATA BHAVAN - SEMINAR HALL - Room: 001",
-        "address": "RATAN TATA BHAVAN - SEMINAR HALL - Room: 001",
+        "name": "RATAN TATA BHAVAN - SEMINAR HALL - Room: 006",
+        "address": "RATAN TATA BHAVAN - SEMINAR HALL - Room: 006",
         "link": "",
         "venueType": "Indoor",
         "building": "6a7177ecbad3214145097b74",
         "floor": "6a717ad8bad3214145097b7d",
         "ground": null,
-        "roomNo": "001"
+        "roomNo": "006"
       },
       "participation": {
         "type": "TEAM",
