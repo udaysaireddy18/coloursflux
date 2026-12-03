@@ -15,7 +15,6 @@ export const OFFICIAL_EVENTS_API = APP.officialEventsApi;
 export const OFFICIAL_EVENTS_SITE = APP.officialEventsSite;
 export const OFFICIAL_EVENTS_FILE = APP.officialEventsFile;
 
-const OFFICIAL_ORIGIN = 'https://colours.adityauniversity.in';
 const FESTIVAL_YEAR = new Date(FALLBACK_CONFIG.festival_start).getUTCFullYear() || 2027;
 
 /** Codes used by the official site's /events/:category/:subcategory/:slug routes. */
@@ -28,9 +27,14 @@ const CATEGORY_CODES = {
   creo: 'CREO',
 };
 
-/** Keep the smaller local artwork where we already have it; use the official banner otherwise. */
+/**
+ * Event artwork always comes from our own `assets/img/events/` library.
+ * The official feed's banner URLs are never used, so event cards keep the
+ * same look as the rest of ColoursFlux and no third-party images load.
+ */
 const LOCAL_ARTWORK = new Map([
   ...sampleEvents.filter((e) => e.slug && e.image_url).map((e) => [e.slug, e.image_url]),
+  // Culturals
   ['dance-non-classical-solo', 'assets/img/events/dance-solo.jpg'],
   ['dance-classical-solo', 'assets/img/events/dance-solo.jpg'],
   ['dance-classical-group', 'assets/img/events/dance-group.jpg'],
@@ -40,6 +44,16 @@ const LOCAL_ARTWORK = new Map([
   ['instrumental--solo', 'assets/img/events/instrumental.jpg'],
   ['instrumental--group', 'assets/img/events/instrumental.jpg'],
   ['skit---drama', 'assets/img/events/skit.jpg'],
+  // Sports
+  ['100-mts--women', 'assets/img/events/running.jpg'],
+  ['jumping---throwing', 'assets/img/events/jumping.jpg'],
+  ['football', 'assets/img/events/football-men.jpg'],
+  ['volleyball', 'assets/img/events/volleyball-men.jpg'],
+  ['basketball', 'assets/img/events/basketball-men.jpg'],
+  ['kabaddi', 'assets/img/events/kabaddi-men.jpg'],
+  ['kho-kho', 'assets/img/events/kho-kho-men.jpg'],
+  ['throwball', 'assets/img/events/throwball-women.jpg'],
+  ['table-tennis-singles', 'assets/img/events/table-tennis-singles-men.jpg'],
 ]);
 
 const VENUE_RULES = [
@@ -148,11 +162,7 @@ function venueFor(row) {
 
 function imageUrl(row) {
   const slug = row.slug || slugify(row.title);
-  const local = LOCAL_ARTWORK.get(slug);
-  if (local) return local;
-  const path = cleanText(row.banner?.url);
-  if (!path) return '';
-  return /^https?:\/\//i.test(path) ? path : `${OFFICIAL_ORIGIN}${path.startsWith('/') ? '' : '/'}${path}`;
+  return LOCAL_ARTWORK.get(slug) || '';
 }
 
 function participationOf(row) {
@@ -260,6 +270,7 @@ export function feedVersion(events) {
       e.event_date,
       e.start_time,
       e.venue_name,
+      e.image_url,
       e.description,
     ].join(':'))
     .join('|');
