@@ -31,6 +31,8 @@ const CATEGORY_CODES = {
  * Event artwork always comes from our own `assets/img/events/` library.
  * The official feed's banner URLs are never used, so event cards keep the
  * same look as the rest of ColoursFlux and no third-party images load.
+ * The pre-API photos are preferred wherever they exist, so the listing looks
+ * the same as it did before the official feed replaced the local schedule.
  */
 const LOCAL_ARTWORK = new Map([
   ...sampleEvents.filter((e) => e.slug && e.image_url).map((e) => [e.slug, e.image_url]),
@@ -45,16 +47,23 @@ const LOCAL_ARTWORK = new Map([
   ['instrumental--group', 'assets/img/events/instrumental.jpg'],
   ['skit---drama', 'assets/img/events/skit.jpg'],
   // Sports
-  ['100-mts--women', 'assets/img/events/running.jpg'],
+  ['running', 'assets/img/events/running.jpg'],
+  ['100-mts--women', 'assets/img/events/relay.jpg'],
   ['jumping---throwing', 'assets/img/events/jumping.jpg'],
   ['football', 'assets/img/events/football-men.jpg'],
   ['volleyball', 'assets/img/events/volleyball-men.jpg'],
   ['basketball', 'assets/img/events/basketball-men.jpg'],
   ['kabaddi', 'assets/img/events/kabaddi-men.jpg'],
-  ['kho-kho', 'assets/img/events/kho-kho-men.jpg'],
+  ['kho-kho', 'assets/img/events/kho-kho-women.webp'],
   ['throwball', 'assets/img/events/throwball-women.jpg'],
   ['table-tennis-singles', 'assets/img/events/table-tennis-singles-men.jpg'],
 ]);
+
+/**
+ * The three events shown on the home page when nobody marks a headline.
+ * They mirror the old featured strip: one dance, one music and one sport.
+ */
+const SPOTLIGHT_SLUGS = new Set(['dance-classical-group', 'singing--solo', 'football']);
 
 const VENUE_RULES = [
   [/ratan tata/i, 'loc-rtb'],
@@ -215,10 +224,11 @@ export function mapOfficialEvent(row) {
   const rules = ruleList(row);
   const venue = venueFor(row);
   const schedule = row.schedule || {};
+  const slug = row.slug || slugify(row.title) || row._id;
 
   return {
-    id: row._id || row.slug || slugify(row.title),
-    slug: row.slug || slugify(row.title) || row._id,
+    id: row._id || slug,
+    slug,
     title: cleanText(row.title) || 'Untitled event',
     description: [description, rules.length ? `Rules: ${rules.join(' • ')}` : ''].filter(Boolean).join('\n\n'),
     category: categoryKey(row),
@@ -237,7 +247,7 @@ export function mapOfficialEvent(row) {
     location_id: venue.id,
     location: venue,
     status: String(row.status || '').toUpperCase() === 'PUBLISHED' ? 'published' : 'cancelled',
-    featured: false,
+    featured: SPOTLIGHT_SLUGS.has(slug),
     official_updated_at: row.updatedAt || row.createdAt || null,
     official_url: officialEventUrl(row),
     official_api_url: OFFICIAL_EVENTS_API,
@@ -271,6 +281,7 @@ export function feedVersion(events) {
       e.start_time,
       e.venue_name,
       e.image_url,
+      e.featured,
       e.description,
     ].join(':'))
     .join('|');
