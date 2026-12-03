@@ -1,7 +1,232 @@
 {
-  "fetchedAt": "2026-12-02T09:29:03.780Z",
+  "fetchedAt": "2026-12-03T11:57:02.690Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
+    {
+      "_id": "6b091526f97581d382878ce2",
+      "slug": "dance-classical-group",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647753",
+      "categoryName": "Culturals Events",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "academicYear": "2026-2027",
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Dance(Classical-Group)",
+      "description": "<p data-pm-slice=\"1 1 []\">Showcase your talent, grace, and passion for Indian classical dance! The Classical Dance Competition provides a vibrant platform for participants to express their artistic skills through traditional movements, rhythmic footwork, expressive gestures, and captivating performances.</p>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [],
+      "department": [],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "RATAN TATA BHAVAN - SEMINAR HALL - Room: 006",
+        "address": "RATAN TATA BHAVAN - SEMINAR HALL - Room: 006",
+        "link": "",
+        "venueType": "Indoor",
+        "building": "6a7177ecbad3214145097b74",
+        "floor": "6a717ad8bad3214145097b7d",
+        "ground": null,
+        "roomNo": "006"
+      },
+      "participation": {
+        "type": "TEAM",
+        "minTeamSize": 3,
+        "maxTeamSize": 15
+      },
+      "fee": {
+        "amount": 100000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-07T04:30:00.000Z",
+        "toDate": "2027-01-07T10:30:00.000Z",
+        "regDeadline": "2027-01-07T10:30:00.000Z",
+        "startTime": "10:00",
+        "endTime": "16:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "BOTAMANCHI PRAMEELA RANI",
+            "empId": "5924",
+            "phone": "9133487316",
+            "email": "prameela566@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "6a8590f988bbb42c76f211cf"
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1795861076979-e4143689-Classical_Dance_Group_at_Youth_Festival.png",
+        "key": "1795861076979-e4143689-Classical_Dance_Group_at_Youth_Festival.png"
+      },
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-11-27T05:29:10.791Z"
+    },
+    {
+      "_id": "6b091493f97581d382878cd1",
+      "slug": "dance-classical-solo",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647753",
+      "categoryName": "Culturals Events",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "academicYear": "2026-2027",
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Dance(Classical-solo)",
+      "description": "<p data-pm-slice=\"1 1 []\">Showcase your talent, grace, and passion for Indian classical dance! The Classical Dance Competition provides a vibrant platform for participants to express their artistic skills through traditional movements, rhythmic footwork, expressive gestures, and captivating performances.</p>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [],
+      "department": [
+        {
+          "_id": "6a9a9a319b972428eaa3ddc6",
+          "name": "BCA",
+          "alternativeNames": "117"
+        },
+        {
+          "_id": "6a929b7d6a55f539bd3b9f5f",
+          "name": "SOP",
+          "alternativeNames": "BP,PH,PQ,PC"
+        },
+        {
+          "_id": "6a911360d31618dba723c025",
+          "name": "FS",
+          "alternativeNames": "CS & DF,FIS,CFS,FS"
+        },
+        {
+          "_id": "6a9112d7d31618dba723c024",
+          "name": "MCA"
+        },
+        {
+          "_id": "6a67007924146819830da65a",
+          "name": "IOT",
+          "alternativeNames": "CSE-IOT"
+        },
+        {
+          "_id": "6a67007324146819830da659",
+          "name": "DS",
+          "alternativeNames": "CSE-DS"
+        },
+        {
+          "_id": "6a64785ab5c75ed0c4bdd910",
+          "name": "PT"
+        },
+        {
+          "_id": "6a647840b5c75ed0c4bdd90f",
+          "name": "Min.E"
+        },
+        {
+          "_id": "6a647839b5c75ed0c4bdd90e",
+          "name": "ME",
+          "alternativeNames": "MEC"
+        },
+        {
+          "_id": "6a647830b5c75ed0c4bdd90d",
+          "name": "IT"
+        },
+        {
+          "_id": "6a647829b5c75ed0c4bdd90c",
+          "name": "SOB",
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+        },
+        {
+          "_id": "6a647820b5c75ed0c4bdd90b",
+          "name": "EEE"
+        },
+        {
+          "_id": "6a63368e29a814639ba8a553",
+          "name": "MS",
+          "alternativeNames": "BBA-FT-EY"
+        },
+        {
+          "_id": "6a63366a29a814639ba8a552",
+          "name": "AIML",
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+        },
+        {
+          "_id": "6a6335ad29a814639ba8a551",
+          "name": "Ag.E",
+          "alternativeNames": "AG"
+        },
+        {
+          "_id": "6a6335a029a814639ba8a550",
+          "name": "ECE"
+        },
+        {
+          "_id": "6a63359029a814639ba8a54f",
+          "name": "CSE",
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+        },
+        {
+          "_id": "6a63357f29a814639ba8a54e",
+          "name": "CE",
+          "alternativeNames": "CIV"
+        }
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "RATAN TATA BHAVAN - SEMINAR HALL - Room: 006",
+        "address": "RATAN TATA BHAVAN - SEMINAR HALL - Room: 006",
+        "link": "",
+        "venueType": "Indoor",
+        "building": "6a7177ecbad3214145097b74",
+        "floor": "6a717ad8bad3214145097b7d",
+        "ground": null,
+        "roomNo": "006"
+      },
+      "participation": {
+        "type": "SINGLE",
+        "minTeamSize": 1,
+        "maxTeamSize": 1
+      },
+      "fee": {
+        "amount": 30000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-07T04:30:00.000Z",
+        "toDate": "2027-01-07T10:30:00.000Z",
+        "regDeadline": "2027-01-07T10:30:00.000Z",
+        "startTime": "10:00",
+        "endTime": "16:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "BOTAMANCHI PRAMEELA RANI",
+            "empId": "5924",
+            "phone": "9133487316",
+            "email": "prameela566@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "6a8590f988bbb42c76f211cf"
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1795862255824-7dae10d9-Vibrant_Classical_Dance_Solo_Festival_Poster.png",
+        "key": "1795862255824-7dae10d9-Vibrant_Classical_Dance_Solo_Festival_Poster.png"
+      },
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-11-27T05:26:43.148Z"
+    },
     {
       "_id": "6b091659f97581d382878cf6",
       "slug": "dance-non-classical-solo",
@@ -12,6 +237,7 @@
       "subcategoryId": null,
       "subcategoryCode": null,
       "subcategoryName": null,
+      "academicYear": "2026-2027",
       "level": null,
       "activityType": null,
       "organizer": null,
@@ -20,6 +246,92 @@
       "inAssociationWith": [],
       "outcomes": [],
       "rules": [],
+      "department": [
+        {
+          "_id": "6a9a9a319b972428eaa3ddc6",
+          "name": "BCA",
+          "alternativeNames": "117"
+        },
+        {
+          "_id": "6a929b7d6a55f539bd3b9f5f",
+          "name": "SOP",
+          "alternativeNames": "BP,PH,PQ,PC"
+        },
+        {
+          "_id": "6a911360d31618dba723c025",
+          "name": "FS",
+          "alternativeNames": "CS & DF,FIS,CFS,FS"
+        },
+        {
+          "_id": "6a9112d7d31618dba723c024",
+          "name": "MCA"
+        },
+        {
+          "_id": "6a67007924146819830da65a",
+          "name": "IOT",
+          "alternativeNames": "CSE-IOT"
+        },
+        {
+          "_id": "6a67007324146819830da659",
+          "name": "DS",
+          "alternativeNames": "CSE-DS"
+        },
+        {
+          "_id": "6a64785ab5c75ed0c4bdd910",
+          "name": "PT"
+        },
+        {
+          "_id": "6a647840b5c75ed0c4bdd90f",
+          "name": "Min.E"
+        },
+        {
+          "_id": "6a647839b5c75ed0c4bdd90e",
+          "name": "ME",
+          "alternativeNames": "MEC"
+        },
+        {
+          "_id": "6a647830b5c75ed0c4bdd90d",
+          "name": "IT"
+        },
+        {
+          "_id": "6a647829b5c75ed0c4bdd90c",
+          "name": "SOB",
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+        },
+        {
+          "_id": "6a647820b5c75ed0c4bdd90b",
+          "name": "EEE"
+        },
+        {
+          "_id": "6a63368e29a814639ba8a553",
+          "name": "MS",
+          "alternativeNames": "BBA-FT-EY"
+        },
+        {
+          "_id": "6a63366a29a814639ba8a552",
+          "name": "AIML",
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+        },
+        {
+          "_id": "6a6335ad29a814639ba8a551",
+          "name": "Ag.E",
+          "alternativeNames": "AG"
+        },
+        {
+          "_id": "6a6335a029a814639ba8a550",
+          "name": "ECE"
+        },
+        {
+          "_id": "6a63359029a814639ba8a54f",
+          "name": "CSE",
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+        },
+        {
+          "_id": "6a63357f29a814639ba8a54e",
+          "name": "CE",
+          "alternativeNames": "CIV"
+        }
+      ],
       "mode": "OFFLINE",
       "venue": {
         "name": "VISWESWARAYA BHAVAN - SEMINAR HALL - Room: 011",
@@ -38,13 +350,15 @@
       },
       "fee": {
         "amount": 30000,
+        "maleAmount": 30000,
+        "femaleAmount": 30000,
         "currency": "INR"
       },
       "rounds": 1,
       "schedule": {
-        "fromDate": "2026-01-07T04:30:00.000Z",
-        "toDate": "2026-01-08T10:30:00.000Z",
-        "regDeadline": "2026-01-08T10:30:00.000Z",
+        "fromDate": "2027-01-07T04:30:00.000Z",
+        "toDate": "2027-01-07T10:30:00.000Z",
+        "regDeadline": "2027-01-07T10:30:00.000Z",
         "startTime": "10:00",
         "endTime": "16:00"
       },
@@ -68,615 +382,336 @@
       "capacity": 100,
       "registrationCount": 0,
       "status": "PUBLISHED",
-      "createdAt": "2026-11-27T05:34:17.240Z"
+      "createdAt": "2026-11-27T05:34:17.240Z",
+      "genderCategories": [
+        "Both"
+      ],
+      "genderCategory": "Both"
     },
     {
-      "_id": "6b0e9d3a59b7959a8ac62575",
-      "slug": "100-mts--women",
+      "_id": "6b0a9ac459b7959a8ac5c3a5",
+      "slug": "dance-western-folk-hiphop--group",
       "typeId": "6ac48691504ea7a3d264774a",
       "typeCode": "COLORS",
-      "categoryId": "6ac48691504ea7a3d2647754",
-      "categoryName": "Sports & Games",
+      "categoryId": "6ac48691504ea7a3d2647753",
+      "categoryName": "Culturals Events",
       "subcategoryId": null,
       "subcategoryCode": null,
       "subcategoryName": null,
+      "academicYear": "2026-2027",
       "level": null,
       "activityType": null,
       "organizer": null,
-      "title": "Relay",
-      "description": "Relay",
+      "title": "Dance(Western/folk/HipHop) Group",
+      "description": "<p data-pm-slice=\"1 1 []\">Get ready to groove, express yourself, and set the stage on fire! The Non-Classical Dance Competition offers an exciting platform for participants to showcase their creativity, energy, rhythm, and dancing talent through various dance styles.</p><p>From energetic freestyle to contemporary, hip-hop, Bollywood, and western dance, bring your unique moves and electrifying performances to the stage.</p>",
       "inAssociationWith": [],
       "outcomes": [],
-      "rules": [
-        "rule1",
-        "rule2"
+      "rules": [],
+      "department": [
+        {
+          "_id": "6a9a9a319b972428eaa3ddc6",
+          "name": "BCA",
+          "alternativeNames": "117"
+        },
+        {
+          "_id": "6a929b7d6a55f539bd3b9f5f",
+          "name": "SOP",
+          "alternativeNames": "BP,PH,PQ,PC"
+        },
+        {
+          "_id": "6a911360d31618dba723c025",
+          "name": "FS",
+          "alternativeNames": "CS & DF,FIS,CFS,FS"
+        },
+        {
+          "_id": "6a9112d7d31618dba723c024",
+          "name": "MCA"
+        },
+        {
+          "_id": "6a67007924146819830da65a",
+          "name": "IOT",
+          "alternativeNames": "CSE-IOT"
+        },
+        {
+          "_id": "6a67007324146819830da659",
+          "name": "DS",
+          "alternativeNames": "CSE-DS"
+        },
+        {
+          "_id": "6a64785ab5c75ed0c4bdd910",
+          "name": "PT"
+        },
+        {
+          "_id": "6a647840b5c75ed0c4bdd90f",
+          "name": "Min.E"
+        },
+        {
+          "_id": "6a647839b5c75ed0c4bdd90e",
+          "name": "ME",
+          "alternativeNames": "MEC"
+        },
+        {
+          "_id": "6a647830b5c75ed0c4bdd90d",
+          "name": "IT"
+        },
+        {
+          "_id": "6a647829b5c75ed0c4bdd90c",
+          "name": "SOB",
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+        },
+        {
+          "_id": "6a647820b5c75ed0c4bdd90b",
+          "name": "EEE"
+        },
+        {
+          "_id": "6a63368e29a814639ba8a553",
+          "name": "MS",
+          "alternativeNames": "BBA-FT-EY"
+        },
+        {
+          "_id": "6a63366a29a814639ba8a552",
+          "name": "AIML",
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+        },
+        {
+          "_id": "6a6335ad29a814639ba8a551",
+          "name": "Ag.E",
+          "alternativeNames": "AG"
+        },
+        {
+          "_id": "6a6335a029a814639ba8a550",
+          "name": "ECE"
+        },
+        {
+          "_id": "6a63359029a814639ba8a54f",
+          "name": "CSE",
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+        },
+        {
+          "_id": "6a63357f29a814639ba8a54e",
+          "name": "CE",
+          "alternativeNames": "CIV"
+        }
       ],
       "mode": "OFFLINE",
       "venue": {
-        "name": "KLB GROUND",
-        "address": "KLB GROUND",
-        "link": "",
-        "venueType": "Outdoor",
-        "building": null,
-        "floor": null,
-        "ground": "6a717bbfbad3214145097b7f",
-        "roomNo": ""
-      },
-      "participation": {
-        "type": "SINGLE",
-        "minTeamSize": 1,
-        "maxTeamSize": 1
-      },
-      "fee": {
-        "amount": 20000,
-        "currency": "INR"
-      },
-      "rounds": 1,
-      "schedule": {
-        "fromDate": "2027-01-07T00:30:00.000Z",
-        "toDate": "2027-01-09T04:30:00.000Z",
-        "regDeadline": "2027-01-09T04:30:00.000Z",
-        "startTime": "06:00",
-        "endTime": "10:00"
-      },
-      "coordinators": {
-        "faculty": [
-          {
-            "name": "GOLLAPALLI VEERA SATYA SRINIVAS",
-            "empId": "4720",
-            "phone": "9959406080",
-            "email": "veerasrinivasasrinivas@gmail.com",
-            "designation": "Assistant Professor",
-            "department": "6a8576c288bbb42c76f206cf"
-          }
-        ],
-        "student": []
-      },
-      "banner": {
-        "url": "/uploads/central_events/2026-2027/events/1796122522693-9a8732b0-Girls____Sports_Relay_Baton_Handoff.png",
-        "key": "1796122522693-9a8732b0-Girls____Sports_Relay_Baton_Handoff.png"
-      },
-      "capacity": 100,
-      "registrationCount": 0,
-      "status": "PUBLISHED",
-      "createdAt": "2026-12-01T10:11:06.188Z"
-    },
-    {
-      "_id": "6b0ea86459b7959a8ac62aa9",
-      "slug": "jumping---throwing",
-      "typeId": "6ac48691504ea7a3d264774a",
-      "typeCode": "COLORS",
-      "categoryId": "6ac48691504ea7a3d2647754",
-      "categoryName": "Sports & Games",
-      "subcategoryId": null,
-      "subcategoryCode": null,
-      "subcategoryName": null,
-      "level": null,
-      "activityType": null,
-      "organizer": null,
-      "title": "Jumping & Throwing",
-      "description": "Jumping &amp; Throwing",
-      "inAssociationWith": [],
-      "outcomes": [],
-      "rules": [
-        "rule1",
-        "rule2"
-      ],
-      "mode": "OFFLINE",
-      "venue": {
-        "name": "BPD GROUND",
-        "address": "BPD GROUND",
-        "link": "",
-        "venueType": "Outdoor",
-        "building": null,
-        "floor": null,
-        "ground": "6a717bacbad3214145097b7e",
-        "roomNo": ""
-      },
-      "participation": {
-        "type": "SINGLE",
-        "minTeamSize": 1,
-        "maxTeamSize": 1
-      },
-      "fee": {
-        "amount": 20000,
-        "currency": "INR"
-      },
-      "rounds": 1,
-      "schedule": {
-        "fromDate": "2027-01-07T01:30:00.000Z",
-        "toDate": "2027-01-09T04:30:00.000Z",
-        "regDeadline": "2027-01-09T04:30:00.000Z",
-        "startTime": "07:00",
-        "endTime": "10:00"
-      },
-      "coordinators": {
-        "faculty": [
-          {
-            "name": "GOKEDA SIMHADRI",
-            "empId": "6981",
-            "phone": "9553451345",
-            "email": "simhadri.g@adityauniversity.in",
-            "designation": "Web Developer",
-            "department": "6a28f757d5029481a02b577e"
-          }
-        ],
-        "student": [],
-        "school": []
-      },
-      "banner": {
-        "url": "/uploads/central_events/2026-2027/events/1796122722260-b40b0d3e-Jumping_and_Throwing_Champions.png",
-        "key": "1796122722260-b40b0d3e-Jumping_and_Throwing_Champions.png"
-      },
-      "capacity": 100,
-      "registrationCount": 0,
-      "status": "PUBLISHED",
-      "createdAt": "2026-12-01T10:58:44.037Z"
-    },
-    {
-      "_id": "6afa921bb89566e95c2e590b",
-      "slug": "running",
-      "typeId": "6ac48691504ea7a3d264774a",
-      "typeCode": "COLORS",
-      "categoryId": "6ac48691504ea7a3d2647754",
-      "categoryName": "Sports & Games",
-      "subcategoryId": null,
-      "subcategoryCode": null,
-      "subcategoryName": null,
-      "level": null,
-      "activityType": null,
-      "organizer": null,
-      "title": "Running",
-      "description": "100 Mts (Men) Running",
-      "inAssociationWith": [],
-      "outcomes": [],
-      "rules": [
-        "rule 1"
-      ],
-      "mode": "OFFLINE",
-      "venue": {
-        "name": "INCUBATION CENTRE - FOURTH FLOOR - Room: 101",
-        "address": "INCUBATION CENTRE - FOURTH FLOOR - Room: 101",
+        "name": "VISWESWARAYA BHAVAN - SEMINAR HALL - Room: 011",
+        "address": "VISWESWARAYA BHAVAN - SEMINAR HALL - Room: 011",
         "link": "",
         "venueType": "Indoor",
-        "building": "6a92650624e42c26fe3c0e27",
-        "floor": "6a927fd5e5ada1d6486c58f8",
+        "building": "6a9162c6e149b8fc25f1a9f9",
+        "floor": "6a717ad8bad3214145097b7d",
         "ground": null,
-        "roomNo": "101"
-      },
-      "participation": {
-        "type": "SINGLE",
-        "minTeamSize": 1,
-        "maxTeamSize": 1
-      },
-      "fee": {
-        "amount": 20000,
-        "currency": "INR"
-      },
-      "rounds": 1,
-      "schedule": {
-        "fromDate": "2027-01-07T02:30:00.000Z",
-        "toDate": "2027-01-09T11:30:00.000Z",
-        "regDeadline": "2027-01-09T11:30:00.000Z",
-        "startTime": "08:00",
-        "endTime": "17:00"
-      },
-      "coordinators": {
-        "faculty": [
-          {
-            "empId": "2842",
-            "name": "DR. NEMUKURI RAVI",
-            "designation": "Hod",
-            "department": "PHYSICAL EDUCATION",
-            "phone": "9912393905",
-            "email": "2842@adityauniversity.in"
-          },
-          {
-            "empId": "5615",
-            "name": "BANDA S N V RAMANAMURTHY",
-            "designation": "Assistant Professor",
-            "department": "",
-            "phone": "9989591150",
-            "email": "ramanamurthy.banda@gmail.com"
-          }
-        ],
-        "student": []
-      },
-      "banner": {
-        "url": "/uploads/central_events/2026-2027/events/1796122550940-36a54067-Women___s_Running_Event_Sprint.png",
-        "key": "1796122550940-36a54067-Women___s_Running_Event_Sprint.png"
-      },
-      "capacity": 100,
-      "registrationCount": 1,
-      "status": "PUBLISHED",
-      "createdAt": "2026-11-16T05:18:19.408Z"
-    },
-    {
-      "_id": "6b0664bc461094d392bf6568",
-      "slug": "spot-photography",
-      "typeId": "6ac48691504ea7a3d264774a",
-      "typeCode": "COLORS",
-      "categoryId": "6ac48691504ea7a3d2647755",
-      "categoryName": "Creo Events",
-      "subcategoryId": null,
-      "subcategoryCode": null,
-      "subcategoryName": null,
-      "level": null,
-      "activityType": null,
-      "organizer": null,
-      "title": "Spot Photography",
-      "description": "<span lang=\"EN-US\" style=\"font-size:11.0pt;font-family:\n&quot;Calibri&quot;,&quot;sans-serif&quot;;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:\nCalibri;mso-fareast-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;\nmso-bidi-font-family:&quot;Times New Roman&quot;;mso-bidi-theme-font:minor-bidi;\nmso-ansi-language:EN-US;mso-fareast-language:EN-US;mso-bidi-language:AR-SA\">Spot\nphotography refers to a style or technique of photography that focuses on\ncapturing specific subjects or moments with precision and clarity. It\nemphasizes isolating a subject from its surroundings, often using techniques\nlike Selective Focus: Highlighting a particular object while blurring the\nbackground (shallow depth of field). Spot Lighting: Using focused light to draw\nattention to the subject, creating dramatic contrast. Composition: Carefully\nframing the subject to make it the central point of interest in the image. Spot\nphotography can be used to tell a story, emphasize details, or evoke strong\nemotions by concentrating on a single subject, object, or scene in a larger\ncontext. Come and show case your photography talent and win exciting prizes in colours\n2027.</span>",
-      "inAssociationWith": [],
-      "outcomes": [],
-      "rules": [
-        "The team size can be of minimum 1 to maximum 2 participant(s).",
-        "Participant(s) must be of age 18+.",
-        "Teams should bring their own camera (e.g., DSLR, digital camera, or smartphone etc.) and accessories (e.g., tripods, flashes, or drones etc.).",
-        "The photos need to be original work and align with the contest’s intended theme that will be revealed only at the start of the event.",
-        "Participants may be given a set amount of time (e.g., 1 hour, 3 hours) to complete their submissions.",
-        "Photographers need to capture designated subjects or scenes within the Aditya University, Surampalem campus only.",
-        "Submissions must be digital images (JPEG, TIFF, PNG, etc.).",
-        "Each team should submit two photos, a geo-tagged photo and a non geo-tagged one.",
-        "The digital photos need to be submitted physically to the event coordinators only.",
-        "Images need to be of high-definition resolution.",
-        "The image should be unaltered, editing and digital enhancements are not allowed.",
-        "Photos need to be submitted without watermarks or logos.",
-        "By entering the event, photographers may consent to have their photos used in promotional materials.",
-        "Submitted photos are often judged by a panel of expert judges based on composition, creativity, originality in relation to the theme.",
-        "Organizers may disqualify entries for not following rules, including inappropriate content (e.g., offensive material).",
-        "Participants should respect other photographers, event organizers, and people in the environment. Disruptive behavior may lead to disqualification.",
-        "Safety should be a priority, especially when taking photos in crowded or potentially dangerous environments."
-      ],
-      "mode": "OFFLINE",
-      "venue": {
-        "name": "RATAN TATA BHAVAN - SECOND FLOOR - Room: 210",
-        "address": "RATAN TATA BHAVAN - SECOND FLOOR - Room: 210",
-        "link": "",
-        "venueType": "Indoor",
-        "building": "6a7177ecbad3214145097b74",
-        "floor": "6a717ab0bad3214145097b7b",
-        "ground": null,
-        "roomNo": "210"
+        "roomNo": "011"
       },
       "participation": {
         "type": "TEAM",
-        "minTeamSize": 1,
-        "maxTeamSize": 2
+        "minTeamSize": 3,
+        "maxTeamSize": 15
       },
       "fee": {
-        "amount": 30000,
+        "amount": 100000,
         "currency": "INR"
       },
       "rounds": 1,
       "schedule": {
-        "fromDate": "2027-01-07T04:00:00.000Z",
-        "toDate": "2027-01-07T11:00:00.000Z",
-        "regDeadline": "2027-01-07T11:00:00.000Z",
-        "startTime": "09:30",
-        "endTime": "16:30"
+        "fromDate": "2027-01-07T04:30:00.000Z",
+        "toDate": "2027-01-08T10:30:00.000Z",
+        "regDeadline": "2027-01-08T10:30:00.000Z",
+        "startTime": "10:00",
+        "endTime": "16:00"
       },
       "coordinators": {
         "faculty": [
           {
-            "name": "BLESSON JABEZ DORSEE B",
-            "empId": "6698",
-            "phone": "9498813160",
-            "email": "jabezsrinivasab@gmail.com",
-            "designation": "Asst. Professor",
-            "department": "6a2d21c680eaed50f356d3a5"
-          },
-          {
-            "name": "DASARI NAGASEN",
-            "empId": "4390",
-            "phone": "9000818073",
-            "email": "nagasenpharma@gmail.com",
-            "designation": "Asst. Professor",
-            "department": "6a23f57eb547202ffc189d47"
-          },
-          {
-            "name": "DR. SANTHOSHKUMAR R",
-            "empId": "6016",
-            "phone": "9092551311",
-            "email": "santhoshsrinivasar@gmail.com",
-            "designation": "Asst. Professor Of Physics",
-            "department": "6a8573e488bbb42c76f206cb"
-          }
-        ],
-        "student": []
-      },
-      "banner": null,
-      "capacity": 100,
-      "registrationCount": 0,
-      "status": "PUBLISHED",
-      "createdAt": "2026-11-25T04:31:56.396Z"
-    },
-    {
-      "_id": "6b067704461094d392bf677b",
-      "slug": "sahityam",
-      "typeId": "6ac48691504ea7a3d264774a",
-      "typeCode": "COLORS",
-      "categoryId": "6ac48691504ea7a3d2647755",
-      "categoryName": "Creo Events",
-      "subcategoryId": null,
-      "subcategoryCode": null,
-      "subcategoryName": null,
-      "level": null,
-      "activityType": null,
-      "organizer": null,
-      "title": "Sahityam",
-      "description": "<p class=\"MsoNormal\" style=\"margin-bottom:0cm;margin-bottom:.0001pt;text-align:\njustify;line-height:normal\"><span style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,&quot;serif&quot;;\nmso-fareast-font-family:&quot;Times New Roman&quot;;color:black;mso-fareast-language:\nEN-IN\">\"Sahityam\" is a Sanskrit word that broadly translates to\n\"literature\" in English. It refers to any form of written or oral\nexpression that has literary, cultural, or artistic value. It encompasses a\nwide range of genres, including poetry, prose, drama, essays, and epics.<br>\n<br>\nIn Indian tradition, sahityam is often associated with works that convey\nbeauty, truth, and emotions while adhering to linguistic and aesthetic\nprinciples. It is an integral part of Indian culture, showcasing the richness\nof languages like Sanskrit, Hindi, Tamil, Telugu, and many others.<br>\n<br>\nAs a part of Colours Youth Cultural fest 2027 held at Aditya University, We invite\ninterested candidates who can express their talent in sahityam in Telugu/Hindi.<o:p></o:p></span></p>",
-      "inAssociationWith": [],
-      "outcomes": [],
-      "rules": [
-        "There will be 3 categories in sahityam event: Stories, Poems, and Cartoons.",
-        "Your literature must be either in Telugu or Hindi.",
-        "A participant cannot send more than 1 entry in each category.",
-        "Your literature should be close to nativity of either Telugu/Hindi.",
-        "Stories must not exceed 1000 words, poems must not exceed 500 words.",
-        "Stories /Poems/ Cartoons that you present must not have printed elsewhere.",
-        "Poems/Stories/ Cartoons must be of your own.",
-        "Submissions should be hand written and in PDF format only."
-      ],
-      "mode": "OFFLINE",
-      "venue": {
-        "name": "RATAN TATA BHAVAN - SECOND FLOOR - Room: 212",
-        "address": "RATAN TATA BHAVAN - SECOND FLOOR - Room: 212",
-        "link": "",
-        "venueType": "Indoor",
-        "building": "6a7177ecbad3214145097b74",
-        "floor": "6a717ab0bad3214145097b7b",
-        "ground": null,
-        "roomNo": "212"
-      },
-      "participation": {
-        "type": "SINGLE",
-        "minTeamSize": 1,
-        "maxTeamSize": 1
-      },
-      "fee": {
-        "amount": 10000,
-        "currency": "INR"
-      },
-      "rounds": 1,
-      "schedule": {
-        "fromDate": "2027-01-07T04:00:00.000Z",
-        "toDate": "2027-01-07T11:00:00.000Z",
-        "regDeadline": "2027-01-07T11:00:00.000Z",
-        "startTime": "09:30",
-        "endTime": "16:30"
-      },
-      "coordinators": {
-        "faculty": [
-          {
-            "name": "MARISETTI SRI DURGA",
-            "empId": "6010",
-            "phone": "8309536263",
-            "email": "sridurga815@gmail.com",
+            "name": "PARAMESWARAKUMAR GOTTALA",
+            "empId": "5663",
+            "phone": "9030611337",
+            "email": "gottalasrinivasagottala@gmail.com",
             "designation": "Assistant Professor",
-            "department": "6a85765b88bbb42c76f206cc"
-          },
-          {
-            "name": "VANGALA V SRIMANNARAYANA",
-            "empId": "3620",
-            "phone": "9000966106",
-            "email": "srimannarayana.94@gmail.com",
-            "designation": "Asst. Professor",
-            "department": "6a264f796316f193692d78b1"
+            "department": "6a85766a88bbb42c76f206cd"
           }
         ],
         "student": []
       },
-      "banner": null,
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1795862341823-13ad3479-Colours_Youth_Festival_Dance_Crew.png",
+        "key": "1795862341823-13ad3479-Colours_Youth_Festival_Dance_Crew.png"
+      },
       "capacity": 100,
       "registrationCount": 0,
       "status": "PUBLISHED",
-      "createdAt": "2026-11-25T05:49:56.550Z"
+      "createdAt": "2026-11-28T09:11:32.858Z"
     },
     {
-      "_id": "6b06796c461094d392bf67af",
-      "slug": "mehandi",
+      "_id": "6ad1c00ec25496c92d510a29",
+      "slug": "instrumental--group",
       "typeId": "6ac48691504ea7a3d264774a",
       "typeCode": "COLORS",
-      "categoryId": "6ac48691504ea7a3d2647755",
-      "categoryName": "Creo Events",
+      "categoryId": "6ac48691504ea7a3d2647753",
+      "categoryName": "Culturals Events",
       "subcategoryId": null,
       "subcategoryCode": null,
       "subcategoryName": null,
+      "academicYear": "2026-2027",
       "level": null,
       "activityType": null,
       "organizer": null,
-      "title": "Mehandi",
-      "description": "<p class=\"MsoNormal\" style=\"margin-bottom:0cm;margin-bottom:.0001pt;text-align:\njustify;line-height:normal\"><span style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,&quot;serif&quot;;\nmso-fareast-font-family:&quot;Times New Roman&quot;;color:black;mso-fareast-language:\nEN-IN\">A Mehandi competition is an exciting and creative event where\nparticipants compete to create the most intricate, beautiful, and unique henna\ndesigns. This competition highlights the art of henna and bring out the\nparticipants' skill, creativity, and artistry.<o:p></o:p></span></p>\n\n<span style=\"font-size:12.0pt;line-height:107%;font-family:&quot;Times New Roman&quot;,&quot;serif&quot;;\nmso-fareast-font-family:&quot;Times New Roman&quot;;color:black;mso-ansi-language:EN-IN;\nmso-fareast-language:EN-IN;mso-bidi-language:AR-SA\"><br>\nGet ready to showcase your creativity and skills at the Mehandi Competition\nduring our exciting National level Youth Cultural Fest COLOURS 2027. This event\ncelebrates the timeless art of henna, where participants compete to create\nstunning, intricate designs in a lively and energetic atmosphere.</span>",
+      "title": "Instrumental (Group)",
+      "description": "<p>Unleash your passion for music and let the stage be your canvas at the Rock Band Competition. Get ready to witness a mesmerizing blend of musical talent as students showcase their skills in Rock Band Performances. From soulful melodies to adrenaline-pumping rock anthems, this event promises to captivate every music lover in the audience. Experience the raw energy and unmatched synergy of student bands as they set the stage ablaze with 30-minute performances filled with dynamic rhythms and electrifying vibes.</p>",
       "inAssociationWith": [],
       "outcomes": [],
       "rules": [
-        "Participation should be Solo",
-        "Participants can apply Mehandi on their own hand or any other person’s hand, Participant should bring other person.",
-        "Mehandi design should be creative and unique.",
-        "Participants must start with a blank canvas (clean hands).",
-        "Mehandi design should be portrayed on one hand till elbow.",
-        "Mehandi design must cover one hand and also must be covering both side of palm.",
-        "The participants need to bring their own materials (Mehandi cones & other materials).",
-        "Time duration to complete the Mehandi will be one hour. No extra time will be provided.",
-        "Judging will be based on overall appearance, creativity and design."
+        "Each performance is limited to 30 minutes, including setup and sound check.",
+        "Each band must consist of 4-10 members.",
+        "Participants must bring their own instruments, accessories, and required gear.",
+        "Power sockets, microphones, amplifiers, and a basic sound setup will be provided.",
+        "Participants must ensure their instruments are compatible with the provided setup.",
+        "Performances must be instrumental only—no vocals are allowed.",
+        "Any genre (classical, western, fusion, etc.) is allowed.",
+        "Participants can perform original compositions or cover existing music.",
+        "Participants must report to the venue 30 minutes before their scheduled time slot.",
+        "All participants are expected to maintain discipline and adhere to the organizer's instructions.",
+        "All equipment must be safely installed. Any issues with power or sound setup must be reported to the organizing team.",
+        "Participants are encouraged to bring backup gear to avoid delays.",
+        "Participants are responsible for their belongings. The organizers and the college are not liable for any loss or damage to personal items.",
+        "Exceeding the time limit, inappropriate behavior, or causing damage to the venue/equipment may result in disqualification."
+      ],
+      "department": [
+        {
+          "_id": "6a9a9a319b972428eaa3ddc6",
+          "name": "BCA",
+          "alternativeNames": "117"
+        },
+        {
+          "_id": "6a929b7d6a55f539bd3b9f5f",
+          "name": "SOP",
+          "alternativeNames": "BP,PH,PQ,PC"
+        },
+        {
+          "_id": "6a911360d31618dba723c025",
+          "name": "FS",
+          "alternativeNames": "CS & DF,FIS,CFS,FS"
+        },
+        {
+          "_id": "6a9112d7d31618dba723c024",
+          "name": "MCA"
+        },
+        {
+          "_id": "6a67007924146819830da65a",
+          "name": "IOT",
+          "alternativeNames": "CSE-IOT"
+        },
+        {
+          "_id": "6a67007324146819830da659",
+          "name": "DS",
+          "alternativeNames": "CSE-DS"
+        },
+        {
+          "_id": "6a64785ab5c75ed0c4bdd910",
+          "name": "PT"
+        },
+        {
+          "_id": "6a647840b5c75ed0c4bdd90f",
+          "name": "Min.E"
+        },
+        {
+          "_id": "6a647839b5c75ed0c4bdd90e",
+          "name": "ME",
+          "alternativeNames": "MEC"
+        },
+        {
+          "_id": "6a647830b5c75ed0c4bdd90d",
+          "name": "IT"
+        },
+        {
+          "_id": "6a647829b5c75ed0c4bdd90c",
+          "name": "SOB",
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+        },
+        {
+          "_id": "6a647820b5c75ed0c4bdd90b",
+          "name": "EEE"
+        },
+        {
+          "_id": "6a63368e29a814639ba8a553",
+          "name": "MS",
+          "alternativeNames": "BBA-FT-EY"
+        },
+        {
+          "_id": "6a63366a29a814639ba8a552",
+          "name": "AIML",
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+        },
+        {
+          "_id": "6a6335ad29a814639ba8a551",
+          "name": "Ag.E",
+          "alternativeNames": "AG"
+        },
+        {
+          "_id": "6a6335a029a814639ba8a550",
+          "name": "ECE"
+        },
+        {
+          "_id": "6a63359029a814639ba8a54f",
+          "name": "CSE",
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+        },
+        {
+          "_id": "6a63357f29a814639ba8a54e",
+          "name": "CE",
+          "alternativeNames": "CIV"
+        }
       ],
       "mode": "OFFLINE",
       "venue": {
-        "name": "RAMANUJAN BHAVAN - FIRST FLOOR - Room: 111",
-        "address": "RAMANUJAN BHAVAN - FIRST FLOOR - Room: 111",
+        "name": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 005",
+        "address": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 005",
         "link": "",
         "venueType": "Indoor",
         "building": "6a8fce698883cdf968eba4ff",
-        "floor": "6a717aa5bad3214145097b7a",
-        "ground": null,
-        "roomNo": "111"
-      },
-      "participation": {
-        "type": "SINGLE",
-        "minTeamSize": 1,
-        "maxTeamSize": 1
-      },
-      "fee": {
-        "amount": 20000,
-        "currency": "INR"
-      },
-      "rounds": 1,
-      "schedule": {
-        "fromDate": "2027-01-07T04:00:00.000Z",
-        "toDate": "2027-01-07T11:00:00.000Z",
-        "regDeadline": "2027-01-07T11:00:00.000Z",
-        "startTime": "09:30",
-        "endTime": "16:30"
-      },
-      "coordinators": {
-        "faculty": [
-          {
-            "name": "KROVVIDI  S B AMBIKA",
-            "empId": "2720",
-            "phone": "9542364482",
-            "email": "ksbambika@gmail.com",
-            "designation": "Assistant Professor",
-            "department": "6a85765b88bbb42c76f206cc"
-          },
-          {
-            "name": "P NAGA SESHA LAKSHMI",
-            "empId": "1727",
-            "phone": "9640381333",
-            "email": "lakshmipokanati@gmail.com",
-            "designation": "Assistant Professor",
-            "department": "6a85766a88bbb42c76f206cd"
-          },
-          {
-            "name": "JUVVALA SAILAJA",
-            "empId": "5070",
-            "phone": "8341485222",
-            "email": "sailaja.juvvala@acet.ac.in",
-            "designation": "Assistant Professor",
-            "department": "6a8576c288bbb42c76f206cf"
-          },
-          {
-            "name": "AANCHAL SAKARKAR",
-            "empId": "5910",
-            "phone": "6264329700",
-            "email": "sakarkarsrinivasasakarkar@gmail.com",
-            "designation": "Asst. Professor",
-            "department": "6a2d21c680eaed50f356d3a5"
-          }
-        ],
-        "student": []
-      },
-      "banner": {
-        "url": "/uploads/central_events/2026-2027/events/1795771899906-c32ff6f6-artist-applying-intricate-traditional-henna-mehndi-design-on-a-brides-hand-during-a-wedding-ceremony-photo.jpg",
-        "key": "1795771899906-c32ff6f6-artist-applying-intricate-traditional-henna-mehndi-design-on-a-brides-hand-during-a-wedding-ceremony-photo.jpg"
-      },
-      "capacity": 100,
-      "registrationCount": 0,
-      "status": "PUBLISHED",
-      "createdAt": "2026-11-25T06:00:12.772Z"
-    },
-    {
-      "_id": "6b067be4461094d392bf67d0",
-      "slug": "fashion-show",
-      "typeId": "6ac48691504ea7a3d264774a",
-      "typeCode": "COLORS",
-      "categoryId": "6ac48691504ea7a3d2647755",
-      "categoryName": "Creo Events",
-      "subcategoryId": null,
-      "subcategoryCode": null,
-      "subcategoryName": null,
-      "level": null,
-      "activityType": null,
-      "organizer": null,
-      "title": "Fashion Show",
-      "description": "<span style=\"font-size:12.0pt;line-height:107%;\nfont-family:&quot;Times New Roman&quot;,&quot;serif&quot;;mso-fareast-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-ansi-language:EN-IN;mso-fareast-language:EN-IN;mso-bidi-language:\nAR-SA\">Fashion show competitions are a vibrant highlight of college cultural\nfestivals, blending creativity, cultural expression, and collaboration. They\noffer students a platform to showcase their individuality and explore themes\nsuch as tradition, modernity, sustainability, or social issues, fostering\ninnovation and awareness. These events bring together students of varied\ncultures, promoting teamwork, leadership, and cross-disciplinary collaboration.\nBeyond entertainment, they serve as a stage for aspiring students to gain\nrecognition, develop confidence. By captivating audiences with striking\ncostumes, creative themes, and dynamic performances, fashion shows add to the\nfestive spirit and celebrate cultural diversity. Ultimately, they are more than\njust a display of glamour; they embody creativity, art, and cultural identity,\nenriching the overall college experience for everyone involved.</span>",
-      "inAssociationWith": [],
-      "outcomes": [],
-      "rules": [
-        "Participation should be Solo.",
-        "Participants should adhere to the Theme – Traditional, Retro, Indo western, Professional attires.",
-        "The attires should be relevant and the costumes to be aligned according to the theme.",
-        "Participant should carry their own costumes, makeup kit and should make their own arrangements for other necessary details.",
-        "Time limit – 5 to 10 minutes.",
-        "Green room will be provided at the venue for costume change.",
-        "Every participant should maintain decency and avoid vulgarity.",
-        "No political, religious, or offensive symbols should be used in any form.",
-        "Outfits must be of complete covering of body with good appearance, no sheer exposure is entertained.",
-        "If any disparities participant will be expelled from participation.",
-        "Criteria for judging will be based on costume, theme, makeup and walking distance."
-      ],
-      "mode": "OFFLINE",
-      "venue": {
-        "name": "SCHOOL OF PHARMACY - SEMINAR HALL - Room: 19",
-        "address": "SCHOOL OF PHARMACY - SEMINAR HALL - Room: 19",
-        "link": "",
-        "venueType": "Indoor",
-        "building": "6a91236824e42c26fe382b52",
         "floor": "6a717ad8bad3214145097b7d",
         "ground": null,
-        "roomNo": "19"
+        "roomNo": "005"
       },
       "participation": {
-        "type": "SINGLE",
-        "minTeamSize": 1,
-        "maxTeamSize": 1
+        "type": "TEAM",
+        "minTeamSize": 3,
+        "maxTeamSize": 15
       },
       "fee": {
-        "amount": 20000,
+        "amount": 100000,
         "currency": "INR"
       },
       "rounds": 1,
       "schedule": {
-        "fromDate": "2027-01-07T04:00:00.000Z",
-        "toDate": "2027-01-08T11:00:00.000Z",
-        "regDeadline": "2027-01-08T11:00:00.000Z",
-        "startTime": "09:30",
-        "endTime": "16:30"
+        "fromDate": "2027-01-07T04:30:00.000Z",
+        "toDate": "2027-01-07T10:30:00.000Z",
+        "regDeadline": "2027-01-07T10:30:00.000Z",
+        "startTime": "10:00",
+        "endTime": "16:00"
       },
       "coordinators": {
         "faculty": [
           {
-            "name": "DR. JILLELLA M KANTHI THILAKA",
-            "empId": "4000",
-            "phone": "9490480262",
-            "email": "mkanthithilakaj@adityauniversity.in",
-            "designation": "Asst. Professor Of English",
-            "department": "6a8573a388bbb42c76f206ca"
-          },
-          {
-            "name": "MALAVIKA SHIBU",
-            "empId": "6836",
-            "phone": "8078243070",
-            "email": "shibusrinivasashibu@gmail.com",
+            "name": "B.K.VIDYASAGAR",
+            "empId": "3815",
+            "phone": "9959741857",
+            "email": "bkvidyasagar@adityauniversity.in",
             "designation": "Asst. Professor",
             "department": "6a2d21c680eaed50f356d3a5"
-          },
-          {
-            "name": "VIROTULA SANTHI SWAROOPA",
-            "empId": "2066",
-            "phone": "9059839082",
-            "email": "santhisrinivasaswaroopa@gmail.com",
-            "designation": "Asst. Professor",
-            "department": "6a23f57eb547202ffc189d47"
-          },
-          {
-            "name": "MOHAMMAD SABIHA",
-            "empId": "7076",
-            "phone": "7396788272",
-            "email": "",
-            "designation": "Asst. Professor",
-            "department": "6a606789279a06cbbc35491c"
           }
         ],
         "student": []
       },
       "banner": {
-        "url": "/uploads/central_events/2026-2027/events/1795772151638-d53f7d24-image_23308fae.jpg",
-        "key": "1795772151638-d53f7d24-image_23308fae.jpg"
+        "url": "/uploads/central_events/2026-2027/events/1795860549798-421d0817-Colours_Youth_Festival__Instrumental_Group.png",
+        "key": "1795860549798-421d0817-Colours_Youth_Festival__Instrumental_Group.png"
       },
       "capacity": 100,
       "registrationCount": 0,
       "status": "PUBLISHED",
-      "createdAt": "2026-11-25T06:10:44.246Z"
+      "createdAt": "2026-10-16T06:11:26.665Z"
     },
     {
       "_id": "6ad1a60d22da32557b05fdcc",
@@ -688,6 +723,7 @@
       "subcategoryId": null,
       "subcategoryCode": null,
       "subcategoryName": null,
+      "academicYear": "2026-2027",
       "level": null,
       "activityType": null,
       "organizer": null,
@@ -700,6 +736,92 @@
         "On-the-spot entries will not be entertained unless stated otherwise by the organizers.",
         "Each participant will be allotted a maximum of 3-4 minutes for their performance and they need to bring tracks for the song.",
         "Participants will be judged based on the song selection, voice quality, clarity, rhythm."
+      ],
+      "department": [
+        {
+          "_id": "6a9a9a319b972428eaa3ddc6",
+          "name": "BCA",
+          "alternativeNames": "117"
+        },
+        {
+          "_id": "6a929b7d6a55f539bd3b9f5f",
+          "name": "SOP",
+          "alternativeNames": "BP,PH,PQ,PC"
+        },
+        {
+          "_id": "6a911360d31618dba723c025",
+          "name": "FS",
+          "alternativeNames": "CS & DF,FIS,CFS,FS"
+        },
+        {
+          "_id": "6a9112d7d31618dba723c024",
+          "name": "MCA"
+        },
+        {
+          "_id": "6a67007924146819830da65a",
+          "name": "IOT",
+          "alternativeNames": "CSE-IOT"
+        },
+        {
+          "_id": "6a67007324146819830da659",
+          "name": "DS",
+          "alternativeNames": "CSE-DS"
+        },
+        {
+          "_id": "6a64785ab5c75ed0c4bdd910",
+          "name": "PT"
+        },
+        {
+          "_id": "6a647840b5c75ed0c4bdd90f",
+          "name": "Min.E"
+        },
+        {
+          "_id": "6a647839b5c75ed0c4bdd90e",
+          "name": "ME",
+          "alternativeNames": "MEC"
+        },
+        {
+          "_id": "6a647830b5c75ed0c4bdd90d",
+          "name": "IT"
+        },
+        {
+          "_id": "6a647829b5c75ed0c4bdd90c",
+          "name": "SOB",
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+        },
+        {
+          "_id": "6a647820b5c75ed0c4bdd90b",
+          "name": "EEE"
+        },
+        {
+          "_id": "6a63368e29a814639ba8a553",
+          "name": "MS",
+          "alternativeNames": "BBA-FT-EY"
+        },
+        {
+          "_id": "6a63366a29a814639ba8a552",
+          "name": "AIML",
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+        },
+        {
+          "_id": "6a6335ad29a814639ba8a551",
+          "name": "Ag.E",
+          "alternativeNames": "AG"
+        },
+        {
+          "_id": "6a6335a029a814639ba8a550",
+          "name": "ECE"
+        },
+        {
+          "_id": "6a63359029a814639ba8a54f",
+          "name": "CSE",
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+        },
+        {
+          "_id": "6a63357f29a814639ba8a54e",
+          "name": "CE",
+          "alternativeNames": "CIV"
+        }
       ],
       "mode": "OFFLINE",
       "venue": {
@@ -760,89 +882,6 @@
       "createdAt": "2026-10-16T04:20:29.180Z"
     },
     {
-      "_id": "6ad1c00ec25496c92d510a29",
-      "slug": "instrumental--group",
-      "typeId": "6ac48691504ea7a3d264774a",
-      "typeCode": "COLORS",
-      "categoryId": "6ac48691504ea7a3d2647753",
-      "categoryName": "Culturals Events",
-      "subcategoryId": null,
-      "subcategoryCode": null,
-      "subcategoryName": null,
-      "level": null,
-      "activityType": null,
-      "organizer": null,
-      "title": "Instrumental (Group)",
-      "description": "<p>Unleash your passion for music and let the stage be your canvas at the Rock Band Competition. Get ready to witness a mesmerizing blend of musical talent as students showcase their skills in Rock Band Performances. From soulful melodies to adrenaline-pumping rock anthems, this event promises to captivate every music lover in the audience. Experience the raw energy and unmatched synergy of student bands as they set the stage ablaze with 30-minute performances filled with dynamic rhythms and electrifying vibes.</p>",
-      "inAssociationWith": [],
-      "outcomes": [],
-      "rules": [
-        "Each performance is limited to 30 minutes, including setup and sound check.",
-        "Each band must consist of 4-10 members.",
-        "Participants must bring their own instruments, accessories, and required gear.",
-        "Power sockets, microphones, amplifiers, and a basic sound setup will be provided.",
-        "Participants must ensure their instruments are compatible with the provided setup.",
-        "Performances must be instrumental only—no vocals are allowed.",
-        "Any genre (classical, western, fusion, etc.) is allowed.",
-        "Participants can perform original compositions or cover existing music.",
-        "Participants must report to the venue 30 minutes before their scheduled time slot.",
-        "All participants are expected to maintain discipline and adhere to the organizer's instructions.",
-        "All equipment must be safely installed. Any issues with power or sound setup must be reported to the organizing team.",
-        "Participants are encouraged to bring backup gear to avoid delays.",
-        "Participants are responsible for their belongings. The organizers and the college are not liable for any loss or damage to personal items.",
-        "Exceeding the time limit, inappropriate behavior, or causing damage to the venue/equipment may result in disqualification."
-      ],
-      "mode": "OFFLINE",
-      "venue": {
-        "name": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 005",
-        "address": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 005",
-        "link": "",
-        "venueType": "Indoor",
-        "building": "6a8fce698883cdf968eba4ff",
-        "floor": "6a717ad8bad3214145097b7d",
-        "ground": null,
-        "roomNo": "005"
-      },
-      "participation": {
-        "type": "TEAM",
-        "minTeamSize": 3,
-        "maxTeamSize": 15
-      },
-      "fee": {
-        "amount": 100000,
-        "currency": "INR"
-      },
-      "rounds": 1,
-      "schedule": {
-        "fromDate": "2027-01-07T04:30:00.000Z",
-        "toDate": "2027-01-07T10:30:00.000Z",
-        "regDeadline": "2027-01-07T10:30:00.000Z",
-        "startTime": "10:00",
-        "endTime": "16:00"
-      },
-      "coordinators": {
-        "faculty": [
-          {
-            "name": "B.K.VIDYASAGAR",
-            "empId": "3815",
-            "phone": "9959741857",
-            "email": "bkvidyasagar@adityauniversity.in",
-            "designation": "Asst. Professor",
-            "department": "6a2d21c680eaed50f356d3a5"
-          }
-        ],
-        "student": []
-      },
-      "banner": {
-        "url": "/uploads/central_events/2026-2027/events/1795860549798-421d0817-Colours_Youth_Festival__Instrumental_Group.png",
-        "key": "1795860549798-421d0817-Colours_Youth_Festival__Instrumental_Group.png"
-      },
-      "capacity": 100,
-      "registrationCount": 0,
-      "status": "PUBLISHED",
-      "createdAt": "2026-10-16T06:11:26.665Z"
-    },
-    {
       "_id": "6af80140f23efdc17e9a3097",
       "slug": "skit---drama",
       "typeId": "6ac48691504ea7a3d264774a",
@@ -852,6 +891,7 @@
       "subcategoryId": null,
       "subcategoryCode": null,
       "subcategoryName": null,
+      "academicYear": "2026-2027",
       "level": null,
       "activityType": null,
       "organizer": null,
@@ -861,6 +901,92 @@
       "outcomes": [],
       "rules": [
         "rule1"
+      ],
+      "department": [
+        {
+          "_id": "6a9a9a319b972428eaa3ddc6",
+          "name": "BCA",
+          "alternativeNames": "117"
+        },
+        {
+          "_id": "6a929b7d6a55f539bd3b9f5f",
+          "name": "SOP",
+          "alternativeNames": "BP,PH,PQ,PC"
+        },
+        {
+          "_id": "6a911360d31618dba723c025",
+          "name": "FS",
+          "alternativeNames": "CS & DF,FIS,CFS,FS"
+        },
+        {
+          "_id": "6a9112d7d31618dba723c024",
+          "name": "MCA"
+        },
+        {
+          "_id": "6a67007924146819830da65a",
+          "name": "IOT",
+          "alternativeNames": "CSE-IOT"
+        },
+        {
+          "_id": "6a67007324146819830da659",
+          "name": "DS",
+          "alternativeNames": "CSE-DS"
+        },
+        {
+          "_id": "6a64785ab5c75ed0c4bdd910",
+          "name": "PT"
+        },
+        {
+          "_id": "6a647840b5c75ed0c4bdd90f",
+          "name": "Min.E"
+        },
+        {
+          "_id": "6a647839b5c75ed0c4bdd90e",
+          "name": "ME",
+          "alternativeNames": "MEC"
+        },
+        {
+          "_id": "6a647830b5c75ed0c4bdd90d",
+          "name": "IT"
+        },
+        {
+          "_id": "6a647829b5c75ed0c4bdd90c",
+          "name": "SOB",
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+        },
+        {
+          "_id": "6a647820b5c75ed0c4bdd90b",
+          "name": "EEE"
+        },
+        {
+          "_id": "6a63368e29a814639ba8a553",
+          "name": "MS",
+          "alternativeNames": "BBA-FT-EY"
+        },
+        {
+          "_id": "6a63366a29a814639ba8a552",
+          "name": "AIML",
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+        },
+        {
+          "_id": "6a6335ad29a814639ba8a551",
+          "name": "Ag.E",
+          "alternativeNames": "AG"
+        },
+        {
+          "_id": "6a6335a029a814639ba8a550",
+          "name": "ECE"
+        },
+        {
+          "_id": "6a63359029a814639ba8a54f",
+          "name": "CSE",
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+        },
+        {
+          "_id": "6a63357f29a814639ba8a54e",
+          "name": "CE",
+          "alternativeNames": "CIV"
+        }
       ],
       "mode": "OFFLINE",
       "venue": {
@@ -913,8 +1039,8 @@
       "createdAt": "2026-11-14T06:35:44.205Z"
     },
     {
-      "_id": "6b091493f97581d382878cd1",
-      "slug": "dance-classical-solo",
+      "_id": "6b0a9bb959b7959a8ac5c3dc",
+      "slug": "dance-duet",
       "typeId": "6ac48691504ea7a3d264774a",
       "typeCode": "COLORS",
       "categoryId": "6ac48691504ea7a3d2647753",
@@ -922,14 +1048,101 @@
       "subcategoryId": null,
       "subcategoryCode": null,
       "subcategoryName": null,
+      "academicYear": "2026-2027",
       "level": null,
       "activityType": null,
       "organizer": null,
-      "title": "Dance(Classical-solo)",
-      "description": "<p data-pm-slice=\"1 1 []\">Showcase your talent, grace, and passion for Indian classical dance! The Classical Dance Competition provides a vibrant platform for participants to express their artistic skills through traditional movements, rhythmic footwork, expressive gestures, and captivating performances.</p>",
+      "title": "Dance Duet",
+      "description": "<p data-pm-slice=\"1 1 []\">Double the energy, double the excitement! The Dance Duet Competition is a platform for two performers to showcase their coordination, creativity, chemistry, and dancing skills. Participants can explore various dance styles, including Bollywood, freestyle, hip-hop, contemporary, and western dance.</p><p>Bring your best moves, perfect your synchronization, and create a spectacular performance together!</p>",
       "inAssociationWith": [],
       "outcomes": [],
       "rules": [],
+      "department": [
+        {
+          "_id": "6a9a9a319b972428eaa3ddc6",
+          "name": "BCA",
+          "alternativeNames": "117"
+        },
+        {
+          "_id": "6a929b7d6a55f539bd3b9f5f",
+          "name": "SOP",
+          "alternativeNames": "BP,PH,PQ,PC"
+        },
+        {
+          "_id": "6a911360d31618dba723c025",
+          "name": "FS",
+          "alternativeNames": "CS & DF,FIS,CFS,FS"
+        },
+        {
+          "_id": "6a9112d7d31618dba723c024",
+          "name": "MCA"
+        },
+        {
+          "_id": "6a67007924146819830da65a",
+          "name": "IOT",
+          "alternativeNames": "CSE-IOT"
+        },
+        {
+          "_id": "6a67007324146819830da659",
+          "name": "DS",
+          "alternativeNames": "CSE-DS"
+        },
+        {
+          "_id": "6a64785ab5c75ed0c4bdd910",
+          "name": "PT"
+        },
+        {
+          "_id": "6a647840b5c75ed0c4bdd90f",
+          "name": "Min.E"
+        },
+        {
+          "_id": "6a647839b5c75ed0c4bdd90e",
+          "name": "ME",
+          "alternativeNames": "MEC"
+        },
+        {
+          "_id": "6a647830b5c75ed0c4bdd90d",
+          "name": "IT"
+        },
+        {
+          "_id": "6a647829b5c75ed0c4bdd90c",
+          "name": "SOB",
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+        },
+        {
+          "_id": "6a647820b5c75ed0c4bdd90b",
+          "name": "EEE"
+        },
+        {
+          "_id": "6a63368e29a814639ba8a553",
+          "name": "MS",
+          "alternativeNames": "BBA-FT-EY"
+        },
+        {
+          "_id": "6a63366a29a814639ba8a552",
+          "name": "AIML",
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+        },
+        {
+          "_id": "6a6335ad29a814639ba8a551",
+          "name": "Ag.E",
+          "alternativeNames": "AG"
+        },
+        {
+          "_id": "6a6335a029a814639ba8a550",
+          "name": "ECE"
+        },
+        {
+          "_id": "6a63359029a814639ba8a54f",
+          "name": "CSE",
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+        },
+        {
+          "_id": "6a63357f29a814639ba8a54e",
+          "name": "CE",
+          "alternativeNames": "CIV"
+        }
+      ],
       "mode": "OFFLINE",
       "venue": {
         "name": "RATAN TATA BHAVAN - SEMINAR HALL - Room: 006",
@@ -940,6 +1153,175 @@
         "floor": "6a717ad8bad3214145097b7d",
         "ground": null,
         "roomNo": "006"
+      },
+      "participation": {
+        "type": "TEAM",
+        "minTeamSize": 2,
+        "maxTeamSize": 2
+      },
+      "fee": {
+        "amount": 60000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-08T04:30:00.000Z",
+        "toDate": "2027-01-08T10:30:00.000Z",
+        "regDeadline": "2027-01-08T10:30:00.000Z",
+        "startTime": "10:00",
+        "endTime": "16:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "GUBBALA MOUNIKA",
+            "empId": "6154",
+            "phone": "7680855136",
+            "email": "mounikasrinivasamounika@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "6a606789279a06cbbc35491c"
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1795862484421-9958bf12-Colours_Youth_Festival__Dance_Duet.png",
+        "key": "1795862484421-9958bf12-Colours_Youth_Festival__Dance_Duet.png"
+      },
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-11-28T09:15:37.359Z"
+    },
+    {
+      "_id": "6ad1bdaac25496c92d510a22",
+      "slug": "instrumental--solo",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647753",
+      "categoryName": "Culturals Events",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "academicYear": "2026-2027",
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Instrumental (Solo)",
+      "description": "Unleash your passion for music and let the stage be your canvas at the Instrumental Competition. Get ready to witness a mesmerizing blend of musical talent as students showcase their skills in Solo Instrumental Performances. From soulful melodies to adrenaline-pumping rock anthems, this event promises to captivate every music lover in the audience.",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "Each performance is limited to 5-7 minutes, including setup and sound check.",
+        "Participants must bring their own instruments, accessories, and required gear.",
+        "Power sockets, microphones, amplifiers, and a basic sound setup will be provided.",
+        "Participants must ensure their instruments are compatible with the provided setup.",
+        "Performances must be instrumental only—no vocals are allowed.",
+        "Any genre (classical, western, fusion, etc.) is allowed.",
+        "Participants can perform original compositions or cover existing music.",
+        "Participants must report to the venue 30 minutes before their scheduled time slot.",
+        "All participants are expected to maintain discipline and adhere to the organizer's instructions.",
+        "All equipment must be safely installed. Any issues with power or sound setup must be reported to the organizing team.",
+        "Participants are encouraged to bring backup gear to avoid delays.",
+        "Participants are responsible for their belongings. The organizers and the college are not liable for any loss or damage to personal items.",
+        "Exceeding the time limit, inappropriate behavior, or causing damage to the venue/equipment may result in disqualification."
+      ],
+      "department": [
+        {
+          "_id": "6a9a9a319b972428eaa3ddc6",
+          "name": "BCA",
+          "alternativeNames": "117"
+        },
+        {
+          "_id": "6a929b7d6a55f539bd3b9f5f",
+          "name": "SOP",
+          "alternativeNames": "BP,PH,PQ,PC"
+        },
+        {
+          "_id": "6a911360d31618dba723c025",
+          "name": "FS",
+          "alternativeNames": "CS & DF,FIS,CFS,FS"
+        },
+        {
+          "_id": "6a9112d7d31618dba723c024",
+          "name": "MCA"
+        },
+        {
+          "_id": "6a67007924146819830da65a",
+          "name": "IOT",
+          "alternativeNames": "CSE-IOT"
+        },
+        {
+          "_id": "6a67007324146819830da659",
+          "name": "DS",
+          "alternativeNames": "CSE-DS"
+        },
+        {
+          "_id": "6a64785ab5c75ed0c4bdd910",
+          "name": "PT"
+        },
+        {
+          "_id": "6a647840b5c75ed0c4bdd90f",
+          "name": "Min.E"
+        },
+        {
+          "_id": "6a647839b5c75ed0c4bdd90e",
+          "name": "ME",
+          "alternativeNames": "MEC"
+        },
+        {
+          "_id": "6a647830b5c75ed0c4bdd90d",
+          "name": "IT"
+        },
+        {
+          "_id": "6a647829b5c75ed0c4bdd90c",
+          "name": "SOB",
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+        },
+        {
+          "_id": "6a647820b5c75ed0c4bdd90b",
+          "name": "EEE"
+        },
+        {
+          "_id": "6a63368e29a814639ba8a553",
+          "name": "MS",
+          "alternativeNames": "BBA-FT-EY"
+        },
+        {
+          "_id": "6a63366a29a814639ba8a552",
+          "name": "AIML",
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+        },
+        {
+          "_id": "6a6335ad29a814639ba8a551",
+          "name": "Ag.E",
+          "alternativeNames": "AG"
+        },
+        {
+          "_id": "6a6335a029a814639ba8a550",
+          "name": "ECE"
+        },
+        {
+          "_id": "6a63359029a814639ba8a54f",
+          "name": "CSE",
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+        },
+        {
+          "_id": "6a63357f29a814639ba8a54e",
+          "name": "CE",
+          "alternativeNames": "CIV"
+        }
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 005",
+        "address": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 005",
+        "link": "",
+        "venueType": "Indoor",
+        "building": "6a8fce698883cdf968eba4ff",
+        "floor": "6a717ad8bad3214145097b7d",
+        "ground": null,
+        "roomNo": "005"
       },
       "participation": {
         "type": "SINGLE",
@@ -952,143 +1334,7 @@
       },
       "rounds": 1,
       "schedule": {
-        "fromDate": "2027-01-07T04:30:00.000Z",
-        "toDate": "2027-01-07T10:30:00.000Z",
-        "regDeadline": "2027-01-07T10:30:00.000Z",
-        "startTime": "10:00",
-        "endTime": "16:00"
-      },
-      "coordinators": {
-        "faculty": [
-          {
-            "name": "BOTAMANCHI PRAMEELA RANI",
-            "empId": "5924",
-            "phone": "9133487316",
-            "email": "prameela566@gmail.com",
-            "designation": "Asst. Professor",
-            "department": "6a8590f988bbb42c76f211cf"
-          }
-        ],
-        "student": []
-      },
-      "banner": {
-        "url": "/uploads/central_events/2026-2027/events/1795862255824-7dae10d9-Vibrant_Classical_Dance_Solo_Festival_Poster.png",
-        "key": "1795862255824-7dae10d9-Vibrant_Classical_Dance_Solo_Festival_Poster.png"
-      },
-      "capacity": 100,
-      "registrationCount": 0,
-      "status": "PUBLISHED",
-      "createdAt": "2026-11-27T05:26:43.148Z"
-    },
-    {
-      "_id": "6b091526f97581d382878ce2",
-      "slug": "dance-classical-group",
-      "typeId": "6ac48691504ea7a3d264774a",
-      "typeCode": "COLORS",
-      "categoryId": "6ac48691504ea7a3d2647753",
-      "categoryName": "Culturals Events",
-      "subcategoryId": null,
-      "subcategoryCode": null,
-      "subcategoryName": null,
-      "level": null,
-      "activityType": null,
-      "organizer": null,
-      "title": "Dance(Classical-Group)",
-      "description": "<p data-pm-slice=\"1 1 []\">Showcase your talent, grace, and passion for Indian classical dance! The Classical Dance Competition provides a vibrant platform for participants to express their artistic skills through traditional movements, rhythmic footwork, expressive gestures, and captivating performances.</p>",
-      "inAssociationWith": [],
-      "outcomes": [],
-      "rules": [],
-      "mode": "OFFLINE",
-      "venue": {
-        "name": "RATAN TATA BHAVAN - SEMINAR HALL - Room: 006",
-        "address": "RATAN TATA BHAVAN - SEMINAR HALL - Room: 006",
-        "link": "",
-        "venueType": "Indoor",
-        "building": "6a7177ecbad3214145097b74",
-        "floor": "6a717ad8bad3214145097b7d",
-        "ground": null,
-        "roomNo": "006"
-      },
-      "participation": {
-        "type": "TEAM",
-        "minTeamSize": 3,
-        "maxTeamSize": 15
-      },
-      "fee": {
-        "amount": 100000,
-        "currency": "INR"
-      },
-      "rounds": 1,
-      "schedule": {
-        "fromDate": "2027-01-07T04:30:00.000Z",
-        "toDate": "2027-01-07T10:30:00.000Z",
-        "regDeadline": "2027-01-07T10:30:00.000Z",
-        "startTime": "10:00",
-        "endTime": "16:00"
-      },
-      "coordinators": {
-        "faculty": [
-          {
-            "name": "BOTAMANCHI PRAMEELA RANI",
-            "empId": "5924",
-            "phone": "9133487316",
-            "email": "prameela566@gmail.com",
-            "designation": "Asst. Professor",
-            "department": "6a8590f988bbb42c76f211cf"
-          }
-        ],
-        "student": []
-      },
-      "banner": {
-        "url": "/uploads/central_events/2026-2027/events/1795861076979-e4143689-Classical_Dance_Group_at_Youth_Festival.png",
-        "key": "1795861076979-e4143689-Classical_Dance_Group_at_Youth_Festival.png"
-      },
-      "capacity": 100,
-      "registrationCount": 0,
-      "status": "PUBLISHED",
-      "createdAt": "2026-11-27T05:29:10.791Z"
-    },
-    {
-      "_id": "6b0a9ac459b7959a8ac5c3a5",
-      "slug": "dance-western-folk-hiphop--group",
-      "typeId": "6ac48691504ea7a3d264774a",
-      "typeCode": "COLORS",
-      "categoryId": "6ac48691504ea7a3d2647753",
-      "categoryName": "Culturals Events",
-      "subcategoryId": null,
-      "subcategoryCode": null,
-      "subcategoryName": null,
-      "level": null,
-      "activityType": null,
-      "organizer": null,
-      "title": "Dance(Western/folk/HipHop) Group",
-      "description": "<p data-pm-slice=\"1 1 []\">Get ready to groove, express yourself, and set the stage on fire! The Non-Classical Dance Competition offers an exciting platform for participants to showcase their creativity, energy, rhythm, and dancing talent through various dance styles.</p><p>From energetic freestyle to contemporary, hip-hop, Bollywood, and western dance, bring your unique moves and electrifying performances to the stage.</p>",
-      "inAssociationWith": [],
-      "outcomes": [],
-      "rules": [],
-      "mode": "OFFLINE",
-      "venue": {
-        "name": "VISWESWARAYA BHAVAN - SEMINAR HALL - Room: 011",
-        "address": "VISWESWARAYA BHAVAN - SEMINAR HALL - Room: 011",
-        "link": "",
-        "venueType": "Indoor",
-        "building": "6a9162c6e149b8fc25f1a9f9",
-        "floor": "6a717ad8bad3214145097b7d",
-        "ground": null,
-        "roomNo": "011"
-      },
-      "participation": {
-        "type": "TEAM",
-        "minTeamSize": 3,
-        "maxTeamSize": 15
-      },
-      "fee": {
-        "amount": 100000,
-        "currency": "INR"
-      },
-      "rounds": 1,
-      "schedule": {
-        "fromDate": "2027-01-07T04:30:00.000Z",
+        "fromDate": "2027-01-08T04:30:00.000Z",
         "toDate": "2027-01-08T10:30:00.000Z",
         "regDeadline": "2027-01-08T10:30:00.000Z",
         "startTime": "10:00",
@@ -1097,296 +1343,24 @@
       "coordinators": {
         "faculty": [
           {
-            "name": "PARAMESWARAKUMAR GOTTALA",
-            "empId": "5663",
-            "phone": "9030611337",
-            "email": "gottalasrinivasagottala@gmail.com",
-            "designation": "Assistant Professor",
-            "department": "6a85766a88bbb42c76f206cd"
+            "name": "B.K.VIDYASAGAR",
+            "empId": "3815",
+            "phone": "9959741857",
+            "email": "bkvidyasagar@adityauniversity.in",
+            "designation": "Asst. Professor",
+            "department": "6a2d21c680eaed50f356d3a5"
           }
         ],
         "student": []
       },
       "banner": {
-        "url": "/uploads/central_events/2026-2027/events/1795862341823-13ad3479-Colours_Youth_Festival_Dance_Crew.png",
-        "key": "1795862341823-13ad3479-Colours_Youth_Festival_Dance_Crew.png"
+        "url": "/uploads/central_events/2026-2027/events/1795863521124-e76f6e6a-Instrumental_Solo__Colours_Youth_Festival.png",
+        "key": "1795863521124-e76f6e6a-Instrumental_Solo__Colours_Youth_Festival.png"
       },
       "capacity": 100,
-      "registrationCount": 0,
+      "registrationCount": 2,
       "status": "PUBLISHED",
-      "createdAt": "2026-11-28T09:11:32.858Z"
-    },
-    {
-      "_id": "6b067e54461094d392bf680b",
-      "slug": "movie-making",
-      "typeId": "6ac48691504ea7a3d264774a",
-      "typeCode": "COLORS",
-      "categoryId": "6ac48691504ea7a3d2647755",
-      "categoryName": "Creo Events",
-      "subcategoryId": null,
-      "subcategoryCode": null,
-      "subcategoryName": null,
-      "level": null,
-      "activityType": null,
-      "organizer": null,
-      "title": "Movie Making",
-      "description": "<p class=\"MsoNormal\" style=\"text-align:justify\"><span style=\"font-size:12.0pt;\nline-height:107%;font-family:&quot;Times New Roman&quot;,&quot;serif&quot;;mso-fareast-font-family:\n&quot;Times New Roman&quot;;color:black;mso-fareast-language:EN-IN\">A Movie-making event\nis a creative platform that encourages students to showcase their film making\nskills. This event usually involves teams of participants who conceptualize,\nshoot, and edit short films within a stipulated time. This event enhances\ncreative and technical skills like storytelling, direction, and video editing and\npromotes collaboration and leadership among participants. It is a platform for opportunities\nto connect with peers and mentors with similar interests and also a medium for\nstudents to voice opinions on social, cultural, or personal topics.&nbsp;</span><span style=\"color: black; font-family: &quot;Times New Roman&quot;, &quot;serif&quot;; font-size: 12pt; text-indent: 36pt; letter-spacing: -0.01em;\">This event not only\ncelebrates filmmaking as an art form but also nurtures young talent, offering\nthem a platform to shine and inspire others. Come and show case your talent and\nwin exciting prizes in colours 2027.</span></p>",
-      "inAssociationWith": [],
-      "outcomes": [],
-      "rules": [
-        "The maximum number of participants for each team is 3 members.",
-        "Multiple entries from the same team are accepted, but each movie must be accompanied by a separate form and entry fee.",
-        "The movie can be in any language. However, all movies must include sub-titles in English.",
-        "The theme for the movie will be intimated to the registered participants before 3 days of the event.",
-        "The total runtime of the movie, including opening & closing credits, should strictly be a minimum of 3 minutes and a maximum of 8 minutes.",
-        "The movie must be of highest quality possible.",
-        "Adult content of any kind will not be entertained and would lead to direct disqualification.",
-        "Any Animated and/or Documentary movies will not be accepted.",
-        "Movies once entered cannot be withdrawn.",
-        "Event organizers reserve the right to change / modify / alter any rule or its part or event of this competition anytime.",
-        "Judges’ decision will be final and binding.",
-        "The event will be held on 08-01-2027 and the movies should be submitted to the organizers before 10:00 AM on the same day."
-      ],
-      "mode": "OFFLINE",
-      "venue": {
-        "name": "RATAN TATA BHAVAN - SECOND FLOOR - Room: 210",
-        "address": "RATAN TATA BHAVAN - SECOND FLOOR - Room: 210",
-        "link": "",
-        "venueType": "Indoor",
-        "building": "6a7177ecbad3214145097b74",
-        "floor": "6a717ab0bad3214145097b7b",
-        "ground": null,
-        "roomNo": "210"
-      },
-      "participation": {
-        "type": "TEAM",
-        "minTeamSize": 1,
-        "maxTeamSize": 3
-      },
-      "fee": {
-        "amount": 50000,
-        "currency": "INR"
-      },
-      "rounds": 1,
-      "schedule": {
-        "fromDate": "2027-01-08T04:00:00.000Z",
-        "toDate": "2027-01-08T11:00:00.000Z",
-        "regDeadline": "2027-01-08T11:00:00.000Z",
-        "startTime": "09:30",
-        "endTime": "16:30"
-      },
-      "coordinators": {
-        "faculty": [
-          {
-            "name": "TADI SATYA KUMARI",
-            "empId": "1628",
-            "phone": "9848724625",
-            "email": "satyakumari.t@gmail.com",
-            "designation": "Assistant Professor",
-            "department": "6a85766a88bbb42c76f206cd"
-          },
-          {
-            "name": "ZISHAN ALAM KHAN",
-            "empId": "6886",
-            "phone": "9315893892",
-            "email": "alamsrinivasakhan@gmail.com",
-            "designation": "Asst. Professor",
-            "department": "6a2d21c680eaed50f356d3a5"
-          }
-        ],
-        "student": []
-      },
-      "banner": null,
-      "capacity": 100,
-      "registrationCount": 0,
-      "status": "PUBLISHED",
-      "createdAt": "2026-11-25T06:21:08.263Z"
-    },
-    {
-      "_id": "6b068204461094d392bf6818",
-      "slug": "rangoli",
-      "typeId": "6ac48691504ea7a3d264774a",
-      "typeCode": "COLORS",
-      "categoryId": "6ac48691504ea7a3d2647755",
-      "categoryName": "Creo Events",
-      "subcategoryId": null,
-      "subcategoryCode": null,
-      "subcategoryName": null,
-      "level": null,
-      "activityType": null,
-      "organizer": null,
-      "title": "Rangoli",
-      "description": "<span style=\"font-size:12.0pt;line-height:107%;\nfont-family:&quot;Times New Roman&quot;,&quot;serif&quot;;mso-fareast-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-ansi-language:EN-IN;mso-fareast-language:EN-IN;mso-bidi-language:\nAR-SA\">Step into a world of creativity and culture at the vibrancy of Colours Rangoli\nCompetition, a highlight of the Colours Youth Cultural Fest 2027. Celebrate the\nartistry of traditional and modern Rangoli designs as participants craft\nstunning patterns using a spectrum of vibrant hues. This event showcases skill,\nimagination, and cultural heritage through mesmerizing floor art.</span>",
-      "inAssociationWith": [],
-      "outcomes": [],
-      "rules": [
-        "The theme for the Rangoli will be PONGAL OR MAKARA SANSKRANTHI.",
-        "Participants must adhere to the theme.",
-        "Each participant/team will be given 2 hours to complete their Rangoli.",
-        "The competition will take place at venue and each team will be given a specific area.",
-        "The Rangoli must fit within 3X3 ft area.",
-        "Participants need to bring own materials for Rangoli and allowed materials such as colour powders, flowers, rice, etc.",
-        "Pre-drawn designs and use of stencils are not allowed unless explicitly permitted.",
-        "Participants must maintain cleanliness and avoid spillage outside the designated area.",
-        "The design must be original and created on the spot. Any indication of plagiarism will result in disqualification.",
-        "Use of paints, artificial adhesives, or materials other than the ones allowed is strictly forbidden",
-        "Judging Criteria: Innovative designs and unique ideas, how well the Rangoli represents the given theme, effective and harmonious use of colours, clean lines, overall presentation and tidiness, visual appeal and the overall impact of the design."
-      ],
-      "mode": "OFFLINE",
-      "venue": {
-        "name": "Tower Ground (In Between CV Raman Bhavan & Ramanujan Bhavan)",
-        "address": "Tower Ground (In Between CV Raman Bhavan & Ramanujan Bhavan)",
-        "link": "",
-        "venueType": "Outdoor",
-        "building": null,
-        "floor": null,
-        "ground": "6aa2b53850b05b722c8c9bb3",
-        "roomNo": ""
-      },
-      "participation": {
-        "type": "TEAM",
-        "minTeamSize": 1,
-        "maxTeamSize": 2
-      },
-      "fee": {
-        "amount": 30000,
-        "currency": "INR"
-      },
-      "rounds": 1,
-      "schedule": {
-        "fromDate": "2027-01-08T04:00:00.000Z",
-        "toDate": "2027-01-08T11:00:00.000Z",
-        "regDeadline": "2027-01-08T11:00:00.000Z",
-        "startTime": "09:30",
-        "endTime": "16:30"
-      },
-      "coordinators": {
-        "faculty": [
-          {
-            "name": "KASICHAINULA VYDEHI",
-            "empId": "3202",
-            "phone": "8790112092",
-            "email": "kasichainulasrinivasavydehi@gmail.com",
-            "designation": "Asst. Professor",
-            "department": "6a60689c279a06cbbc35491d"
-          },
-          {
-            "name": "SOMITA CHAKRABORTY",
-            "empId": "6838",
-            "phone": "9009782171",
-            "email": "chakrabortysrinivasachakraborty@gmail.com",
-            "designation": "Asst. Professor",
-            "department": "6a2d21c680eaed50f356d3a5"
-          },
-          {
-            "name": "G K S P PARVATHI DEVI",
-            "empId": "5627",
-            "phone": "8099797959",
-            "email": "5627@adityauniversity.in",
-            "designation": "LECTURER",
-            "department": ""
-          }
-        ],
-        "student": []
-      },
-      "banner": {
-        "url": "/uploads/central_events/2026-2027/events/1795772416492-280bbb7a-image_8e68410e.jpg",
-        "key": "1795772416492-280bbb7a-image_8e68410e.jpg"
-      },
-      "capacity": 100,
-      "registrationCount": 0,
-      "status": "PUBLISHED",
-      "createdAt": "2026-11-25T06:36:52.733Z"
-    },
-    {
-      "_id": "6b068413461094d392bf682b",
-      "slug": "dumb-charades",
-      "typeId": "6ac48691504ea7a3d264774a",
-      "typeCode": "COLORS",
-      "categoryId": "6ac48691504ea7a3d2647755",
-      "categoryName": "Creo Events",
-      "subcategoryId": null,
-      "subcategoryCode": null,
-      "subcategoryName": null,
-      "level": null,
-      "activityType": null,
-      "organizer": null,
-      "title": "Dumb Charades",
-      "description": "<span style=\"font-size:12.0pt;line-height:107%;\nfont-family:&quot;Times New Roman&quot;,&quot;serif&quot;;mso-fareast-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-ansi-language:EN-IN;mso-fareast-language:EN-IN;mso-bidi-language:\nAR-SA\">It is a word Guessing game where there will be participants (minimum of\n2 and maximum of 4) who will make a team among themselves and they will be\ngiven the title of a movie/phrase and they should guess the title through\nmiming. One person should give the gestures and the other two should guess the\ntitle. Each team will be given a speculated time. The person enacting the name\nof movie/phrase is not supposed to speak anything.</span>",
-      "inAssociationWith": [],
-      "outcomes": [],
-      "rules": [
-        "The players can form a team of at least 2 people and maximum of 4.",
-        "Total 3 rounds will be there in the game.",
-        "One team chooses a word or phrase and secretly tells it to a member of the other team. The player on the other team acts out the word or phrase without speaking.",
-        "The other team members guess the word or phrase by following the actor's gestures.",
-        "Each team is given a time limit to act out or guess the word or phrase according to the level of the game.",
-        "Participants can use gestures to convey the word or phrase, but they can't break the gestures down into letters.",
-        "An umpire can help keep track of time, score, and ensure that everyone follows the rules.",
-        "Participants can have additional rules or variations to make the game more challenging or fun. For example, you could have a round where two team members perform an action and the other team member guesses the movie title."
-      ],
-      "mode": "OFFLINE",
-      "venue": {
-        "name": "RATAN TATA BHAVAN - SEMINAR HALL - Room: 411",
-        "address": "RATAN TATA BHAVAN - SEMINAR HALL - Room: 411",
-        "link": "",
-        "venueType": "Indoor",
-        "building": "6a7177ecbad3214145097b74",
-        "floor": "6a717ad8bad3214145097b7d",
-        "ground": null,
-        "roomNo": "411"
-      },
-      "participation": {
-        "type": "TEAM",
-        "minTeamSize": 1,
-        "maxTeamSize": 4
-      },
-      "fee": {
-        "amount": 40000,
-        "currency": "INR"
-      },
-      "rounds": 3,
-      "schedule": {
-        "fromDate": "2027-01-08T04:00:00.000Z",
-        "toDate": "2027-01-08T11:00:00.000Z",
-        "regDeadline": "2027-01-08T11:00:00.000Z",
-        "startTime": "09:30",
-        "endTime": "16:30"
-      },
-      "coordinators": {
-        "faculty": [
-          {
-            "name": "CHALLAPALLI SUJANA",
-            "empId": "5250",
-            "phone": "8885815941",
-            "email": "sujana.challapalli@gmail.com",
-            "designation": "Assistant Professor",
-            "department": "6a85766a88bbb42c76f206cd"
-          },
-          {
-            "name": "KOLAPARTHI SAI MEENAKSHI",
-            "empId": "6822",
-            "phone": "6300919709",
-            "email": "saisrinivasameenakshi@gmail.com",
-            "designation": "Asst. Professor",
-            "department": "6a60689c279a06cbbc35491d"
-          },
-          {
-            "name": "ANGEL ROSE",
-            "empId": "6951",
-            "phone": "8281263217",
-            "email": "rosesrinivasarose@gmail.com",
-            "designation": "Asst. Professor",
-            "department": "6a2d21c680eaed50f356d3a5"
-          }
-        ],
-        "student": []
-      },
-      "banner": null,
-      "capacity": 100,
-      "registrationCount": 0,
-      "status": "PUBLISHED",
-      "createdAt": "2026-11-25T06:45:39.363Z"
+      "createdAt": "2026-10-16T06:01:14.802Z"
     },
     {
       "_id": "6ad1bbc5c25496c92d510a1b",
@@ -1398,6 +1372,7 @@
       "subcategoryId": null,
       "subcategoryCode": null,
       "subcategoryName": null,
+      "academicYear": "2026-2027",
       "level": null,
       "activityType": null,
       "organizer": null,
@@ -1409,6 +1384,92 @@
         "Each team will be allotted a maximum of 4-8 minutes for their performance and they need to bring tracks for the song.",
         "Choice of song is open, but the song should not have any slangs or derogatory language.\\r\\n",
         "Participants will be judged based on the song selection, voice quality, clarity, rhythm."
+      ],
+      "department": [
+        {
+          "_id": "6a9a9a319b972428eaa3ddc6",
+          "name": "BCA",
+          "alternativeNames": "117"
+        },
+        {
+          "_id": "6a929b7d6a55f539bd3b9f5f",
+          "name": "SOP",
+          "alternativeNames": "BP,PH,PQ,PC"
+        },
+        {
+          "_id": "6a911360d31618dba723c025",
+          "name": "FS",
+          "alternativeNames": "CS & DF,FIS,CFS,FS"
+        },
+        {
+          "_id": "6a9112d7d31618dba723c024",
+          "name": "MCA"
+        },
+        {
+          "_id": "6a67007924146819830da65a",
+          "name": "IOT",
+          "alternativeNames": "CSE-IOT"
+        },
+        {
+          "_id": "6a67007324146819830da659",
+          "name": "DS",
+          "alternativeNames": "CSE-DS"
+        },
+        {
+          "_id": "6a64785ab5c75ed0c4bdd910",
+          "name": "PT"
+        },
+        {
+          "_id": "6a647840b5c75ed0c4bdd90f",
+          "name": "Min.E"
+        },
+        {
+          "_id": "6a647839b5c75ed0c4bdd90e",
+          "name": "ME",
+          "alternativeNames": "MEC"
+        },
+        {
+          "_id": "6a647830b5c75ed0c4bdd90d",
+          "name": "IT"
+        },
+        {
+          "_id": "6a647829b5c75ed0c4bdd90c",
+          "name": "SOB",
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+        },
+        {
+          "_id": "6a647820b5c75ed0c4bdd90b",
+          "name": "EEE"
+        },
+        {
+          "_id": "6a63368e29a814639ba8a553",
+          "name": "MS",
+          "alternativeNames": "BBA-FT-EY"
+        },
+        {
+          "_id": "6a63366a29a814639ba8a552",
+          "name": "AIML",
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+        },
+        {
+          "_id": "6a6335ad29a814639ba8a551",
+          "name": "Ag.E",
+          "alternativeNames": "AG"
+        },
+        {
+          "_id": "6a6335a029a814639ba8a550",
+          "name": "ECE"
+        },
+        {
+          "_id": "6a63359029a814639ba8a54f",
+          "name": "CSE",
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+        },
+        {
+          "_id": "6a63357f29a814639ba8a54e",
+          "name": "CE",
+          "alternativeNames": "CIV"
+        }
       ],
       "mode": "OFFLINE",
       "venue": {
@@ -1469,45 +1530,1605 @@
       "createdAt": "2026-10-16T05:53:09.851Z"
     },
     {
-      "_id": "6ad1bdaac25496c92d510a22",
-      "slug": "instrumental--solo",
+      "_id": "6afa921bb89566e95c2e590b",
+      "slug": "running",
       "typeId": "6ac48691504ea7a3d264774a",
       "typeCode": "COLORS",
-      "categoryId": "6ac48691504ea7a3d2647753",
-      "categoryName": "Culturals Events",
+      "categoryId": "6ac48691504ea7a3d2647754",
+      "categoryName": "Sports & Games",
       "subcategoryId": null,
       "subcategoryCode": null,
       "subcategoryName": null,
+      "academicYear": "2026-2027",
       "level": null,
       "activityType": null,
       "organizer": null,
-      "title": "Instrumental (Solo)",
-      "description": "Unleash your passion for music and let the stage be your canvas at the Instrumental Competition. Get ready to witness a mesmerizing blend of musical talent as students showcase their skills in Solo Instrumental Performances. From soulful melodies to adrenaline-pumping rock anthems, this event promises to captivate every music lover in the audience.",
+      "title": "Running",
+      "description": "<p>100 Mts (Men &amp; Women) Running</p><p><span style=\"letter-spacing: -0.16px;\">200 Mts (Men &amp; Women) Running</span></p><p><span style=\"letter-spacing: -0.16px;\">400 Mts (Men &amp; Women) Running</span><span style=\"letter-spacing: -0.16px;\"></span></p><p><span style=\"letter-spacing: -0.16px;\">8</span><span style=\"letter-spacing: -0.16px; font-family: inherit;\">00 Mts (Men &amp; Women) Running</span></p><p><span style=\"letter-spacing: -0.16px;\">1500 Mts (Men &amp; Women) Running</span></p><p>5Km (Cross Country)&nbsp;<span style=\"letter-spacing: -0.16px;\">(Men &amp; Women) Running</span><span style=\"letter-spacing: -0.16px;\"></span></p>",
       "inAssociationWith": [],
       "outcomes": [],
       "rules": [
-        "Each performance is limited to 5-7 minutes, including setup and sound check.",
-        "Participants must bring their own instruments, accessories, and required gear.",
-        "Power sockets, microphones, amplifiers, and a basic sound setup will be provided.",
-        "Participants must ensure their instruments are compatible with the provided setup.",
-        "Performances must be instrumental only—no vocals are allowed.",
-        "Any genre (classical, western, fusion, etc.) is allowed.",
-        "Participants can perform original compositions or cover existing music.",
-        "Participants must report to the venue 30 minutes before their scheduled time slot.",
-        "All participants are expected to maintain discipline and adhere to the organizer's instructions.",
-        "All equipment must be safely installed. Any issues with power or sound setup must be reported to the organizing team.",
-        "Participants are encouraged to bring backup gear to avoid delays.",
-        "Participants are responsible for their belongings. The organizers and the college are not liable for any loss or damage to personal items.",
-        "Exceeding the time limit, inappropriate behavior, or causing damage to the venue/equipment may result in disqualification."
+        "Students Can Participate Any Number of Running Events",
+        "Maximum 2 Athletes For each Event from College"
+      ],
+      "department": [
+        {
+          "_id": "6a9a9a319b972428eaa3ddc6",
+          "name": "BCA",
+          "alternativeNames": "117"
+        },
+        {
+          "_id": "6a929b7d6a55f539bd3b9f5f",
+          "name": "SOP",
+          "alternativeNames": "BP,PH,PQ,PC"
+        },
+        {
+          "_id": "6a911360d31618dba723c025",
+          "name": "FS",
+          "alternativeNames": "CS & DF,FIS,CFS,FS"
+        },
+        {
+          "_id": "6a9112d7d31618dba723c024",
+          "name": "MCA"
+        },
+        {
+          "_id": "6a67007924146819830da65a",
+          "name": "IOT",
+          "alternativeNames": "CSE-IOT"
+        },
+        {
+          "_id": "6a67007324146819830da659",
+          "name": "DS",
+          "alternativeNames": "CSE-DS"
+        },
+        {
+          "_id": "6a64785ab5c75ed0c4bdd910",
+          "name": "PT"
+        },
+        {
+          "_id": "6a647840b5c75ed0c4bdd90f",
+          "name": "Min.E"
+        },
+        {
+          "_id": "6a647839b5c75ed0c4bdd90e",
+          "name": "ME",
+          "alternativeNames": "MEC"
+        },
+        {
+          "_id": "6a647830b5c75ed0c4bdd90d",
+          "name": "IT"
+        },
+        {
+          "_id": "6a647829b5c75ed0c4bdd90c",
+          "name": "SOB",
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+        },
+        {
+          "_id": "6a647820b5c75ed0c4bdd90b",
+          "name": "EEE"
+        },
+        {
+          "_id": "6a63368e29a814639ba8a553",
+          "name": "MS",
+          "alternativeNames": "BBA-FT-EY"
+        },
+        {
+          "_id": "6a63366a29a814639ba8a552",
+          "name": "AIML",
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+        },
+        {
+          "_id": "6a6335ad29a814639ba8a551",
+          "name": "Ag.E",
+          "alternativeNames": "AG"
+        },
+        {
+          "_id": "6a6335a029a814639ba8a550",
+          "name": "ECE"
+        },
+        {
+          "_id": "6a63359029a814639ba8a54f",
+          "name": "CSE",
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+        },
+        {
+          "_id": "6a63357f29a814639ba8a54e",
+          "name": "CE",
+          "alternativeNames": "CIV"
+        }
       ],
       "mode": "OFFLINE",
       "venue": {
-        "name": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 005",
-        "address": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 005",
+        "name": "KLB GROUND",
+        "address": "KLB GROUND",
+        "link": "",
+        "venueType": "Outdoor",
+        "building": null,
+        "floor": null,
+        "ground": "6a717bbfbad3214145097b7f",
+        "roomNo": ""
+      },
+      "participation": {
+        "type": "SINGLE",
+        "minTeamSize": 1,
+        "maxTeamSize": 1
+      },
+      "fee": {
+        "amount": 20000,
+        "maleAmount": 20000,
+        "femaleAmount": 20000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-07T00:30:00.000Z",
+        "toDate": "2027-01-09T08:30:00.000Z",
+        "regDeadline": "2027-01-09T08:30:00.000Z",
+        "startTime": "06:00",
+        "endTime": "14:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "NALLA SIVA KUMAR",
+            "empId": "353",
+            "phone": "9959686733",
+            "email": "sivakumar.nalla@adityauniversity.in",
+            "designation": "Asst. Professor",
+            "department": "6a60689c279a06cbbc35491d"
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1796287819299-3a3f23f4-Sunrise_Running_Events_Race_Poster.png",
+        "key": "1796287819299-3a3f23f4-Sunrise_Running_Events_Race_Poster.png"
+      },
+      "capacity": 100,
+      "registrationCount": 1,
+      "status": "PUBLISHED",
+      "createdAt": "2026-11-16T05:18:19.408Z",
+      "genderCategories": [
+        "Both"
+      ],
+      "genderCategory": "Both",
+      "sortOrder": 1
+    },
+    {
+      "_id": "6b0e9d3a59b7959a8ac62575",
+      "slug": "100-mts--women",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647754",
+      "categoryName": "Sports & Games",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "academicYear": "2026-2027",
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Relay",
+      "description": "<p><span style=\"font-family: inherit; letter-spacing: -0.01em;\">4 X 100 Mts Relay (Men &amp; Women)</span></p><p>4 X 400 Mts Relay&nbsp;<span style=\"letter-spacing: -0.15px; font-family: inherit;\">(Men &amp; Women)</span></p>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "Students Can Participate Any Number of Relay Events",
+        "One Team From Each College (Max 4 Participants)"
+      ],
+      "department": [
+        {
+          "_id": "6a9a9a319b972428eaa3ddc6",
+          "name": "BCA",
+          "alternativeNames": "117"
+        },
+        {
+          "_id": "6a929b7d6a55f539bd3b9f5f",
+          "name": "SOP",
+          "alternativeNames": "BP,PH,PQ,PC"
+        },
+        {
+          "_id": "6a911360d31618dba723c025",
+          "name": "FS",
+          "alternativeNames": "CS & DF,FIS,CFS,FS"
+        },
+        {
+          "_id": "6a9112d7d31618dba723c024",
+          "name": "MCA"
+        },
+        {
+          "_id": "6a67007924146819830da65a",
+          "name": "IOT",
+          "alternativeNames": "CSE-IOT"
+        },
+        {
+          "_id": "6a67007324146819830da659",
+          "name": "DS",
+          "alternativeNames": "CSE-DS"
+        },
+        {
+          "_id": "6a64785ab5c75ed0c4bdd910",
+          "name": "PT"
+        },
+        {
+          "_id": "6a647840b5c75ed0c4bdd90f",
+          "name": "Min.E"
+        },
+        {
+          "_id": "6a647839b5c75ed0c4bdd90e",
+          "name": "ME",
+          "alternativeNames": "MEC"
+        },
+        {
+          "_id": "6a647830b5c75ed0c4bdd90d",
+          "name": "IT"
+        },
+        {
+          "_id": "6a647829b5c75ed0c4bdd90c",
+          "name": "SOB",
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+        },
+        {
+          "_id": "6a647820b5c75ed0c4bdd90b",
+          "name": "EEE"
+        },
+        {
+          "_id": "6a63368e29a814639ba8a553",
+          "name": "MS",
+          "alternativeNames": "BBA-FT-EY"
+        },
+        {
+          "_id": "6a63366a29a814639ba8a552",
+          "name": "AIML",
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+        },
+        {
+          "_id": "6a6335ad29a814639ba8a551",
+          "name": "Ag.E",
+          "alternativeNames": "AG"
+        },
+        {
+          "_id": "6a6335a029a814639ba8a550",
+          "name": "ECE"
+        },
+        {
+          "_id": "6a63359029a814639ba8a54f",
+          "name": "CSE",
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+        },
+        {
+          "_id": "6a63357f29a814639ba8a54e",
+          "name": "CE",
+          "alternativeNames": "CIV"
+        }
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "KLB GROUND",
+        "address": "KLB GROUND",
+        "link": "",
+        "venueType": "Outdoor",
+        "building": null,
+        "floor": null,
+        "ground": "6a717bbfbad3214145097b7f",
+        "roomNo": ""
+      },
+      "participation": {
+        "type": "SINGLE",
+        "minTeamSize": 1,
+        "maxTeamSize": 1
+      },
+      "fee": {
+        "amount": 30000,
+        "maleAmount": 30000,
+        "femaleAmount": 30000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-07T00:30:00.000Z",
+        "toDate": "2027-01-09T08:30:00.000Z",
+        "regDeadline": "2027-01-09T08:30:00.000Z",
+        "startTime": "06:00",
+        "endTime": "14:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "NALLA SIVA KUMAR",
+            "empId": "353",
+            "phone": "9959686733",
+            "email": "sivakumar.nalla@adityauniversity.in",
+            "designation": "Asst. Professor",
+            "department": "6a60689c279a06cbbc35491d"
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1796288193887-7e8e6375-Dynamic_Relay_Sports_Event_Poster.png",
+        "key": "1796288193887-7e8e6375-Dynamic_Relay_Sports_Event_Poster.png"
+      },
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-12-01T10:11:06.188Z",
+      "genderCategories": [
+        "Both"
+      ],
+      "genderCategory": "Both",
+      "sortOrder": 2
+    },
+    {
+      "_id": "6b0ea86459b7959a8ac62aa9",
+      "slug": "jumping---throwing",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647754",
+      "categoryName": "Sports & Games",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "academicYear": "2026-2027",
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Jumping & Throwing",
+      "description": "<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"253\" style=\"border-collapse:\n collapse;width:190pt\">\n <colgroup><col width=\"253\" style=\"mso-width-source:userset;mso-width-alt:8988;width:190pt\">\n </colgroup><tbody><tr height=\"20\" style=\"mso-height-source:userset;height:15.0pt\">\n  <td height=\"20\" class=\"xl66\" width=\"253\" style=\"height:15.0pt;width:190pt\">Long\n  Jump&nbsp;(Men &amp; Women)</td>\n </tr>\n <tr height=\"20\" style=\"mso-height-source:userset;height:15.0pt\">\n  <td height=\"20\" class=\"xl66\" style=\"height:15.0pt;border-top:none\">High Jump&nbsp;<span style=\"letter-spacing: -0.16px;\">(Men &amp; Women)</span></td>\n </tr>\n <tr height=\"20\" style=\"mso-height-source:userset;height:15.0pt\">\n  <td height=\"20\" class=\"xl66\" style=\"height:15.0pt;border-top:none\">Tripple Jump<span style=\"letter-spacing: -0.16px;\"> </span><span style=\"letter-spacing: -0.16px;\">(Men &amp; Women)</span></td>\n </tr>\n <tr height=\"20\" style=\"mso-height-source:userset;height:15.0pt\">\n  <td height=\"20\" class=\"xl66\" style=\"height:15.0pt;border-top:none\">Shotput<span style=\"letter-spacing: -0.16px;\"> </span><span style=\"letter-spacing: -0.16px;\">(Men &amp; Women)</span></td>\n </tr>\n <tr height=\"20\" style=\"mso-height-source:userset;height:15.0pt\">\n  <td height=\"20\" class=\"xl66\" style=\"height:15.0pt;border-top:none\">Discuss throw<span style=\"letter-spacing: -0.16px;\"> </span><span style=\"letter-spacing: -0.16px;\">(Men &amp; Women)</span></td></tr></tbody></table>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "Students Can Participate Any Number of Jumping & Throwing Events",
+        "Maximum 2 Athletes For each Event from College"
+      ],
+      "department": [
+        {
+          "_id": "6a9a9a319b972428eaa3ddc6",
+          "name": "BCA",
+          "alternativeNames": "117"
+        },
+        {
+          "_id": "6a929b7d6a55f539bd3b9f5f",
+          "name": "SOP",
+          "alternativeNames": "BP,PH,PQ,PC"
+        },
+        {
+          "_id": "6a911360d31618dba723c025",
+          "name": "FS",
+          "alternativeNames": "CS & DF,FIS,CFS,FS"
+        },
+        {
+          "_id": "6a9112d7d31618dba723c024",
+          "name": "MCA"
+        },
+        {
+          "_id": "6a67007924146819830da65a",
+          "name": "IOT",
+          "alternativeNames": "CSE-IOT"
+        },
+        {
+          "_id": "6a67007324146819830da659",
+          "name": "DS",
+          "alternativeNames": "CSE-DS"
+        },
+        {
+          "_id": "6a64785ab5c75ed0c4bdd910",
+          "name": "PT"
+        },
+        {
+          "_id": "6a647840b5c75ed0c4bdd90f",
+          "name": "Min.E"
+        },
+        {
+          "_id": "6a647839b5c75ed0c4bdd90e",
+          "name": "ME",
+          "alternativeNames": "MEC"
+        },
+        {
+          "_id": "6a647830b5c75ed0c4bdd90d",
+          "name": "IT"
+        },
+        {
+          "_id": "6a647829b5c75ed0c4bdd90c",
+          "name": "SOB",
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+        },
+        {
+          "_id": "6a647820b5c75ed0c4bdd90b",
+          "name": "EEE"
+        },
+        {
+          "_id": "6a63368e29a814639ba8a553",
+          "name": "MS",
+          "alternativeNames": "BBA-FT-EY"
+        },
+        {
+          "_id": "6a63366a29a814639ba8a552",
+          "name": "AIML",
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+        },
+        {
+          "_id": "6a6335ad29a814639ba8a551",
+          "name": "Ag.E",
+          "alternativeNames": "AG"
+        },
+        {
+          "_id": "6a6335a029a814639ba8a550",
+          "name": "ECE"
+        },
+        {
+          "_id": "6a63359029a814639ba8a54f",
+          "name": "CSE",
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+        },
+        {
+          "_id": "6a63357f29a814639ba8a54e",
+          "name": "CE",
+          "alternativeNames": "CIV"
+        }
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "KLB GROUND",
+        "address": "KLB GROUND",
+        "link": "",
+        "venueType": "Outdoor",
+        "building": null,
+        "floor": null,
+        "ground": "6a717bbfbad3214145097b7f",
+        "roomNo": ""
+      },
+      "participation": {
+        "type": "SINGLE",
+        "minTeamSize": 1,
+        "maxTeamSize": 1
+      },
+      "fee": {
+        "amount": 20000,
+        "maleAmount": 20000,
+        "femaleAmount": 20000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-07T00:30:00.000Z",
+        "toDate": "2027-01-09T08:30:00.000Z",
+        "regDeadline": "2027-01-09T08:30:00.000Z",
+        "startTime": "06:00",
+        "endTime": "14:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "NALLA SIVA KUMAR",
+            "empId": "353",
+            "phone": "9959686733",
+            "email": "sivakumar.nalla@adityauniversity.in",
+            "designation": "Asst. Professor",
+            "department": "6a60689c279a06cbbc35491d"
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1796288513225-172e587c-Track___Field_Events_Poster.png",
+        "key": "1796288513225-172e587c-Track___Field_Events_Poster.png"
+      },
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-12-01T10:58:44.037Z",
+      "genderCategories": [
+        "Both"
+      ],
+      "genderCategory": "Both",
+      "sortOrder": 3
+    },
+    {
+      "_id": "6b113239055f147c12396641",
+      "slug": "football",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647754",
+      "categoryName": "Sports & Games",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "academicYear": "2026-2027",
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Football",
+      "description": "Football<p>Cash Prize 30,000/- &amp; 20,000/-</p>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "One Team From Each College/University (Max .16 Participants)"
+      ],
+      "department": [
+        {
+          "_id": "6a9a9a319b972428eaa3ddc6",
+          "name": "BCA",
+          "alternativeNames": "117"
+        },
+        {
+          "_id": "6a929b7d6a55f539bd3b9f5f",
+          "name": "SOP",
+          "alternativeNames": "BP,PH,PQ,PC"
+        },
+        {
+          "_id": "6a911360d31618dba723c025",
+          "name": "FS",
+          "alternativeNames": "CS & DF,FIS,CFS,FS"
+        },
+        {
+          "_id": "6a9112d7d31618dba723c024",
+          "name": "MCA"
+        },
+        {
+          "_id": "6a67007924146819830da65a",
+          "name": "IOT",
+          "alternativeNames": "CSE-IOT"
+        },
+        {
+          "_id": "6a67007324146819830da659",
+          "name": "DS",
+          "alternativeNames": "CSE-DS"
+        },
+        {
+          "_id": "6a64785ab5c75ed0c4bdd910",
+          "name": "PT"
+        },
+        {
+          "_id": "6a647840b5c75ed0c4bdd90f",
+          "name": "Min.E"
+        },
+        {
+          "_id": "6a647839b5c75ed0c4bdd90e",
+          "name": "ME",
+          "alternativeNames": "MEC"
+        },
+        {
+          "_id": "6a647830b5c75ed0c4bdd90d",
+          "name": "IT"
+        },
+        {
+          "_id": "6a647829b5c75ed0c4bdd90c",
+          "name": "SOB",
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+        },
+        {
+          "_id": "6a647820b5c75ed0c4bdd90b",
+          "name": "EEE"
+        },
+        {
+          "_id": "6a63368e29a814639ba8a553",
+          "name": "MS",
+          "alternativeNames": "BBA-FT-EY"
+        },
+        {
+          "_id": "6a63366a29a814639ba8a552",
+          "name": "AIML",
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+        },
+        {
+          "_id": "6a6335ad29a814639ba8a551",
+          "name": "Ag.E",
+          "alternativeNames": "AG"
+        },
+        {
+          "_id": "6a6335a029a814639ba8a550",
+          "name": "ECE"
+        },
+        {
+          "_id": "6a63359029a814639ba8a54f",
+          "name": "CSE",
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+        },
+        {
+          "_id": "6a63357f29a814639ba8a54e",
+          "name": "CE",
+          "alternativeNames": "CIV"
+        }
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "BPD GROUND",
+        "address": "BPD GROUND",
+        "link": "",
+        "venueType": "Outdoor",
+        "building": null,
+        "floor": null,
+        "ground": "6a717bacbad3214145097b7e",
+        "roomNo": ""
+      },
+      "participation": {
+        "type": "TEAM",
+        "minTeamSize": 12,
+        "maxTeamSize": 16
+      },
+      "fee": {
+        "amount": 100000,
+        "maleAmount": 100000,
+        "femaleAmount": null,
+        "currency": "INR"
+      },
+      "genderCategory": "Male",
+      "genderCategories": [
+        "Male"
+      ],
+      "rounds": 3,
+      "schedule": {
+        "fromDate": "2027-01-07T00:30:00.000Z",
+        "toDate": "2027-01-09T08:30:00.000Z",
+        "regDeadline": "2027-01-09T08:30:00.000Z",
+        "startTime": "06:00",
+        "endTime": "14:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "RATNALA PRASAD",
+            "empId": "4731",
+            "phone": "8309184223",
+            "email": "prasadratnala2012@gmail.com",
+            "designation": "Assistant Professor",
+            "department": "6a85765b88bbb42c76f206cc"
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1796289079663-52624951-Football_Match__Play__Compete__Win.png",
+        "key": "1796289079663-52624951-Football_Match__Play__Compete__Win.png"
+      },
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-12-03T09:11:22.004Z",
+      "sortOrder": 4
+    },
+    {
+      "_id": "6b11335f055f147c12396650",
+      "slug": "volleyball",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647754",
+      "categoryName": "Sports & Games",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "academicYear": "2026-2027",
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Volleyball",
+      "description": "Volleyball<p>Cash Prize 30,000/- &amp; 20,000/-</p>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "One Team From Each College (Max .12 Participants)"
+      ],
+      "department": [
+        {
+          "_id": "6a9a9a319b972428eaa3ddc6",
+          "name": "BCA",
+          "alternativeNames": "117"
+        },
+        {
+          "_id": "6a929b7d6a55f539bd3b9f5f",
+          "name": "SOP",
+          "alternativeNames": "BP,PH,PQ,PC"
+        },
+        {
+          "_id": "6a911360d31618dba723c025",
+          "name": "FS",
+          "alternativeNames": "CS & DF,FIS,CFS,FS"
+        },
+        {
+          "_id": "6a9112d7d31618dba723c024",
+          "name": "MCA"
+        },
+        {
+          "_id": "6a67007924146819830da65a",
+          "name": "IOT",
+          "alternativeNames": "CSE-IOT"
+        },
+        {
+          "_id": "6a67007324146819830da659",
+          "name": "DS",
+          "alternativeNames": "CSE-DS"
+        },
+        {
+          "_id": "6a64785ab5c75ed0c4bdd910",
+          "name": "PT"
+        },
+        {
+          "_id": "6a647840b5c75ed0c4bdd90f",
+          "name": "Min.E"
+        },
+        {
+          "_id": "6a647839b5c75ed0c4bdd90e",
+          "name": "ME",
+          "alternativeNames": "MEC"
+        },
+        {
+          "_id": "6a647830b5c75ed0c4bdd90d",
+          "name": "IT"
+        },
+        {
+          "_id": "6a647829b5c75ed0c4bdd90c",
+          "name": "SOB",
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+        },
+        {
+          "_id": "6a647820b5c75ed0c4bdd90b",
+          "name": "EEE"
+        },
+        {
+          "_id": "6a63368e29a814639ba8a553",
+          "name": "MS",
+          "alternativeNames": "BBA-FT-EY"
+        },
+        {
+          "_id": "6a63366a29a814639ba8a552",
+          "name": "AIML",
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+        },
+        {
+          "_id": "6a6335ad29a814639ba8a551",
+          "name": "Ag.E",
+          "alternativeNames": "AG"
+        },
+        {
+          "_id": "6a6335a029a814639ba8a550",
+          "name": "ECE"
+        },
+        {
+          "_id": "6a63359029a814639ba8a54f",
+          "name": "CSE",
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+        },
+        {
+          "_id": "6a63357f29a814639ba8a54e",
+          "name": "CE",
+          "alternativeNames": "CIV"
+        }
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "KLB GROUND",
+        "address": "KLB GROUND",
+        "link": "",
+        "venueType": "Outdoor",
+        "building": null,
+        "floor": null,
+        "ground": "6a717bbfbad3214145097b7f",
+        "roomNo": ""
+      },
+      "participation": {
+        "type": "TEAM",
+        "minTeamSize": 12,
+        "maxTeamSize": 12
+      },
+      "fee": {
+        "amount": 100000,
+        "maleAmount": 100000,
+        "femaleAmount": null,
+        "currency": "INR"
+      },
+      "genderCategory": "Male",
+      "genderCategories": [
+        "Male"
+      ],
+      "rounds": 3,
+      "schedule": {
+        "fromDate": "2027-01-07T00:30:00.000Z",
+        "toDate": "2027-01-09T08:30:00.000Z",
+        "regDeadline": "2027-01-09T08:30:00.000Z",
+        "startTime": "06:00",
+        "endTime": "14:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "KOLLI SRINU",
+            "empId": "5637",
+            "phone": "9966605474",
+            "email": "sreenu.kolli@adityauniversity.in",
+            "designation": "Asst. Professor",
+            "department": "6a85739788bbb42c76f206c9"
+          }
+        ],
+        "student": [],
+        "school": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1796289358019-73c10486-Dynamic_Volleyball__Play__Compete__Win.png",
+        "key": "1796289358019-73c10486-Dynamic_Volleyball__Play__Compete__Win.png"
+      },
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-12-03T09:16:15.513Z",
+      "sortOrder": 5
+    },
+    {
+      "_id": "6b0ffd304fc5d532d7dc7622",
+      "slug": "basketball",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647754",
+      "categoryName": "Sports & Games",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "academicYear": "2026-2027",
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Basketball",
+      "description": "<p>Basketball</p><p>MEN CATEGORY Cash Prize 30,000/- &amp; 20,000/-</p><p>WOMEN CATEGORY&nbsp;<span style=\"letter-spacing: -0.16px; font-family: inherit;\">Cash Prize 20,000/- &amp; 15,000/-</span></p>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "One Men & One Women Team From Each College (Max .12 Participants)"
+      ],
+      "department": [
+        {
+          "_id": "6a9a9a319b972428eaa3ddc6",
+          "name": "BCA",
+          "alternativeNames": "117"
+        },
+        {
+          "_id": "6a929b7d6a55f539bd3b9f5f",
+          "name": "SOP",
+          "alternativeNames": "BP,PH,PQ,PC"
+        },
+        {
+          "_id": "6a911360d31618dba723c025",
+          "name": "FS",
+          "alternativeNames": "CS & DF,FIS,CFS,FS"
+        },
+        {
+          "_id": "6a9112d7d31618dba723c024",
+          "name": "MCA"
+        },
+        {
+          "_id": "6a67007924146819830da65a",
+          "name": "IOT",
+          "alternativeNames": "CSE-IOT"
+        },
+        {
+          "_id": "6a67007324146819830da659",
+          "name": "DS",
+          "alternativeNames": "CSE-DS"
+        },
+        {
+          "_id": "6a64785ab5c75ed0c4bdd910",
+          "name": "PT"
+        },
+        {
+          "_id": "6a647840b5c75ed0c4bdd90f",
+          "name": "Min.E"
+        },
+        {
+          "_id": "6a647839b5c75ed0c4bdd90e",
+          "name": "ME",
+          "alternativeNames": "MEC"
+        },
+        {
+          "_id": "6a647830b5c75ed0c4bdd90d",
+          "name": "IT"
+        },
+        {
+          "_id": "6a647829b5c75ed0c4bdd90c",
+          "name": "SOB",
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+        },
+        {
+          "_id": "6a647820b5c75ed0c4bdd90b",
+          "name": "EEE"
+        },
+        {
+          "_id": "6a63368e29a814639ba8a553",
+          "name": "MS",
+          "alternativeNames": "BBA-FT-EY"
+        },
+        {
+          "_id": "6a63366a29a814639ba8a552",
+          "name": "AIML",
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+        },
+        {
+          "_id": "6a6335ad29a814639ba8a551",
+          "name": "Ag.E",
+          "alternativeNames": "AG"
+        },
+        {
+          "_id": "6a6335a029a814639ba8a550",
+          "name": "ECE"
+        },
+        {
+          "_id": "6a63359029a814639ba8a54f",
+          "name": "CSE",
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+        },
+        {
+          "_id": "6a63357f29a814639ba8a54e",
+          "name": "CE",
+          "alternativeNames": "CIV"
+        }
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "KLB GROUND",
+        "address": "KLB GROUND",
+        "link": "",
+        "venueType": "Outdoor",
+        "building": null,
+        "floor": null,
+        "ground": "6a717bbfbad3214145097b7f",
+        "roomNo": ""
+      },
+      "participation": {
+        "type": "TEAM",
+        "minTeamSize": 12,
+        "maxTeamSize": 12
+      },
+      "fee": {
+        "amount": 100000,
+        "maleAmount": 100000,
+        "femaleAmount": 70000,
+        "currency": "INR"
+      },
+      "genderCategory": "Both",
+      "genderCategories": [
+        "Male",
+        "Female"
+      ],
+      "rounds": 3,
+      "schedule": {
+        "fromDate": "2027-01-07T00:30:00.000Z",
+        "toDate": "2027-01-09T08:30:00.000Z",
+        "regDeadline": "2027-01-09T08:30:00.000Z",
+        "startTime": "06:00",
+        "endTime": "14:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "GANDHIKOTA UMAMAHESH",
+            "empId": "5317",
+            "phone": "6303412651",
+            "email": "gandhikotasrinivasaumamahesh@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "6a60689c279a06cbbc35491d"
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1796289810437-9dd7b9d6-Basketball_Play_Compete_Win_Poster.png",
+        "key": "1796289810437-9dd7b9d6-Basketball_Play_Compete_Win_Poster.png"
+      },
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-12-02T11:12:48.334Z",
+      "sortOrder": 6
+    },
+    {
+      "_id": "6b11050d4fc5d532d7dc8d39",
+      "slug": "kabaddi",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647754",
+      "categoryName": "Sports & Games",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "academicYear": "2026-2027",
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Kabaddi",
+      "description": "<p>Kabaddi</p><p>MEN CATEGORY Cash Prize 30,000/- &amp; 20,000/-</p><p><span style=\"font-family: inherit; letter-spacing: -0.01em;\">WOMEN CATEGORY Cash Prize 20,000/- &amp; 15,000/-</span></p>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "One Men & One Women Team From Each College (Max .12 Participants)"
+      ],
+      "department": [
+        {
+          "_id": "6a9a9a319b972428eaa3ddc6",
+          "name": "BCA",
+          "alternativeNames": "117"
+        },
+        {
+          "_id": "6a929b7d6a55f539bd3b9f5f",
+          "name": "SOP",
+          "alternativeNames": "BP,PH,PQ,PC"
+        },
+        {
+          "_id": "6a911360d31618dba723c025",
+          "name": "FS",
+          "alternativeNames": "CS & DF,FIS,CFS,FS"
+        },
+        {
+          "_id": "6a9112d7d31618dba723c024",
+          "name": "MCA"
+        },
+        {
+          "_id": "6a67007924146819830da65a",
+          "name": "IOT",
+          "alternativeNames": "CSE-IOT"
+        },
+        {
+          "_id": "6a67007324146819830da659",
+          "name": "DS",
+          "alternativeNames": "CSE-DS"
+        },
+        {
+          "_id": "6a64785ab5c75ed0c4bdd910",
+          "name": "PT"
+        },
+        {
+          "_id": "6a647840b5c75ed0c4bdd90f",
+          "name": "Min.E"
+        },
+        {
+          "_id": "6a647839b5c75ed0c4bdd90e",
+          "name": "ME",
+          "alternativeNames": "MEC"
+        },
+        {
+          "_id": "6a647830b5c75ed0c4bdd90d",
+          "name": "IT"
+        },
+        {
+          "_id": "6a647829b5c75ed0c4bdd90c",
+          "name": "SOB",
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+        },
+        {
+          "_id": "6a647820b5c75ed0c4bdd90b",
+          "name": "EEE"
+        },
+        {
+          "_id": "6a63368e29a814639ba8a553",
+          "name": "MS",
+          "alternativeNames": "BBA-FT-EY"
+        },
+        {
+          "_id": "6a63366a29a814639ba8a552",
+          "name": "AIML",
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+        },
+        {
+          "_id": "6a6335ad29a814639ba8a551",
+          "name": "Ag.E",
+          "alternativeNames": "AG"
+        },
+        {
+          "_id": "6a6335a029a814639ba8a550",
+          "name": "ECE"
+        },
+        {
+          "_id": "6a63359029a814639ba8a54f",
+          "name": "CSE",
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+        },
+        {
+          "_id": "6a63357f29a814639ba8a54e",
+          "name": "CE",
+          "alternativeNames": "CIV"
+        }
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "Tower Ground (In Between CV Raman Bhavan & Ramanujan Bhavan)",
+        "address": "Tower Ground (In Between CV Raman Bhavan & Ramanujan Bhavan)",
+        "link": "",
+        "venueType": "Outdoor",
+        "building": null,
+        "floor": null,
+        "ground": "6aa2b53850b05b722c8c9bb3",
+        "roomNo": ""
+      },
+      "participation": {
+        "type": "TEAM",
+        "minTeamSize": 12,
+        "maxTeamSize": 12
+      },
+      "fee": {
+        "amount": 100000,
+        "maleAmount": 100000,
+        "femaleAmount": 70000,
+        "currency": "INR"
+      },
+      "genderCategory": "Both",
+      "genderCategories": [
+        "Male",
+        "Female"
+      ],
+      "rounds": 3,
+      "schedule": {
+        "fromDate": "2027-01-07T00:30:00.000Z",
+        "toDate": "2027-01-09T08:30:00.000Z",
+        "regDeadline": "2027-01-09T08:30:00.000Z",
+        "startTime": "06:00",
+        "endTime": "14:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "K L V PRASAD",
+            "empId": "1818",
+            "phone": "9963230878",
+            "email": "lakshmivijayaprasad.korangi@acet.ac.in",
+            "designation": "Assistant Professor",
+            "department": ""
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1796291072908-b5f964b4-Dynamic_Kabaddi_Men___s_and_Women___s_Showdown.png",
+        "key": "1796291072908-b5f964b4-Dynamic_Kabaddi_Men___s_and_Women___s_Showdown.png"
+      },
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-12-03T05:58:37.282Z",
+      "sortOrder": 7
+    },
+    {
+      "_id": "6b113acb055f147c123966b3",
+      "slug": "kho-kho",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647754",
+      "categoryName": "Sports & Games",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "academicYear": "2026-2027",
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Kho-Kho",
+      "description": "Kho-Kho<p>MEN CATEGORY Cash Prize 30,000/- &amp; 20,000/-</p><p><span style=\"font-family: inherit; letter-spacing: -0.01em;\">WOMEN CATEGORY Cash Prize 20,000/- &amp; 15,000/-</span></p>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "One Men & One Women Team From Each College (Max .12 Participants)"
+      ],
+      "department": [
+        {
+          "_id": "6a9a9a319b972428eaa3ddc6",
+          "name": "BCA",
+          "alternativeNames": "117"
+        },
+        {
+          "_id": "6a929b7d6a55f539bd3b9f5f",
+          "name": "SOP",
+          "alternativeNames": "BP,PH,PQ,PC"
+        },
+        {
+          "_id": "6a911360d31618dba723c025",
+          "name": "FS",
+          "alternativeNames": "CS & DF,FIS,CFS,FS"
+        },
+        {
+          "_id": "6a9112d7d31618dba723c024",
+          "name": "MCA"
+        },
+        {
+          "_id": "6a67007924146819830da65a",
+          "name": "IOT",
+          "alternativeNames": "CSE-IOT"
+        },
+        {
+          "_id": "6a67007324146819830da659",
+          "name": "DS",
+          "alternativeNames": "CSE-DS"
+        },
+        {
+          "_id": "6a64785ab5c75ed0c4bdd910",
+          "name": "PT"
+        },
+        {
+          "_id": "6a647840b5c75ed0c4bdd90f",
+          "name": "Min.E"
+        },
+        {
+          "_id": "6a647839b5c75ed0c4bdd90e",
+          "name": "ME",
+          "alternativeNames": "MEC"
+        },
+        {
+          "_id": "6a647830b5c75ed0c4bdd90d",
+          "name": "IT"
+        },
+        {
+          "_id": "6a647829b5c75ed0c4bdd90c",
+          "name": "SOB",
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+        },
+        {
+          "_id": "6a647820b5c75ed0c4bdd90b",
+          "name": "EEE"
+        },
+        {
+          "_id": "6a63368e29a814639ba8a553",
+          "name": "MS",
+          "alternativeNames": "BBA-FT-EY"
+        },
+        {
+          "_id": "6a63366a29a814639ba8a552",
+          "name": "AIML",
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+        },
+        {
+          "_id": "6a6335ad29a814639ba8a551",
+          "name": "Ag.E",
+          "alternativeNames": "AG"
+        },
+        {
+          "_id": "6a6335a029a814639ba8a550",
+          "name": "ECE"
+        },
+        {
+          "_id": "6a63359029a814639ba8a54f",
+          "name": "CSE",
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+        },
+        {
+          "_id": "6a63357f29a814639ba8a54e",
+          "name": "CE",
+          "alternativeNames": "CIV"
+        }
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "Tower Ground (In Between CV Raman Bhavan & Ramanujan Bhavan)",
+        "address": "Tower Ground (In Between CV Raman Bhavan & Ramanujan Bhavan)",
+        "link": "",
+        "venueType": "Outdoor",
+        "building": null,
+        "floor": null,
+        "ground": "6aa2b53850b05b722c8c9bb3",
+        "roomNo": ""
+      },
+      "participation": {
+        "type": "TEAM",
+        "minTeamSize": 12,
+        "maxTeamSize": 12
+      },
+      "fee": {
+        "amount": 100000,
+        "maleAmount": 100000,
+        "femaleAmount": 70000,
+        "currency": "INR"
+      },
+      "genderCategory": "Both",
+      "genderCategories": [
+        "Male",
+        "Female"
+      ],
+      "rounds": 3,
+      "schedule": {
+        "fromDate": "2027-01-07T00:30:00.000Z",
+        "toDate": "2027-01-09T08:30:00.000Z",
+        "regDeadline": "2027-01-09T08:30:00.000Z",
+        "startTime": "06:00",
+        "endTime": "14:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "SEELAM NAGENDRA",
+            "empId": "5647",
+            "phone": "9398481077",
+            "email": "seelamnagendrace.119@gmail.com",
+            "designation": "Asst. Professor",
+            "department": ""
+          }
+        ],
+        "student": [],
+        "school": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1796291272364-562e58ae-Kho-Kho__Play__Compete__Win.png",
+        "key": "1796291272364-562e58ae-Kho-Kho__Play__Compete__Win.png"
+      },
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-12-03T09:47:55.297Z",
+      "sortOrder": 8
+    },
+    {
+      "_id": "6b113c13055f147c123966ba",
+      "slug": "throwball",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647754",
+      "categoryName": "Sports & Games",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "academicYear": "2026-2027",
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "ThrowBall",
+      "description": "ThrowBall<p>WOMEN CATEGORY Cash Prize 20,000/- &amp; 15,000/-</p>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "One Team From Each College (Max .12 Participants)"
+      ],
+      "department": [
+        {
+          "_id": "6a9a9a319b972428eaa3ddc6",
+          "name": "BCA",
+          "alternativeNames": "117"
+        },
+        {
+          "_id": "6a929b7d6a55f539bd3b9f5f",
+          "name": "SOP",
+          "alternativeNames": "BP,PH,PQ,PC"
+        },
+        {
+          "_id": "6a911360d31618dba723c025",
+          "name": "FS",
+          "alternativeNames": "CS & DF,FIS,CFS,FS"
+        },
+        {
+          "_id": "6a9112d7d31618dba723c024",
+          "name": "MCA"
+        },
+        {
+          "_id": "6a67007924146819830da65a",
+          "name": "IOT",
+          "alternativeNames": "CSE-IOT"
+        },
+        {
+          "_id": "6a67007324146819830da659",
+          "name": "DS",
+          "alternativeNames": "CSE-DS"
+        },
+        {
+          "_id": "6a64785ab5c75ed0c4bdd910",
+          "name": "PT"
+        },
+        {
+          "_id": "6a647840b5c75ed0c4bdd90f",
+          "name": "Min.E"
+        },
+        {
+          "_id": "6a647839b5c75ed0c4bdd90e",
+          "name": "ME",
+          "alternativeNames": "MEC"
+        },
+        {
+          "_id": "6a647830b5c75ed0c4bdd90d",
+          "name": "IT"
+        },
+        {
+          "_id": "6a647829b5c75ed0c4bdd90c",
+          "name": "SOB",
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+        },
+        {
+          "_id": "6a647820b5c75ed0c4bdd90b",
+          "name": "EEE"
+        },
+        {
+          "_id": "6a63368e29a814639ba8a553",
+          "name": "MS",
+          "alternativeNames": "BBA-FT-EY"
+        },
+        {
+          "_id": "6a63366a29a814639ba8a552",
+          "name": "AIML",
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+        },
+        {
+          "_id": "6a6335ad29a814639ba8a551",
+          "name": "Ag.E",
+          "alternativeNames": "AG"
+        },
+        {
+          "_id": "6a6335a029a814639ba8a550",
+          "name": "ECE"
+        },
+        {
+          "_id": "6a63359029a814639ba8a54f",
+          "name": "CSE",
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+        },
+        {
+          "_id": "6a63357f29a814639ba8a54e",
+          "name": "CE",
+          "alternativeNames": "CIV"
+        }
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "KLB GROUND",
+        "address": "KLB GROUND",
+        "link": "",
+        "venueType": "Outdoor",
+        "building": null,
+        "floor": null,
+        "ground": "6a717bbfbad3214145097b7f",
+        "roomNo": ""
+      },
+      "participation": {
+        "type": "TEAM",
+        "minTeamSize": 12,
+        "maxTeamSize": 12
+      },
+      "fee": {
+        "amount": 70000,
+        "maleAmount": null,
+        "femaleAmount": 70000,
+        "currency": "INR"
+      },
+      "genderCategory": "Female",
+      "genderCategories": [
+        "Female"
+      ],
+      "rounds": 3,
+      "schedule": {
+        "fromDate": "2027-01-07T00:30:00.000Z",
+        "toDate": "2027-01-09T08:30:00.000Z",
+        "regDeadline": "2027-01-09T08:30:00.000Z",
+        "startTime": "06:00",
+        "endTime": "14:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "K VIJETHA",
+            "empId": "2670",
+            "phone": "7981944796",
+            "email": "vijetha.k@acet.ac.in",
+            "designation": "Assistant Professor",
+            "department": ""
+          }
+        ],
+        "student": [],
+        "school": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1796291600078-5da53699-Women___s_Throwball_Showdown.png",
+        "key": "1796291600078-5da53699-Women___s_Throwball_Showdown.png"
+      },
+      "capacity": 100,
+      "registrationCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-12-03T09:53:23.506Z",
+      "sortOrder": 9
+    },
+    {
+      "_id": "6b113e4a055f147c12396711",
+      "slug": "table-tennis-singles",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647754",
+      "categoryName": "Sports & Games",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "academicYear": "2026-2027",
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Table Tennis Singles",
+      "description": "Table Tennis Singles (MEN &amp; WOMEN)<p>Cash Prize 5,000/- &amp; 3,500/-</p>",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "Maximum 2 participants from College"
+      ],
+      "department": [
+        {
+          "_id": "6a9a9a319b972428eaa3ddc6",
+          "name": "BCA",
+          "alternativeNames": "117"
+        },
+        {
+          "_id": "6a929b7d6a55f539bd3b9f5f",
+          "name": "SOP",
+          "alternativeNames": "BP,PH,PQ,PC"
+        },
+        {
+          "_id": "6a911360d31618dba723c025",
+          "name": "FS",
+          "alternativeNames": "CS & DF,FIS,CFS,FS"
+        },
+        {
+          "_id": "6a9112d7d31618dba723c024",
+          "name": "MCA"
+        },
+        {
+          "_id": "6a67007924146819830da65a",
+          "name": "IOT",
+          "alternativeNames": "CSE-IOT"
+        },
+        {
+          "_id": "6a67007324146819830da659",
+          "name": "DS",
+          "alternativeNames": "CSE-DS"
+        },
+        {
+          "_id": "6a64785ab5c75ed0c4bdd910",
+          "name": "PT"
+        },
+        {
+          "_id": "6a647840b5c75ed0c4bdd90f",
+          "name": "Min.E"
+        },
+        {
+          "_id": "6a647839b5c75ed0c4bdd90e",
+          "name": "ME",
+          "alternativeNames": "MEC"
+        },
+        {
+          "_id": "6a647830b5c75ed0c4bdd90d",
+          "name": "IT"
+        },
+        {
+          "_id": "6a647829b5c75ed0c4bdd90c",
+          "name": "SOB",
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+        },
+        {
+          "_id": "6a647820b5c75ed0c4bdd90b",
+          "name": "EEE"
+        },
+        {
+          "_id": "6a63368e29a814639ba8a553",
+          "name": "MS",
+          "alternativeNames": "BBA-FT-EY"
+        },
+        {
+          "_id": "6a63366a29a814639ba8a552",
+          "name": "AIML",
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+        },
+        {
+          "_id": "6a6335ad29a814639ba8a551",
+          "name": "Ag.E",
+          "alternativeNames": "AG"
+        },
+        {
+          "_id": "6a6335a029a814639ba8a550",
+          "name": "ECE"
+        },
+        {
+          "_id": "6a63359029a814639ba8a54f",
+          "name": "CSE",
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+        },
+        {
+          "_id": "6a63357f29a814639ba8a54e",
+          "name": "CE",
+          "alternativeNames": "CIV"
+        }
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "C V RAMAN - GROUND FLOOR - Room: 005",
+        "address": "C V RAMAN - GROUND FLOOR - Room: 005",
         "link": "",
         "venueType": "Indoor",
-        "building": "6a8fce698883cdf968eba4ff",
-        "floor": "6a717ad8bad3214145097b7d",
+        "building": "6a92826854607dc3310761e3",
+        "floor": "6a717a58bad3214145097b79",
         "ground": null,
         "roomNo": "005"
       },
@@ -1517,106 +3138,45 @@
         "maxTeamSize": 1
       },
       "fee": {
-        "amount": 30000,
+        "amount": 20000,
+        "maleAmount": 20000,
+        "femaleAmount": 20000,
         "currency": "INR"
       },
-      "rounds": 1,
+      "genderCategory": "Both",
+      "genderCategories": [
+        "Both"
+      ],
+      "rounds": 3,
       "schedule": {
-        "fromDate": "2027-01-08T04:30:00.000Z",
-        "toDate": "2027-01-08T10:30:00.000Z",
-        "regDeadline": "2027-01-08T10:30:00.000Z",
-        "startTime": "10:00",
-        "endTime": "16:00"
+        "fromDate": "2027-01-07T00:30:00.000Z",
+        "toDate": "2027-01-09T08:30:00.000Z",
+        "regDeadline": "2027-01-09T08:30:00.000Z",
+        "startTime": "06:00",
+        "endTime": "14:00"
       },
       "coordinators": {
         "faculty": [
           {
-            "name": "B.K.VIDYASAGAR",
-            "empId": "3815",
-            "phone": "9959741857",
-            "email": "bkvidyasagar@adityauniversity.in",
-            "designation": "Asst. Professor",
-            "department": "6a2d21c680eaed50f356d3a5"
+            "name": "DAMMU VENKATA RAVI KUMAR",
+            "empId": "5613",
+            "phone": "9912624422",
+            "email": "ravikumar.venkat@gmail.com",
+            "designation": "Assistant Professor",
+            "department": ""
           }
         ],
         "student": []
       },
       "banner": {
-        "url": "/uploads/central_events/2026-2027/events/1795863521124-e76f6e6a-Instrumental_Solo__Colours_Youth_Festival.png",
-        "key": "1795863521124-e76f6e6a-Instrumental_Solo__Colours_Youth_Festival.png"
-      },
-      "capacity": 100,
-      "registrationCount": 2,
-      "status": "PUBLISHED",
-      "createdAt": "2026-10-16T06:01:14.802Z"
-    },
-    {
-      "_id": "6b0a9bb959b7959a8ac5c3dc",
-      "slug": "dance-duet",
-      "typeId": "6ac48691504ea7a3d264774a",
-      "typeCode": "COLORS",
-      "categoryId": "6ac48691504ea7a3d2647753",
-      "categoryName": "Culturals Events",
-      "subcategoryId": null,
-      "subcategoryCode": null,
-      "subcategoryName": null,
-      "level": null,
-      "activityType": null,
-      "organizer": null,
-      "title": "Dance Duet",
-      "description": "<p data-pm-slice=\"1 1 []\">Double the energy, double the excitement! The Dance Duet Competition is a platform for two performers to showcase their coordination, creativity, chemistry, and dancing skills. Participants can explore various dance styles, including Bollywood, freestyle, hip-hop, contemporary, and western dance.</p><p>Bring your best moves, perfect your synchronization, and create a spectacular performance together!</p>",
-      "inAssociationWith": [],
-      "outcomes": [],
-      "rules": [],
-      "mode": "OFFLINE",
-      "venue": {
-        "name": "RATAN TATA BHAVAN - SEMINAR HALL - Room: 006",
-        "address": "RATAN TATA BHAVAN - SEMINAR HALL - Room: 006",
-        "link": "",
-        "venueType": "Indoor",
-        "building": "6a7177ecbad3214145097b74",
-        "floor": "6a717ad8bad3214145097b7d",
-        "ground": null,
-        "roomNo": "006"
-      },
-      "participation": {
-        "type": "TEAM",
-        "minTeamSize": 2,
-        "maxTeamSize": 2
-      },
-      "fee": {
-        "amount": 60000,
-        "currency": "INR"
-      },
-      "rounds": 1,
-      "schedule": {
-        "fromDate": "2027-01-08T04:30:00.000Z",
-        "toDate": "2027-01-08T10:30:00.000Z",
-        "regDeadline": "2027-01-08T10:30:00.000Z",
-        "startTime": "10:00",
-        "endTime": "16:00"
-      },
-      "coordinators": {
-        "faculty": [
-          {
-            "name": "GUBBALA MOUNIKA",
-            "empId": "6154",
-            "phone": "7680855136",
-            "email": "mounikasrinivasamounika@gmail.com",
-            "designation": "Asst. Professor",
-            "department": "6a606789279a06cbbc35491c"
-          }
-        ],
-        "student": []
-      },
-      "banner": {
-        "url": "/uploads/central_events/2026-2027/events/1795862484421-9958bf12-Colours_Youth_Festival__Dance_Duet.png",
-        "key": "1795862484421-9958bf12-Colours_Youth_Festival__Dance_Duet.png"
+        "url": "/uploads/central_events/2026-2027/events/1796292253048-d1e46feb-Dynamic_Table_Tennis_Singles_Poster.png",
+        "key": "1796292253048-d1e46feb-Dynamic_Table_Tennis_Singles_Poster.png"
       },
       "capacity": 100,
       "registrationCount": 0,
       "status": "PUBLISHED",
-      "createdAt": "2026-11-28T09:15:37.359Z"
+      "createdAt": "2026-12-03T10:02:50.861Z",
+      "sortOrder": 10
     }
   ]
 }
