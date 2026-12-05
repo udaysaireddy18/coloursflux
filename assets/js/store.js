@@ -9,6 +9,7 @@ import { FALLBACK_CONFIG, LS, hasSupabase } from './config.js';
 import { fetchPublicData, isConfigured } from './api.js';
 import { getAll, replaceAll, getMeta, setMeta, clearAll } from './idb.js';
 import { SAMPLE } from './sample-data.js';
+import { fetchOfficialEvents, feedVersion, mergeOfficialEvents } from './official-events.js';
 import { isExpired } from './util.js';
 
 const TABLES = ['events', 'locations', 'vendors', 'offers', 'announcements', 'sponsorships'];
@@ -19,6 +20,7 @@ export const state = {
   online: navigator.onLine,
   lastSync: null,
   dataVersion: null,
+  officialFetchedAt: null,
   error: null,
   stale: false,
   events: [],
@@ -32,6 +34,7 @@ export const state = {
 
 let initialized = false;
 let syncing = null;
+let officialSyncing = null;
 const listeners = new Set();
 
 export function subscribe(fn) {
@@ -74,7 +77,7 @@ function normalizeConfig(raw) {
 /* ---------------------------------------------------------------- */
 
 async function hydrate() {
-  const [events, locations, vendors, offers, announcements, sponsorships, configRows, lastSync, dataVersion] =
+  const [events, locations, vendors, offers, announcements, sponsorships, configRows, lastSync, dataVersion, officialFetchedAt] =
     await Promise.all([
       getAll('events'),
       getAll('locations'),
@@ -85,6 +88,7 @@ async function hydrate() {
       getAll('config'),
       getMeta('lastSync'),
       getMeta('dataVersion'),
+      getMeta('officialFetchedAt'),
     ]);
 
   const hasCache = events.length + locations.length + vendors.length + announcements.length > 0;
@@ -98,6 +102,7 @@ async function hydrate() {
   state.config = configRows[0] ? normalizeConfig(configRows[0]) : { ...FALLBACK_CONFIG };
   state.lastSync = lastSync || null;
   state.dataVersion = dataVersion ?? null;
+  state.officialFetchedAt = officialFetchedAt || null;
 
   if (hasCache) {
     state.source = 'cache';
@@ -197,6 +202,71 @@ export async function sync({ reason = 'manual' } = {}) {
   return syncing;
 }
 
+/**
+ * Pull the official Colours events feed from the same-origin GitHub mirror and
+ * merge it into the local schedule. This runs in demo mode too, so event
+ * updates reach the site without Supabase. Local-only events are kept and
+ * existing event artwork is never replaced.
+ */
+export async function syncOfficialEvents({ reason = 'manual' } = {}) {
+  if (!navigator.onLine) {
+    const err = new Error('You are offline. Showing saved events.');
+    err.code = 'offline';
+    throw err;
+  }
+  if (officialSyncing) return officialSyncing;
+
+  officialSyncing = (async () => {
+    emit('syncing');
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 12_000);
+    try {
+      const feed = await fetchOfficialEvents({ signal: controller.signal });
+      // In demo mode always merge onto the clean local sample schedule, so a
+      // field that disappears from the feed falls back to the original value.
+      const base = isConfigured() ? state.events : withSampleFlag(SAMPLE.events);
+      const events = mergeOfficialEvents(base, feed.events);
+      await replaceAll('events', events);
+
+      const now = new Date().toISOString();
+      const version = feedVersion(events);
+      await Promise.all([
+        setMeta('lastSync', now),
+        setMeta('dataVersion', version),
+        setMeta('officialFetchedAt', feed.fetchedAt || now),
+      ]);
+
+      Object.assign(state, {
+        events,
+        status: 'ready',
+        online: true,
+        stale: false,
+        lastSync: now,
+        dataVersion: version,
+        officialFetchedAt: feed.fetchedAt || now,
+        error: null,
+      });
+      emit('sync');
+      return state;
+    } catch (err) {
+      const friendly =
+        err?.name === 'AbortError'
+          ? new Error('The official events feed took too long to respond.')
+          : err;
+      state.error = friendly;
+      state.stale = true;
+      if (!state.events.length) state.status = 'error';
+      emit('sync-error');
+      throw friendly;
+    } finally {
+      clearTimeout(timer);
+      officialSyncing = null;
+    }
+  })();
+
+  return officialSyncing;
+}
+
 export async function init({ autoSync = true } = {}) {
   if (initialized) return state;
   state.status = 'loading';
@@ -206,9 +276,18 @@ export async function init({ autoSync = true } = {}) {
 
   if (!isConfigured()) {
     // No backend configured: labelled demo mode, never presented as live.
+    // Events start from the local sample schedule, then the official feed
+    // updates matching events without removing local-only ones.
     loadSample();
     state.status = 'ready';
     state.stale = true;
+    if (autoSync && navigator.onLine) {
+      try {
+        await syncOfficialEvents({ reason: 'init' });
+      } catch {
+        /* keep the sample/cache events already loaded */
+      }
+    }
     initialized = true;
     emit('ready');
     return state;
@@ -219,6 +298,13 @@ export async function init({ autoSync = true } = {}) {
       await sync({ reason: 'init' });
     } catch {
       /* state already carries the error + cache/sample fallback */
+    }
+    // Merge the official Colours feed into the database events. Local events
+    // that are not in the feed stay exactly as they are.
+    try {
+      await syncOfficialEvents({ reason: 'init' });
+    } catch {
+      /* keep the Supabase/cache events already loaded */
     }
   }
 
@@ -236,12 +322,24 @@ export async function init({ autoSync = true } = {}) {
 
 /** "Download festival data" / pull-to-refresh action. */
 export async function refresh() {
-  if (!isConfigured()) {
-    const err = new Error('Live sync is not available in this copy of the site.');
-    err.code = 'not-configured';
-    throw err;
+  let failure = null;
+
+  if (isConfigured()) {
+    try {
+      await sync({ reason: 'manual' });
+    } catch (err) {
+      failure = err;
+    }
   }
-  return sync({ reason: 'manual' });
+
+  // The official feed works in demo mode too, so it is always refreshed.
+  try {
+    return await syncOfficialEvents({ reason: 'manual' });
+  } catch (err) {
+    if (!failure) throw err;
+  }
+
+  throw failure;
 }
 
 export async function wipeCache() {
@@ -256,6 +354,7 @@ export async function wipeCache() {
   state.source = 'empty';
   state.lastSync = null;
   state.dataVersion = null;
+  state.officialFetchedAt = null;
   state.stale = false;
   emit('wipe');
 }
@@ -268,9 +367,13 @@ function setOnline(value) {
   if (state.online === value) return;
   state.online = value;
   emit('connection');
-  if (value && isConfigured() && initialized) {
-    // Reconnect: quietly refresh published content.
-    sync({ reason: 'reconnect' }).catch(() => {});
+  if (value && initialized) {
+    // Reconnect: quietly refresh published content, then merge the official
+    // event feed into the refreshed list.
+    (async () => {
+      if (isConfigured()) await sync({ reason: 'reconnect' }).catch(() => {});
+      await syncOfficialEvents({ reason: 'reconnect' }).catch(() => {});
+    })();
   }
 }
 
@@ -389,6 +492,7 @@ export const store = {
   state,
   init,
   sync,
+  syncOfficialEvents,
   refresh,
   subscribe,
   wipeCache,

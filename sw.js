@@ -12,7 +12,7 @@
  *  - /admin/ is network-only by design.
  */
 
-const VERSION = 'v2.0.74';
+const VERSION = 'v2.0.75';
 const SHELL_CACHE = `coloursflux-shell-${VERSION}`;
 const IMAGE_CACHE = `coloursflux-images-${VERSION}`;
 const OFFLINE_URL = 'offline.html';
@@ -43,6 +43,7 @@ const SHELL = [
   './assets/js/idb.js',
   './assets/js/sample-data.js',
   './assets/js/api.js',
+  './assets/js/official-events.js',
   './assets/js/store.js',
   './assets/js/ui.js',
   './assets/js/intro.js?v=12',

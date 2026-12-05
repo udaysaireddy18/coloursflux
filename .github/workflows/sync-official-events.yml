@@ -1,0 +1,74 @@
+name: Sync official events
+
+# The official API rejects browser requests from other origins, so a scheduled
+# job mirrors the feed into the repo. ColoursFlux then reads the same-origin
+# copy and caches it offline.
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: official-events-sync
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Fetch official event feed
+        id: fetch
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const url = 'https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027';
+            const response = await fetch(url, {
+              headers: { 'User-Agent': 'ColoursFlux-official-events-sync/1.0' },
+            });
+            if (!response.ok) throw new Error(`Official events API returned ${response.status}`);
+            const json = await response.json();
+            if (!json.success || !Array.isArray(json.data) || json.data.length === 0) {
+              throw new Error('Official events API returned no events');
+            }
+            const file = 'assets/data/official-events.json';
+            const payload = {
+              fetchedAt: new Date().toISOString(),
+              source: url,
+              data: json.data,
+            };
+            const next = JSON.stringify(payload, null, 2) + '\n';
+            // fetchedAt changes on every run; ignore it when deciding to commit.
+            const dataOnly = (text) => {
+              try {
+                const parsed = JSON.parse(text);
+                delete parsed.fetchedAt;
+                return JSON.stringify(parsed);
+              } catch {
+                return '';
+              }
+            };
+            const previous = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
+            const changed = dataOnly(previous) !== dataOnly(next);
+            if (changed) {
+              fs.mkdirSync('assets/data', { recursive: true });
+              fs.writeFileSync(file, next);
+            }
+            core.setOutput('changed', String(changed));
+            core.info(changed ? `Official feed changed: ${json.data.length} events` : 'Official feed unchanged');
+
+      - name: Commit updated feed
+        if: steps.fetch.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/data/official-events.json
+          git commit -m "Sync official events" -m "Mirror the official Colours central-events API into the app."
+          git push
