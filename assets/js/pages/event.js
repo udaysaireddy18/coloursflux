@@ -13,7 +13,6 @@ import {
   previewButton,
   mountMotion,
 } from '../ui.js';
-import { officialLink } from '../official-events.js';
 import { mountIcons, icon } from '../icons.js';
 import { esc, param, formatDay, formatDayShort, formatTimeRange, slugify } from '../util.js';
 
@@ -31,7 +30,7 @@ function findEvent() {
   );
 }
 
-/** Split the official description into readable copy, rules and contacts. */
+/** Split the description into readable copy, rules and contacts. */
 function infoParts(ev) {
   const raw = String(ev.description || '');
   const chunks = raw.split(/\n\s*\nRules:\s*/i);
@@ -242,7 +241,6 @@ function render(ev) {
           </button>
           <button class="btn" data-calendar>${icon('calendar', { size: 16 })} Add to calendar</button>
           <button class="btn btn-ghost" data-share>${icon('share', { size: 16 })} Share</button>
-          ${ev.official_url ? officialLink('View on official site', ev.official_url) : ''}
         </div>
 
         <div class="pill-note" style="margin-top:20px">

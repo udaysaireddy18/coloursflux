@@ -9,7 +9,6 @@ import { FALLBACK_CONFIG, LS, hasSupabase } from './config.js';
 import { fetchPublicData, isConfigured } from './api.js';
 import { getAll, replaceAll, getMeta, setMeta, clearAll } from './idb.js';
 import { SAMPLE } from './sample-data.js';
-import { fetchOfficialEvents, feedVersion } from './official-events.js';
 import { isExpired } from './util.js';
 
 const TABLES = ['events', 'locations', 'vendors', 'offers', 'announcements', 'sponsorships'];
@@ -20,7 +19,6 @@ export const state = {
   online: navigator.onLine,
   lastSync: null,
   dataVersion: null,
-  officialFetchedAt: null,
   error: null,
   stale: false,
   events: [],
@@ -34,7 +32,6 @@ export const state = {
 
 let initialized = false;
 let syncing = null;
-let officialSyncing = null;
 const listeners = new Set();
 
 export function subscribe(fn) {
@@ -77,7 +74,7 @@ function normalizeConfig(raw) {
 /* ---------------------------------------------------------------- */
 
 async function hydrate() {
-  const [events, locations, vendors, offers, announcements, sponsorships, configRows, lastSync, dataVersion, officialFetchedAt] =
+  const [events, locations, vendors, offers, announcements, sponsorships, configRows, lastSync, dataVersion] =
     await Promise.all([
       getAll('events'),
       getAll('locations'),
@@ -88,7 +85,6 @@ async function hydrate() {
       getAll('config'),
       getMeta('lastSync'),
       getMeta('dataVersion'),
-      getMeta('officialFetchedAt'),
     ]);
 
   const hasCache = events.length + locations.length + vendors.length + announcements.length > 0;
@@ -102,7 +98,6 @@ async function hydrate() {
   state.config = configRows[0] ? normalizeConfig(configRows[0]) : { ...FALLBACK_CONFIG };
   state.lastSync = lastSync || null;
   state.dataVersion = dataVersion ?? null;
-  state.officialFetchedAt = officialFetchedAt || null;
 
   if (hasCache) {
     state.source = 'cache';
@@ -202,66 +197,6 @@ export async function sync({ reason = 'manual' } = {}) {
   return syncing;
 }
 
-/**
- * Pull the official Colours events feed from the same-origin GitHub mirror.
- * This runs in demo mode too, so event updates reach the site without Supabase.
- */
-export async function syncOfficialEvents({ reason = 'manual' } = {}) {
-  if (!navigator.onLine) {
-    const err = new Error('You are offline. Showing saved events.');
-    err.code = 'offline';
-    throw err;
-  }
-  if (officialSyncing) return officialSyncing;
-
-  officialSyncing = (async () => {
-    emit('syncing');
-    const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 12_000);
-    try {
-      const feed = await fetchOfficialEvents({ signal: controller.signal });
-      await replaceAll('events', feed.events);
-
-      const now = new Date().toISOString();
-      const version = feedVersion(feed.events);
-      await Promise.all([
-        setMeta('lastSync', now),
-        setMeta('dataVersion', version),
-        setMeta('officialFetchedAt', feed.fetchedAt || now),
-      ]);
-
-      Object.assign(state, {
-        events: feed.events,
-        source: 'live',
-        status: 'ready',
-        online: true,
-        stale: false,
-        lastSync: now,
-        dataVersion: version,
-        officialFetchedAt: feed.fetchedAt || now,
-        error: null,
-      });
-      emit('sync');
-      return state;
-    } catch (err) {
-      const friendly =
-        err?.name === 'AbortError'
-          ? new Error('The official events feed took too long to respond.')
-          : err;
-      state.error = friendly;
-      state.stale = true;
-      if (!state.events.length) state.status = 'error';
-      emit('sync-error');
-      throw friendly;
-    } finally {
-      clearTimeout(timer);
-      officialSyncing = null;
-    }
-  })();
-
-  return officialSyncing;
-}
-
 export async function init({ autoSync = true } = {}) {
   if (initialized) return state;
   state.status = 'loading';
@@ -271,17 +206,9 @@ export async function init({ autoSync = true } = {}) {
 
   if (!isConfigured()) {
     // No backend configured: labelled demo mode, never presented as live.
-    // Events still come from the official feed mirror; everything else is sample.
     loadSample();
     state.status = 'ready';
     state.stale = true;
-    if (autoSync && navigator.onLine) {
-      try {
-        await syncOfficialEvents({ reason: 'init' });
-      } catch {
-        /* keep the sample/cache events already loaded */
-      }
-    }
     initialized = true;
     emit('ready');
     return state;
@@ -292,13 +219,6 @@ export async function init({ autoSync = true } = {}) {
       await sync({ reason: 'init' });
     } catch {
       /* state already carries the error + cache/sample fallback */
-    }
-    // The official Colours feed is the source of truth for events, even when
-    // Supabase is connected. It runs last so it wins over database events.
-    try {
-      await syncOfficialEvents({ reason: 'init' });
-    } catch {
-      /* keep the Supabase/cache events already loaded */
     }
   }
 
@@ -316,24 +236,12 @@ export async function init({ autoSync = true } = {}) {
 
 /** "Download festival data" / pull-to-refresh action. */
 export async function refresh() {
-  let failure = null;
-
-  if (isConfigured()) {
-    try {
-      await sync({ reason: 'manual' });
-    } catch (err) {
-      failure = err;
-    }
+  if (!isConfigured()) {
+    const err = new Error('Live sync is not available in this copy of the site.');
+    err.code = 'not-configured';
+    throw err;
   }
-
-  // The official feed works in demo mode too, so it is always refreshed.
-  try {
-    return await syncOfficialEvents({ reason: 'manual' });
-  } catch (err) {
-    if (!failure) throw err;
-  }
-
-  throw failure;
+  return sync({ reason: 'manual' });
 }
 
 export async function wipeCache() {
@@ -348,7 +256,6 @@ export async function wipeCache() {
   state.source = 'empty';
   state.lastSync = null;
   state.dataVersion = null;
-  state.officialFetchedAt = null;
   state.stale = false;
   emit('wipe');
 }
@@ -361,10 +268,9 @@ function setOnline(value) {
   if (state.online === value) return;
   state.online = value;
   emit('connection');
-  if (value && initialized) {
-    // Reconnect: quietly refresh published content and the official event feed.
-    if (isConfigured()) sync({ reason: 'reconnect' }).catch(() => {});
-    syncOfficialEvents({ reason: 'reconnect' }).catch(() => {});
+  if (value && isConfigured() && initialized) {
+    // Reconnect: quietly refresh published content.
+    sync({ reason: 'reconnect' }).catch(() => {});
   }
 }
 
@@ -483,7 +389,6 @@ export const store = {
   state,
   init,
   sync,
-  syncOfficialEvents,
   refresh,
   subscribe,
   wipeCache,
