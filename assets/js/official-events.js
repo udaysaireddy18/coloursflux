@@ -31,32 +31,33 @@ const CATEGORY_CODES = {
  * Event artwork always comes from our own `assets/img/events/` library.
  * The official feed's banner URLs are never used, so event cards keep the
  * same look as the rest of ColoursFlux and no third-party images load.
- * The pre-API photos are preferred wherever they exist, so the listing looks
- * the same as it did before the official feed replaced the local schedule.
+ * The pre-API photo library is the only source: the same local photos the
+ * event cards used before the official feed replaced the local schedule.
  */
 const LOCAL_ARTWORK = new Map([
   ...sampleEvents.filter((e) => e.slug && e.image_url).map((e) => [e.slug, e.image_url]),
-  // Culturals
-  ['dance-non-classical-solo', 'assets/img/events/dance-solo.jpg'],
-  ['dance-classical-solo', 'assets/img/events/dance-solo.jpg'],
+  // Culturals — the pre-API photo set, including the old CREO festival photos.
   ['dance-classical-group', 'assets/img/events/dance-group.jpg'],
-  ['dance-western-folk-hiphop--group', 'assets/img/events/dance-group.jpg'],
-  ['singing--solo', 'assets/img/events/singing.jpg'],
-  ['singing--group', 'assets/img/events/singing.jpg'],
-  ['instrumental--solo', 'assets/img/events/instrumental.jpg'],
+  ['dance-classical-solo', 'assets/img/events/dance-solo.jpg'],
+  ['dance-non-classical-solo', 'assets/img/events/spot-photography.jpg'],
+  ['dance-western-folk-hiphop--group', 'assets/img/events/rangoli.jpg'],
   ['instrumental--group', 'assets/img/events/instrumental.jpg'],
+  ['singing--solo', 'assets/img/events/singing.jpg'],
   ['skit---drama', 'assets/img/events/skit.jpg'],
-  // Sports
+  ['dance-duet', 'assets/img/events/dance-duet.jpg'],
+  ['instrumental--solo', 'assets/img/events/sahityam.jpg'],
+  ['singing--group', 'assets/img/events/mehandi.jpg'],
+  // Sports — the older local sports photos, including the user's festival shots.
   ['running', 'assets/img/events/running.jpg'],
   ['100-mts--women', 'assets/img/events/relay.jpg'],
   ['jumping---throwing', 'assets/img/events/jumping.jpg'],
   ['football', 'assets/img/events/football-men.jpg'],
   ['volleyball', 'assets/img/events/volleyball-men.jpg'],
-  ['basketball', 'assets/img/events/basketball-men.jpg'],
-  ['kabaddi', 'assets/img/events/kabaddi-men.jpg'],
+  ['basketball', 'assets/img/events/basketball-women.jpg'],
+  ['kabaddi', 'assets/img/events/kabaddi-women.jpg'],
   ['kho-kho', 'assets/img/events/kho-kho-women.webp'],
   ['throwball', 'assets/img/events/throwball-women.jpg'],
-  ['table-tennis-singles', 'assets/img/events/table-tennis-singles-men.jpg'],
+  ['table-tennis-singles', 'assets/img/events/table-tennis-singles-women.jpg'],
 ]);
 
 /**
