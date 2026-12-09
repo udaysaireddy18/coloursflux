@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T09:50:17.320Z",
+  "fetchedAt": "2026-12-09T05:07:36.067Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -714,174 +714,6 @@
       "createdAt": "2026-10-16T06:11:26.665Z"
     },
     {
-      "_id": "6ad1a60d22da32557b05fdcc",
-      "slug": "singing--solo",
-      "typeId": "6ac48691504ea7a3d264774a",
-      "typeCode": "COLORS",
-      "categoryId": "6ac48691504ea7a3d2647753",
-      "categoryName": "Culturals Events",
-      "subcategoryId": null,
-      "subcategoryCode": null,
-      "subcategoryName": null,
-      "academicYear": "2026-2027",
-      "level": null,
-      "activityType": null,
-      "organizer": null,
-      "title": "Singing (Solo)",
-      "description": "A singing event is a gathering or performance centered around vocal music, where individuals showcase their singing talents.\n",
-      "inAssociationWith": [],
-      "outcomes": [],
-      "rules": [
-        "Choice of song is open to the participants but the song should not have any slangs or derogatory language.",
-        "On-the-spot entries will not be entertained unless stated otherwise by the organizers.",
-        "Each participant will be allotted a maximum of 3-4 minutes for their performance and they need to bring tracks for the song.",
-        "Participants will be judged based on the song selection, voice quality, clarity, rhythm."
-      ],
-      "department": [
-        {
-          "_id": "6a9a9a319b972428eaa3ddc6",
-          "name": "BCA",
-          "alternativeNames": "117"
-        },
-        {
-          "_id": "6a929b7d6a55f539bd3b9f5f",
-          "name": "SOP",
-          "alternativeNames": "BP,PH,PQ,PC"
-        },
-        {
-          "_id": "6a911360d31618dba723c025",
-          "name": "FS",
-          "alternativeNames": "CS & DF,FIS,CFS,FS"
-        },
-        {
-          "_id": "6a9112d7d31618dba723c024",
-          "name": "MCA"
-        },
-        {
-          "_id": "6a67007924146819830da65a",
-          "name": "IOT",
-          "alternativeNames": "CSE-IOT"
-        },
-        {
-          "_id": "6a67007324146819830da659",
-          "name": "DS",
-          "alternativeNames": "CSE-DS"
-        },
-        {
-          "_id": "6a64785ab5c75ed0c4bdd910",
-          "name": "PT"
-        },
-        {
-          "_id": "6a647840b5c75ed0c4bdd90f",
-          "name": "Min.E"
-        },
-        {
-          "_id": "6a647839b5c75ed0c4bdd90e",
-          "name": "ME",
-          "alternativeNames": "MEC"
-        },
-        {
-          "_id": "6a647830b5c75ed0c4bdd90d",
-          "name": "IT"
-        },
-        {
-          "_id": "6a647829b5c75ed0c4bdd90c",
-          "name": "SOB",
-          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
-        },
-        {
-          "_id": "6a647820b5c75ed0c4bdd90b",
-          "name": "EEE"
-        },
-        {
-          "_id": "6a63368e29a814639ba8a553",
-          "name": "MS",
-          "alternativeNames": "BBA-FT-EY"
-        },
-        {
-          "_id": "6a63366a29a814639ba8a552",
-          "name": "AIML",
-          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
-        },
-        {
-          "_id": "6a6335ad29a814639ba8a551",
-          "name": "Ag.E",
-          "alternativeNames": "AG"
-        },
-        {
-          "_id": "6a6335a029a814639ba8a550",
-          "name": "ECE"
-        },
-        {
-          "_id": "6a63359029a814639ba8a54f",
-          "name": "CSE",
-          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
-        },
-        {
-          "_id": "6a63357f29a814639ba8a54e",
-          "name": "CE",
-          "alternativeNames": "CIV"
-        }
-      ],
-      "mode": "OFFLINE",
-      "venue": {
-        "name": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 005",
-        "address": "RAMANUJAN BHAVAN - SEMINAR HALL - Room: 005",
-        "link": "",
-        "venueType": "Indoor",
-        "building": "6a8fce698883cdf968eba4ff",
-        "floor": "6a717ad8bad3214145097b7d",
-        "ground": null,
-        "roomNo": "005"
-      },
-      "participation": {
-        "type": "SINGLE",
-        "minTeamSize": 1,
-        "maxTeamSize": 1
-      },
-      "fee": {
-        "amount": 30000,
-        "currency": "INR"
-      },
-      "rounds": 1,
-      "schedule": {
-        "fromDate": "2027-01-07T04:30:00.000Z",
-        "toDate": "2027-01-09T10:30:00.000Z",
-        "regDeadline": "2027-01-09T10:30:00.000Z",
-        "startTime": "10:00",
-        "endTime": "16:00"
-      },
-      "coordinators": {
-        "faculty": [
-          {
-            "empId": "5225",
-            "name": "DR. NALADI RAM BABU",
-            "designation": "Asst. Professor",
-            "department": "",
-            "phone": "8500664941",
-            "email": "naladirambabu@adityauniversity.in"
-          },
-          {
-            "empId": "3590",
-            "name": "ABDUL ARIF",
-            "designation": "Assistant Professor",
-            "department": "",
-            "phone": "7036358658",
-            "email": "arif309mech@gmail.com"
-          }
-        ],
-        "student": []
-      },
-      "banner": {
-        "url": "/uploads/central_events/2026-2027/events/1795861782029-1c28264a-Colours_Youth_Festival__Solo_Singing.png",
-        "key": "1795861782029-1c28264a-Colours_Youth_Festival__Solo_Singing.png"
-      },
-      "capacity": 100,
-      "registrationCount": 4,
-      "status": "PUBLISHED",
-      "createdAt": "2026-10-16T04:20:29.180Z"
-    },
-    {
       "_id": "6af80140f23efdc17e9a3097",
       "slug": "skit---drama",
       "typeId": "6ac48691504ea7a3d264774a",
@@ -1006,6 +838,8 @@
       },
       "fee": {
         "amount": 100000,
+        "maleAmount": 100000,
+        "femaleAmount": 100000,
         "currency": "INR"
       },
       "rounds": 1,
@@ -1019,12 +853,12 @@
       "coordinators": {
         "faculty": [
           {
-            "name": "NANDAVARAPU RAVEENDRA REDDY",
-            "empId": "4812",
-            "phone": "8374663389",
-            "email": "raveendrareddy6793@gmail.com",
-            "designation": "Assistant Professor",
-            "department": "6a25302cce2068d0f5a843f0"
+            "name": "CHITNEEDI KASI VISWANADHAM",
+            "empId": "6559",
+            "phone": "8519950150",
+            "email": "kasisrinivasaviswanadham@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "AUS-IT"
           }
         ],
         "student": []
@@ -1036,7 +870,12 @@
       "capacity": 100,
       "registrationCount": 0,
       "status": "PUBLISHED",
-      "createdAt": "2026-11-14T06:35:44.205Z"
+      "createdAt": "2026-11-14T06:35:44.205Z",
+      "genderCategories": [
+        "Both"
+      ],
+      "genderCategory": "Both",
+      "sortOrder": null
     },
     {
       "_id": "6b0a9bb959b7959a8ac5c3dc",
@@ -1489,6 +1328,8 @@
       },
       "fee": {
         "amount": 100000,
+        "maleAmount": 100000,
+        "femaleAmount": 100000,
         "currency": "INR"
       },
       "rounds": 1,
@@ -1502,20 +1343,12 @@
       "coordinators": {
         "faculty": [
           {
-            "empId": "5225",
-            "name": "DR. NALADI RAM BABU",
-            "designation": "Asst. Professor",
-            "department": "",
-            "phone": "8500664941",
-            "email": "naladirambabu@adityauniversity.in"
-          },
-          {
-            "empId": "3590",
-            "name": "ABDUL ARIF",
+            "name": "BOLISETTI SANTHOSHI",
+            "empId": "6272",
+            "phone": "6281391337",
+            "email": "santhoshisrinivasasanthoshi@gmail.com",
             "designation": "Assistant Professor",
-            "department": "",
-            "phone": "7036358658",
-            "email": "arif309mech@gmail.com"
+            "department": "ACET-IT"
           }
         ],
         "student": []
@@ -1527,7 +1360,179 @@
       "capacity": 100,
       "registrationCount": 0,
       "status": "PUBLISHED",
-      "createdAt": "2026-10-16T05:53:09.851Z"
+      "createdAt": "2026-10-16T05:53:09.851Z",
+      "genderCategories": [
+        "Both"
+      ],
+      "genderCategory": "Both",
+      "sortOrder": null
+    },
+    {
+      "_id": "6ad1a60d22da32557b05fdcc",
+      "slug": "singing--solo",
+      "typeId": "6ac48691504ea7a3d264774a",
+      "typeCode": "COLORS",
+      "categoryId": "6ac48691504ea7a3d2647753",
+      "categoryName": "Culturals Events",
+      "subcategoryId": null,
+      "subcategoryCode": null,
+      "subcategoryName": null,
+      "academicYear": "2026-2027",
+      "level": null,
+      "activityType": null,
+      "organizer": null,
+      "title": "Singing (Solo)",
+      "description": "A singing event is a gathering or performance centered around vocal music, where individuals showcase their singing talents.\n",
+      "inAssociationWith": [],
+      "outcomes": [],
+      "rules": [
+        "Choice of song is open to the participants but the song should not have any slangs or derogatory language.",
+        "On-the-spot entries will not be entertained unless stated otherwise by the organizers.",
+        "Each participant will be allotted a maximum of 3-4 minutes for their performance and they need to bring tracks for the song.",
+        "Participants will be judged based on the song selection, voice quality, clarity, rhythm."
+      ],
+      "department": [
+        {
+          "_id": "6a9a9a319b972428eaa3ddc6",
+          "name": "BCA",
+          "alternativeNames": "117"
+        },
+        {
+          "_id": "6a929b7d6a55f539bd3b9f5f",
+          "name": "SOP",
+          "alternativeNames": "BP,PH,PQ,PC"
+        },
+        {
+          "_id": "6a911360d31618dba723c025",
+          "name": "FS",
+          "alternativeNames": "CS & DF,FIS,CFS,FS"
+        },
+        {
+          "_id": "6a9112d7d31618dba723c024",
+          "name": "MCA"
+        },
+        {
+          "_id": "6a67007924146819830da65a",
+          "name": "IOT",
+          "alternativeNames": "CSE-IOT"
+        },
+        {
+          "_id": "6a67007324146819830da659",
+          "name": "DS",
+          "alternativeNames": "CSE-DS"
+        },
+        {
+          "_id": "6a64785ab5c75ed0c4bdd910",
+          "name": "PT"
+        },
+        {
+          "_id": "6a647840b5c75ed0c4bdd90f",
+          "name": "Min.E"
+        },
+        {
+          "_id": "6a647839b5c75ed0c4bdd90e",
+          "name": "ME",
+          "alternativeNames": "MEC"
+        },
+        {
+          "_id": "6a647830b5c75ed0c4bdd90d",
+          "name": "IT"
+        },
+        {
+          "_id": "6a647829b5c75ed0c4bdd90c",
+          "name": "SOB",
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+        },
+        {
+          "_id": "6a647820b5c75ed0c4bdd90b",
+          "name": "EEE"
+        },
+        {
+          "_id": "6a63368e29a814639ba8a553",
+          "name": "MS",
+          "alternativeNames": "BBA-FT-EY"
+        },
+        {
+          "_id": "6a63366a29a814639ba8a552",
+          "name": "AIML",
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+        },
+        {
+          "_id": "6a6335ad29a814639ba8a551",
+          "name": "Ag.E",
+          "alternativeNames": "AG"
+        },
+        {
+          "_id": "6a6335a029a814639ba8a550",
+          "name": "ECE"
+        },
+        {
+          "_id": "6a63359029a814639ba8a54f",
+          "name": "CSE",
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+        },
+        {
+          "_id": "6a63357f29a814639ba8a54e",
+          "name": "CE",
+          "alternativeNames": "CIV"
+        }
+      ],
+      "mode": "OFFLINE",
+      "venue": {
+        "name": "Cotton Bhavan - SEMINAR HALL - Room: 208-A",
+        "address": "Cotton Bhavan - SEMINAR HALL - Room: 208-A",
+        "link": "",
+        "venueType": "Indoor",
+        "building": "6b091261f97581d382878ca3",
+        "floor": "6a717ad8bad3214145097b7d",
+        "ground": null,
+        "roomNo": "208-A"
+      },
+      "participation": {
+        "type": "SINGLE",
+        "minTeamSize": 1,
+        "maxTeamSize": 1
+      },
+      "fee": {
+        "amount": 30000,
+        "maleAmount": 30000,
+        "femaleAmount": 30000,
+        "currency": "INR"
+      },
+      "rounds": 1,
+      "schedule": {
+        "fromDate": "2027-01-08T04:30:00.000Z",
+        "toDate": "2027-01-08T10:30:00.000Z",
+        "regDeadline": "2027-01-08T10:30:00.000Z",
+        "startTime": "10:00",
+        "endTime": "16:00"
+      },
+      "coordinators": {
+        "faculty": [
+          {
+            "name": "BOLISETTI SANTHOSHI",
+            "empId": "6272",
+            "phone": "6281391337",
+            "email": "santhoshisrinivasasanthoshi@gmail.com",
+            "designation": "Assistant Professor",
+            "department": "ACET-IT"
+          }
+        ],
+        "student": []
+      },
+      "banner": {
+        "url": "/uploads/central_events/2026-2027/events/1795861782029-1c28264a-Colours_Youth_Festival__Solo_Singing.png",
+        "key": "1795861782029-1c28264a-Colours_Youth_Festival__Solo_Singing.png"
+      },
+      "capacity": 100,
+      "registrationCount": 4,
+      "status": "PUBLISHED",
+      "createdAt": "2026-10-16T04:20:29.180Z",
+      "genderCategories": [
+        "Both"
+      ],
+      "genderCategory": "Both",
+      "sortOrder": null
     },
     {
       "_id": "6afa921bb89566e95c2e590b",
