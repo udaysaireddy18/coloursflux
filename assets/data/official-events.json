@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T05:07:36.067Z",
+  "fetchedAt": "2026-12-09T18:53:45.538Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -1000,6 +1000,8 @@
       },
       "fee": {
         "amount": 60000,
+        "maleAmount": 60000,
+        "femaleAmount": 60000,
         "currency": "INR"
       },
       "rounds": 1,
@@ -1018,7 +1020,15 @@
             "phone": "7680855136",
             "email": "mounikasrinivasamounika@gmail.com",
             "designation": "Asst. Professor",
-            "department": "6a606789279a06cbbc35491c"
+            "department": ""
+          },
+          {
+            "name": "VALLAPUREDDY SIVA NAGI REDDY",
+            "empId": "3712",
+            "phone": "8464061676",
+            "email": "sivasrinivasareddy@gmail.com",
+            "designation": "Assistant Professor",
+            "department": "ACET-IT"
           }
         ],
         "student": []
@@ -1030,7 +1040,12 @@
       "capacity": 100,
       "registrationCount": 0,
       "status": "PUBLISHED",
-      "createdAt": "2026-11-28T09:15:37.359Z"
+      "createdAt": "2026-11-28T09:15:37.359Z",
+      "genderCategories": [
+        "Both"
+      ],
+      "genderCategory": "Both",
+      "sortOrder": null
     },
     {
       "_id": "6ad1bdaac25496c92d510a22",
