@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T01:26:04.793Z",
+  "fetchedAt": "2026-12-11T16:55:30.336Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -1563,7 +1563,7 @@
       "level": null,
       "activityType": null,
       "organizer": null,
-      "title": "Running",
+      "title": "Running (Men & Women)",
       "description": "<p>100 Mts (Men &amp; Women) Running</p><p><span style=\"letter-spacing: -0.16px;\">200 Mts (Men &amp; Women) Running</span></p><p><span style=\"letter-spacing: -0.16px;\">400 Mts (Men &amp; Women) Running</span><span style=\"letter-spacing: -0.16px;\"></span></p><p><span style=\"letter-spacing: -0.16px;\">8</span><span style=\"letter-spacing: -0.16px; font-family: inherit;\">00 Mts (Men &amp; Women) Running</span></p><p><span style=\"letter-spacing: -0.16px;\">1500 Mts (Men &amp; Women) Running</span></p><p>5Km (Cross Country)&nbsp;<span style=\"letter-spacing: -0.16px;\">(Men &amp; Women) Running</span><span style=\"letter-spacing: -0.16px;\"></span></p>",
       "inAssociationWith": [],
       "outcomes": [],
@@ -1701,8 +1701,8 @@
         "student": []
       },
       "banner": {
-        "url": "/uploads/central_events/2026-2027/events/1796896949770-6c58e195-pexels-runffwpu-5961802.jpg",
-        "key": "1796896949770-6c58e195-pexels-runffwpu-5961802.jpg"
+        "url": "/uploads/central_events/2026-2027/events/1796988240777-cef293f7-Split-Scene_Athletics_Sprint_Showdown.png",
+        "key": "1796988240777-cef293f7-Split-Scene_Athletics_Sprint_Showdown.png"
       },
       "capacity": 100,
       "registrationCount": 1,
@@ -1728,7 +1728,7 @@
       "level": null,
       "activityType": null,
       "organizer": null,
-      "title": "Relay",
+      "title": "Relay (Men & Women)",
       "description": "<p><span style=\"font-family: inherit; letter-spacing: -0.01em;\">4 X 100 Mts Relay (Men &amp; Women)</span></p><p>4 X 400 Mts Relay&nbsp;<span style=\"letter-spacing: -0.15px; font-family: inherit;\">(Men &amp; Women)</span></p>",
       "inAssociationWith": [],
       "outcomes": [],
@@ -1866,8 +1866,8 @@
         "student": []
       },
       "banner": {
-        "url": "/uploads/central_events/2026-2027/events/1796897054004-3eddbb04-StockCake-Relay_Race_Action-3943931-standard.png",
-        "key": "1796897054004-3eddbb04-StockCake-Relay_Race_Action-3943931-standard.png"
+        "url": "/uploads/central_events/2026-2027/events/1796988306228-55caa795-Split-Scene_Athletics_Relay_Handoff.png",
+        "key": "1796988306228-55caa795-Split-Scene_Athletics_Relay_Handoff.png"
       },
       "capacity": 100,
       "registrationCount": 0,
@@ -1893,7 +1893,7 @@
       "level": null,
       "activityType": null,
       "organizer": null,
-      "title": "Jumping & Throwing",
+      "title": "Jumping & Throwing (Men & Women)",
       "description": "<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"253\" style=\"border-collapse:\n collapse;width:190pt\">\n <colgroup><col width=\"253\" style=\"mso-width-source:userset;mso-width-alt:8988;width:190pt\">\n </colgroup><tbody><tr height=\"20\" style=\"mso-height-source:userset;height:15.0pt\">\n  <td height=\"20\" class=\"xl66\" width=\"253\" style=\"height:15.0pt;width:190pt\">Long\n  Jump&nbsp;(Men &amp; Women)</td>\n </tr>\n <tr height=\"20\" style=\"mso-height-source:userset;height:15.0pt\">\n  <td height=\"20\" class=\"xl66\" style=\"height:15.0pt;border-top:none\">High Jump&nbsp;<span style=\"letter-spacing: -0.16px;\">(Men &amp; Women)</span></td>\n </tr>\n <tr height=\"20\" style=\"mso-height-source:userset;height:15.0pt\">\n  <td height=\"20\" class=\"xl66\" style=\"height:15.0pt;border-top:none\">Tripple Jump<span style=\"letter-spacing: -0.16px;\"> </span><span style=\"letter-spacing: -0.16px;\">(Men &amp; Women)</span></td>\n </tr>\n <tr height=\"20\" style=\"mso-height-source:userset;height:15.0pt\">\n  <td height=\"20\" class=\"xl66\" style=\"height:15.0pt;border-top:none\">Shotput<span style=\"letter-spacing: -0.16px;\"> </span><span style=\"letter-spacing: -0.16px;\">(Men &amp; Women)</span></td>\n </tr>\n <tr height=\"20\" style=\"mso-height-source:userset;height:15.0pt\">\n  <td height=\"20\" class=\"xl66\" style=\"height:15.0pt;border-top:none\">Discuss throw<span style=\"letter-spacing: -0.16px;\"> </span><span style=\"letter-spacing: -0.16px;\">(Men &amp; Women)</span></td></tr></tbody></table>",
       "inAssociationWith": [],
       "outcomes": [],
@@ -2031,8 +2031,8 @@
         "student": []
       },
       "banner": {
-        "url": "/uploads/central_events/2026-2027/events/1796896873783-a00adbb7-pexels-runffwpu-12698214.jpg",
-        "key": "1796896873783-a00adbb7-pexels-runffwpu-12698214.jpg"
+        "url": "/uploads/central_events/2026-2027/events/1796986397514-c8897396-Dynamic_Track_and_Field_Duo.png",
+        "key": "1796986397514-c8897396-Dynamic_Track_and_Field_Duo.png"
       },
       "capacity": 100,
       "registrationCount": 0,
@@ -2058,7 +2058,7 @@
       "level": null,
       "activityType": null,
       "organizer": null,
-      "title": "Football",
+      "title": "Football (men)",
       "description": "Football<p>Cash Prize 30,000/- &amp; 20,000/-</p>",
       "inAssociationWith": [],
       "outcomes": [],
@@ -2222,7 +2222,7 @@
       "level": null,
       "activityType": null,
       "organizer": null,
-      "title": "Volleyball",
+      "title": "Volleyball (Men)",
       "description": "Volleyball<p>Cash Prize 30,000/- &amp; 20,000/-</p>",
       "inAssociationWith": [],
       "outcomes": [],
@@ -2386,7 +2386,7 @@
       "level": null,
       "activityType": null,
       "organizer": null,
-      "title": "Basketball",
+      "title": "Basketball (Men & Women)",
       "description": "<p>Basketball</p><p>MEN CATEGORY Cash Prize 30,000/- &amp; 20,000/-</p><p>WOMEN CATEGORY&nbsp;<span style=\"letter-spacing: -0.16px; font-family: inherit;\">Cash Prize 20,000/- &amp; 15,000/-</span></p>",
       "inAssociationWith": [],
       "outcomes": [],
@@ -2528,8 +2528,8 @@
         "student": []
       },
       "banner": {
-        "url": "/uploads/central_events/2026-2027/events/1796898461088-adceeb77-pexels-olavi-anttila-264846761-13230240.jpg",
-        "key": "1796898461088-adceeb77-pexels-olavi-anttila-264846761-13230240.jpg"
+        "url": "/uploads/central_events/2026-2027/events/1796988102110-c1167cb4-Split-Court_Basketball_Showdown.png",
+        "key": "1796988102110-c1167cb4-Split-Court_Basketball_Showdown.png"
       },
       "capacity": 100,
       "registrationCount": 0,
@@ -2551,7 +2551,7 @@
       "level": null,
       "activityType": null,
       "organizer": null,
-      "title": "Kabaddi",
+      "title": "Kabaddi (Men & Women)",
       "description": "<p>Kabaddi</p><p>MEN CATEGORY Cash Prize 30,000/- &amp; 20,000/-</p><p><span style=\"font-family: inherit; letter-spacing: -0.01em;\">WOMEN CATEGORY Cash Prize 20,000/- &amp; 15,000/-</span></p>",
       "inAssociationWith": [],
       "outcomes": [],
@@ -2693,8 +2693,8 @@
         "student": []
       },
       "banner": {
-        "url": "/uploads/central_events/2026-2027/events/1796899300897-583b9327-Colorful_Editable_Vector_Illustration_of_Kabaddi_____Traditional_Indian_Sport_from_Tamil_Nadu.jpg",
-        "key": "1796899300897-583b9327-Colorful_Editable_Vector_Illustration_of_Kabaddi_____Traditional_Indian_Sport_from_Tamil_Nadu.jpg"
+        "url": "/uploads/central_events/2026-2027/events/1796987316521-921668b1-Split-Scene_Kabaddi_Showdown.png",
+        "key": "1796987316521-921668b1-Split-Scene_Kabaddi_Showdown.png"
       },
       "capacity": 100,
       "registrationCount": 0,
@@ -2716,7 +2716,7 @@
       "level": null,
       "activityType": null,
       "organizer": null,
-      "title": "Kho-Kho",
+      "title": "Kho-Kho (Men & Women)",
       "description": "Kho-Kho<p>MEN CATEGORY Cash Prize 30,000/- &amp; 20,000/-</p><p><span style=\"font-family: inherit; letter-spacing: -0.01em;\">WOMEN CATEGORY Cash Prize 20,000/- &amp; 15,000/-</span></p>",
       "inAssociationWith": [],
       "outcomes": [],
@@ -2858,8 +2858,8 @@
         "student": []
       },
       "banner": {
-        "url": "/uploads/central_events/2026-2027/events/1796899914756-8c3e7504-2022_8img28_Aug_2022_PTI08_28_2022_000302B-1024x555.jpg",
-        "key": "1796899914756-8c3e7504-2022_8img28_Aug_2022_PTI08_28_2022_000302B-1024x555.jpg"
+        "url": "/uploads/central_events/2026-2027/events/1796987184563-7e891934-Split_Kho-Kho_Showdown__Women_and_Men.png",
+        "key": "1796987184563-7e891934-Split_Kho-Kho_Showdown__Women_and_Men.png"
       },
       "capacity": 100,
       "registrationCount": 0,
@@ -2881,7 +2881,7 @@
       "level": null,
       "activityType": null,
       "organizer": null,
-      "title": "ThrowBall",
+      "title": "ThrowBall (Women)",
       "description": "ThrowBall<p>WOMEN CATEGORY Cash Prize 20,000/- &amp; 15,000/-</p>",
       "inAssociationWith": [],
       "outcomes": [],
@@ -3045,7 +3045,7 @@
       "level": null,
       "activityType": null,
       "organizer": null,
-      "title": "Table Tennis Singles",
+      "title": "Table Tennis Singles (Men & Women)",
       "description": "Table Tennis Singles (MEN &amp; WOMEN)<p>Cash Prize 5,000/- &amp; 3,500/-</p>",
       "inAssociationWith": [],
       "outcomes": [],
@@ -3186,8 +3186,8 @@
         "student": []
       },
       "banner": {
-        "url": "/uploads/central_events/2026-2027/events/1796901284812-87064f6e-pexels-omar-photographer-686423191-40213154.jpg",
-        "key": "1796901284812-87064f6e-pexels-omar-photographer-686423191-40213154.jpg"
+        "url": "/uploads/central_events/2026-2027/events/1796987787049-a151c8ac-Championship_Table_Tennis_Doubles_Showdown.png",
+        "key": "1796987787049-a151c8ac-Championship_Table_Tennis_Doubles_Showdown.png"
       },
       "capacity": 100,
       "registrationCount": 0,
