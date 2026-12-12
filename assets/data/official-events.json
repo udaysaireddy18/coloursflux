@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T16:55:30.336Z",
+  "fetchedAt": "2026-12-12T08:36:25.882Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -2058,7 +2058,7 @@
       "level": null,
       "activityType": null,
       "organizer": null,
-      "title": "Football (men)",
+      "title": "Football (Men)",
       "description": "Football<p>Cash Prize 30,000/- &amp; 20,000/-</p>",
       "inAssociationWith": [],
       "outcomes": [],
@@ -2199,8 +2199,8 @@
         "student": []
       },
       "banner": {
-        "url": "/uploads/central_events/2026-2027/events/1796898050594-3dc84bae-pexels-omar-ramadan-1739260-9405210.jpg",
-        "key": "1796898050594-3dc84bae-pexels-omar-ramadan-1739260-9405210.jpg"
+        "url": "/uploads/central_events/2026-2027/events/1797049347068-941428bb-Blue__10_Strikes_Through_the_Tackle.png",
+        "key": "1797049347068-941428bb-Blue__10_Strikes_Through_the_Tackle.png"
       },
       "capacity": 100,
       "registrationCount": 0,
@@ -2363,8 +2363,8 @@
         "student": []
       },
       "banner": {
-        "url": "/uploads/central_events/2026-2027/events/1796897955119-61bcfdc2-pexels-kampus-6180408.jpg",
-        "key": "1796897955119-61bcfdc2-pexels-kampus-6180408.jpg"
+        "url": "/uploads/central_events/2026-2027/events/1797049230022-12d4d1b6-High-Stakes_Volleyball_Showdown.png",
+        "key": "1797049230022-12d4d1b6-High-Stakes_Volleyball_Showdown.png"
       },
       "capacity": 100,
       "registrationCount": 0,
