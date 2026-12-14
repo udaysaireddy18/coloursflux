@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T04:40:45.489Z",
+  "fetchedAt": "2026-12-14T21:41:57.680Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -980,7 +980,7 @@
       "rules": [
         "Open to students of IITs, NITs, Central Universities, State Universities, Private Universities, and other Technical Institutions.",
         "Team Size: 3-15.",
-        "One member can register on behalf of the team by providing the details of all team members.",
+        "One member can register on behalf of the team by providing the details of all team members.All team members must belong to the same institution.",
         "₹1,000 per team.",
         "Each team will be given 5–7 minutes. The time limit must be followed.",
         "Western, Contemporary, Hip-Hop, Bollywood, Freestyle, Semi-Classical and other non-classical styles are permitted.",
@@ -1296,7 +1296,7 @@
         "key": "1795861782029-1c28264a-Colours_Youth_Festival__Solo_Singing.png"
       },
       "capacity": 100,
-      "registrationCount": 5,
+      "registrationCount": 7,
       "status": "PUBLISHED",
       "createdAt": "2026-10-16T04:20:29.180Z",
       "genderCategories": [
@@ -1816,7 +1816,7 @@
         "key": "1796988240777-cef293f7-Split-Scene_Athletics_Sprint_Showdown.png"
       },
       "capacity": 100,
-      "registrationCount": 4,
+      "registrationCount": 5,
       "status": "PUBLISHED",
       "createdAt": "2026-11-16T05:18:19.408Z",
       "genderCategories": [
