@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T13:48:42.969Z",
+  "fetchedAt": "2026-12-14T04:40:45.489Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -23,7 +23,7 @@
       "rules": [
         "Open to students of IITs, NITs, Central Universities, State Universities, Private Universities, and other Technical Institutions.",
         "Team Size: 3-15.",
-        "One member must register the team with complete details before the deadline.",
+        "One member must register the team with complete details before the deadline. All team members must belong to the same institution.",
         "₹1,000 per team.",
         "Each performance must be 5–10 minutes.",
         "Any theme is permitted. English, Telugu and other approved languages are allowed",
@@ -1152,10 +1152,15 @@
       "inAssociationWith": [],
       "outcomes": [],
       "rules": [
-        "Choice of song is open to the participants but the song should not have any slangs or derogatory language.",
-        "On-the-spot entries will not be entertained unless stated otherwise by the organizers.",
-        "Each participant will be allotted a maximum of 3-4 minutes for their performance and they need to bring tracks for the song.",
-        "Participants will be judged based on the song selection, voice quality, clarity, rhythm."
+        "Open to students of IITs, NITs, Central Universities, State Universities, Private Universities, and other Technical Institutions.",
+        "Participants must register before the deadline.",
+        "₹300 per participant.",
+        "Each participant will be given 3–4 minutes.",
+        "Participants may choose any song Performances must suit a college audience Offensive, vulgar or discriminatory content is prohibited.",
+        "Participants must bring their own music tracks for the performance and submit it to the coordinators in advance.",
+        "Performances will be judged based on song selection, voice quality, clarity and rhythm.",
+        "Participants must report at the venue at least 30 minutes before their scheduled performance",
+        "The judges' decisions shall be final. First and Second Prizes will be awarded to the winning teams."
       ],
       "department": [
         {
@@ -1291,7 +1296,7 @@
         "key": "1795861782029-1c28264a-Colours_Youth_Festival__Solo_Singing.png"
       },
       "capacity": 100,
-      "registrationCount": 4,
+      "registrationCount": 5,
       "status": "PUBLISHED",
       "createdAt": "2026-10-16T04:20:29.180Z",
       "genderCategories": [
@@ -1319,9 +1324,17 @@
       "inAssociationWith": [],
       "outcomes": [],
       "rules": [
-        "Each team will be allotted a maximum of 4-8 minutes for their performance and they need to bring tracks for the song.",
-        "Choice of song is open, but the song should not have any slangs or derogatory language.\\r\\n",
-        "Participants will be judged based on the song selection, voice quality, clarity, rhythm."
+        "Open to students of IITs, NITs, Central Universities, State Universities, Private Universities, and other Technical Institutions.",
+        "Team Size: 3-15.",
+        "One member may register on behalf of the Team before the deadline.All team members must belong to the same institution.",
+        "Each team will be given 4–8 minutes.",
+        "Team may choose any song  Performances must suit a college audience  Offensive, vulgar or discriminatory content is prohibited.",
+        "Teams must bring their own music tracks for the performance and submit it to the coordinators in advance.",
+        "Teams must bring their own music tracks for the performance and submit it to the coordinators in advance.",
+        "Groups must maintain proper coordination, harmony and synchronization throughout the performance.",
+        "Performances will be judged based on song selection, voice quality, clarity, rhythm and group coordination.",
+        "All group members must report at the venue at least 15 minutes before their scheduled performance.",
+        "The judges' decisions shall be final. First and Second Prizes will be awarded to the winning teams, and the prize-winning teams will be given an opportunity to perform on stage at COLOURS 2K27.An opportunity for stage performance at COLOURS 2K27 will be provided to the prize-winning teams, Subject to the approval of the Cultural Committee."
       ],
       "department": [
         {
@@ -1484,7 +1497,18 @@
       "description": "<p data-pm-slice=\"1 1 []\">Double the energy, double the excitement! The Dance Duet Competition is a platform for two performers to showcase their coordination, creativity, chemistry, and dancing skills. Participants can explore various dance styles, including Bollywood, freestyle, hip-hop, contemporary, and western dance.</p><p>Bring your best moves, perfect your synchronization, and create a spectacular performance together!</p>",
       "inAssociationWith": [],
       "outcomes": [],
-      "rules": [],
+      "rules": [
+        "Open to students of IITs, NITs, Central Universities, State Universities, Private Universities, and other Technical Institutions.",
+        "Team Size: 2",
+        "One member can register on behalf of the team by providing both members' names and college details,All team members must belong to the same institution.",
+        "₹600 per team, payable during registration.",
+        "Each team will be given 3–4 minutes.",
+        "Teams must bring their own music track and submit it to the coordinators in advance.",
+        "Any dance style is permitted.",
+        "Teams must arrange their own costumes, makeup, and props.",
+        "Teams must report 30 minutes before the event.",
+        "Judges' decisions are final. First and Second Prizes will be awarded to the winning teams."
+      ],
       "department": [
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
