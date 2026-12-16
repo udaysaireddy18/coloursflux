@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T07:30:52.968Z",
+  "fetchedAt": "2026-12-16T18:18:18.332Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -950,7 +950,7 @@
         "key": "1795861252927-426e1f2d-Colours_Youth_Festival__Solo_Dance_Show.png"
       },
       "capacity": 100,
-      "registrationCount": 1,
+      "registrationCount": 3,
       "status": "PUBLISHED",
       "createdAt": "2026-11-27T05:34:17.240Z",
       "genderCategories": [
@@ -2333,7 +2333,7 @@
       "level": null,
       "activityType": null,
       "organizer": null,
-      "title": "Volleyball (Men)",
+      "title": "Volleyball(Men)",
       "description": "Volleyball<p>Cash Prize 30,000/- &amp; 20,000/-</p>",
       "inAssociationWith": [],
       "outcomes": [],
@@ -2454,9 +2454,9 @@
       ],
       "rounds": 3,
       "schedule": {
-        "fromDate": "2027-01-07T00:30:00.000Z",
-        "toDate": "2027-01-09T08:30:00.000Z",
-        "regDeadline": "2027-01-09T08:30:00.000Z",
+        "fromDate": "2027-01-06T22:00:00.000Z",
+        "toDate": "2027-01-09T06:00:00.000Z",
+        "regDeadline": "2027-01-09T06:00:00.000Z",
         "startTime": "06:00",
         "endTime": "14:00"
       },
