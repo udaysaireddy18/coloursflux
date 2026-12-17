@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T06:15:04.011Z",
+  "fetchedAt": "2026-12-17T18:32:08.250Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -687,7 +687,7 @@
         "key": "1795862255824-7dae10d9-Vibrant_Classical_Dance_Solo_Festival_Poster.png"
       },
       "capacity": 100,
-      "registrationCount": 0,
+      "registrationCount": 1,
       "status": "PUBLISHED",
       "createdAt": "2026-11-27T05:26:43.148Z",
       "genderCategories": [
