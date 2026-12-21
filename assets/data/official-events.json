@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T21:42:22.395Z",
+  "fetchedAt": "2026-12-21T06:27:42.092Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -1981,7 +1981,7 @@
         "key": "1796988306228-55caa795-Split-Scene_Athletics_Relay_Handoff.png"
       },
       "capacity": 100,
-      "registrationCount": 1,
+      "registrationCount": 2,
       "status": "PUBLISHED",
       "createdAt": "2026-12-01T10:11:06.188Z",
       "genderCategories": [
@@ -2299,12 +2299,12 @@
       "coordinators": {
         "faculty": [
           {
-            "name": "RATNALA PRASAD",
-            "empId": "4731",
-            "phone": "8309184223",
-            "email": "prasadratnala2012@gmail.com",
-            "designation": "Assistant Professor",
-            "department": ""
+            "name": "METLA SUBRAHMANYAM",
+            "empId": "5971",
+            "phone": "9652157151",
+            "email": "metlasrinivasasubrahmanyam@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "AUS-AIML"
           }
         ],
         "student": []
