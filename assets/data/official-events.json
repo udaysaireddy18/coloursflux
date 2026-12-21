@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T06:27:42.092Z",
+  "fetchedAt": "2026-12-21T15:58:36.420Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -2958,12 +2958,12 @@
       "coordinators": {
         "faculty": [
           {
-            "name": "SEELAM NAGENDRA",
-            "empId": "5647",
-            "phone": "9398481077",
-            "email": "seelamnagendrace.119@gmail.com",
-            "designation": "Asst. Professor",
-            "department": ""
+            "name": "YADAVALLI SURESH KUMAR",
+            "empId": "4820",
+            "phone": "7893681828",
+            "email": "ysureshkumar24@gmail.com",
+            "designation": "Assistant Professor",
+            "department": "ACET-AIML"
           }
         ],
         "student": []
@@ -3286,12 +3286,12 @@
       "coordinators": {
         "faculty": [
           {
-            "name": "DAMMU VENKATA RAVI KUMAR",
-            "empId": "5613",
-            "phone": "9912624422",
-            "email": "ravikumar.venkat@gmail.com",
-            "designation": "Assistant Professor",
-            "department": ""
+            "name": "NADELLA SUNIL",
+            "empId": "4926",
+            "phone": "9848325165",
+            "email": "sunilnadella@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "AUS-CSE"
           }
         ],
         "student": []
