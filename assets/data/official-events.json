@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T17:44:18.907Z",
+  "fetchedAt": "2026-12-23T09:14:40.639Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -2146,7 +2146,7 @@
         "key": "1796986397514-c8897396-Dynamic_Track_and_Field_Duo.png"
       },
       "capacity": 100,
-      "registrationCount": 3,
+      "registrationCount": 5,
       "status": "PUBLISHED",
       "createdAt": "2026-12-01T10:58:44.037Z",
       "genderCategories": [
