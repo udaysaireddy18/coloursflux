@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T09:14:40.639Z",
+  "fetchedAt": "2026-12-23T16:41:57.339Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -2454,21 +2454,21 @@
       ],
       "rounds": 3,
       "schedule": {
-        "fromDate": "2027-01-06T22:00:00.000Z",
-        "toDate": "2027-01-09T06:00:00.000Z",
-        "regDeadline": "2027-01-09T06:00:00.000Z",
+        "fromDate": "2027-01-07T00:30:00.000Z",
+        "toDate": "2027-01-09T08:30:00.000Z",
+        "regDeadline": "2027-01-09T08:30:00.000Z",
         "startTime": "06:00",
         "endTime": "14:00"
       },
       "coordinators": {
         "faculty": [
           {
-            "name": "KOLLI SRINU",
-            "empId": "5637",
-            "phone": "9966605474",
-            "email": "sreenu.kolli@adityauniversity.in",
+            "name": "GANDHIKOTA UMAMAHESH",
+            "empId": "5317",
+            "phone": "6303412651",
+            "email": "gandhikotasrinivasaumamahesh@gmail.com",
             "designation": "Asst. Professor",
-            "department": ""
+            "department": "AUS-CSE"
           }
         ],
         "student": []
@@ -2628,12 +2628,12 @@
       "coordinators": {
         "faculty": [
           {
-            "name": "GANDHIKOTA UMAMAHESH",
-            "empId": "5317",
-            "phone": "6303412651",
-            "email": "gandhikotasrinivasaumamahesh@gmail.com",
+            "name": "KOLLI SRINU",
+            "empId": "5637",
+            "phone": "9966605474",
+            "email": "sreenu.kolli@adityauniversity.in",
             "designation": "Asst. Professor",
-            "department": ""
+            "department": "AUS-FE-1"
           }
         ],
         "student": []
@@ -2643,7 +2643,7 @@
         "key": "1796988102110-c1167cb4-Split-Court_Basketball_Showdown.png"
       },
       "capacity": 100,
-      "registrationCount": 0,
+      "registrationCount": 1,
       "status": "PUBLISHED",
       "createdAt": "2026-12-02T11:12:48.334Z",
       "sortOrder": 6
@@ -2973,7 +2973,7 @@
         "key": "1796987184563-7e891934-Split_Kho-Kho_Showdown__Women_and_Men.png"
       },
       "capacity": 100,
-      "registrationCount": 0,
+      "registrationCount": 1,
       "status": "PUBLISHED",
       "createdAt": "2026-12-03T09:47:55.297Z",
       "sortOrder": 8
