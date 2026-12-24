@@ -1,16 +1,15 @@
 import store from '../store.js';
 import {
   mountChrome,
-  waveArt,
+
   mountCountdown,
   mountSyncBar,
-  eventCard,
-  announcementCard,
+  spotlight,
+
   emptyState,
   wireBookmarks,
   wireDataDownload,
-  mapPlate,
-  staticMapMarkers,
+
   locationTypeOf,
   imgTag,
   mountMotion,
@@ -74,7 +73,7 @@ function render() {
 
   setText('#quick-events', `${events.length} event${events.length === 1 ? '' : 's'}${days ? ` · ${days} day${days === 1 ? '' : 's'}` : ''}`);
   setText('#quick-locations', `${mapped.length} mapped location${mapped.length === 1 ? '' : 's'}`);
-  setText('#quick-vendors', 'Coming soon · updated shortly');
+  setText('#quick-vendors', 'Coming soon');
   setText(
     '#quick-announcements',
     announcements.length
@@ -82,54 +81,28 @@ function render() {
       : 'No notices yet'
   );
 
-  // stall categories are hidden until the listings are updated
-  const chipHost = $('#home-vendor-chips');
-  if (chipHost) {
-    chipHost.innerHTML = `<a class="chip" href="stalls.html">${icon('clock', { size: 14 })} Coming soon</a>`;
+  const input=$('#place-query');
+  function showPlaces(){
+    const places=mapped.filter(l=>l.name.toLowerCase().includes(input.value.toLowerCase().trim()));
+    setText('#home-map-count', places.length+' locations');
+    $('#home-map-list').innerHTML=places.map(loc=>`
+      <a href="map.html?location=${encodeURIComponent(loc.id)}">${icon('map-pin',{size:17})}
+        <span>${esc(loc.name)}<small>${esc(locationTypeOf(loc.location_type).label)}</small></span>↗</a>`).join('') || '<p>No matches. Try a shorter name.</p>';
   }
-
-  // campus map preview — real configured markers
-  const artHost = $('#home-map-art');
-  if (artHost) artHost.innerHTML = mapPlate();
-  const markerHost = $('#home-map-markers');
-  if (markerHost) markerHost.innerHTML = mapped.length ? staticMapMarkers(mapped, { max: 10, labels: 0 }) : '';
-  setText('#home-map-count', `${mapped.length} locations`);
-
-  const mapList = $('#home-map-list');
-  if (mapList) {
-    mapList.innerHTML = mapped.length
-      ? mapped
-          .slice(0, 5)
-          .map((loc) => {
-            const t = locationTypeOf(loc.location_type);
-            return `<a class="home-map-item" href="map.html?location=${encodeURIComponent(loc.id)}">
-              <span class="li-icon" style="color:${t.color}">${icon(t.icon, { size: 15 })}</span>
-              <span style="min-width:0;flex:1"><b>${esc(loc.name)}</b><small>${esc(t.label)}</small></span>
-              ${icon('chevron-right', { size: 14 })}
-            </a>`;
-          })
-          .join('')
-      : `<p class="micro dim">No campus locations have been published yet.</p>`;
-  }
-
-  const legendHost = $('#home-map-legend');
-  if (legendHost) {
-    const types = [...new Set(mapped.map((loc) => loc.location_type).filter(Boolean))].slice(0, 5);
-    legendHost.innerHTML = types
-      .map((type) => {
-        const t = locationTypeOf(type);
-        return `<span><i style="background:${t.color}"></i>${esc(t.label)}</span>`;
-      })
-      .join('');
-  }
+  input.oninput=showPlaces;
+  showPlaces();
 
   // featured events
   const featuredHost = $('#featured-events');
   const featured = store.featuredEvents();
-  const pick = (featured.length ? featured : events).slice(0, 3);
+  const pick = [...featured];
+  for(const ev of events){
+    if(pick.length>=3) break;
+    if(!pick.some(x=>x.id===ev.id)) pick.push(ev);
+  }
   if (featuredHost) {
     featuredHost.innerHTML = pick.length
-      ? pick.map(eventCard).join('')
+      ? pick.slice(0,3).map(spotlight).join('')
       : emptyState({
           iconName: 'calendar',
           title: 'No events published yet',
@@ -138,22 +111,11 @@ function render() {
         });
   }
 
-  // vendors — listings are held until the final stall list is confirmed
-  const vendorHost = $('#featured-vendors');
-  if (vendorHost) {
-    vendorHost.innerHTML = emptyState({
-      iconName: 'store',
-      title: 'Stalls are coming soon',
-      text: 'Vendor listings and offers will be updated here as they are confirmed.',
-      action: '<a class="btn btn-sm btn-outline" href="announcements.html">Check announcements</a>',
-    });
-  }
-
   // announcements
   const annHost = $('#home-announcements');
   if (annHost) {
     annHost.innerHTML = announcements.length
-      ? announcements.slice(0, 3).map(announcementCard).join('')
+      ? announcements.slice(0,3).map((a,i)=>`<details ${i===0?'open':''}><summary><span>${icon('megaphone',{size:18})}</span><b>${esc(a.title)}</b><small>${a.published_at?new Date(a.published_at).toLocaleDateString('en-IN',{day:'numeric',month:'short',timeZone:'Asia/Kolkata'}):''}</small></summary><p>${esc(a.message)}</p></details>`).join('')
       : emptyState({
           iconName: 'megaphone',
           title: 'No announcements yet',
@@ -164,7 +126,7 @@ function render() {
   // facts
   const facts = $('#festival-facts');
   if (facts) {
-    const locCount = s.locations.length;
+    const locCount = mapped.length;
     facts.innerHTML = [
       { icon: 'calendar', label: 'Festival dates', value: festivalRange() },
       { icon: 'map-pin', label: 'Campus', value: 'Aditya University' },
@@ -191,7 +153,7 @@ function render() {
            )
            .join('')}</div>
          <p class="micro dim" style="margin-top:8px">Paid placements are labelled and managed by the organisers.</p>`
-      : `<p class="micro dim">Sponsor placements appear here when campaigns are active.</p>`;
+      : '';
   }
 
   mountSyncBar($('#home-status'));
@@ -207,7 +169,7 @@ function render() {
 
 async function boot() {
   mountChrome();
-  document.querySelector('.hero')?.insertAdjacentHTML('afterbegin', waveArt());
+
   mountIcons();
   mountInstallButtons();
 

@@ -1,0 +1,295 @@
+/* Navigation */
+.end-logo {display:grid;place-items:center;background:#fff;border-radius:15px;width:46px;height:46px;padding:4px}
+.my-days,.offline-link,.travel-card button,.food-banner>div>a:not(.bites a) {display:inline-flex;gap:8px;align-items:center;padding:11px 18px;border-radius:32px;background:#f6eaff;color:#390668;font-weight:700;font-size:.92rem;white-space:nowrap}
+#site-footer {background:radial-gradient(ellipse at 8% 120%,#6a1599,transparent 60%),#230c40;color:white;padding:54px 0 32px;margin-top:56px}
+#site-footer::before {display:none}
+.closing {display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:32px}
+.closing>* {display:flex;flex-direction:column;gap:11px;align-items:flex-start;min-width:0}
+.closing h2 {color:white;font:700 clamp(1.3rem,2vw,2rem) var(--font);letter-spacing:-.04em}
+.closing :is(nav,.end-help) a,.closing p,.end-help span,.legal-row,.legal-row a {color:#dfcfef;font-size:.92rem;overflow-wrap:anywhere}
+.closing b {color:#ffb8f6}
+.closing a:hover,.legal-row a:hover {text-decoration:underline;text-underline-offset:4px}
+.legal-row {display:flex;gap:18px;flex-wrap:wrap;margin-top:36px;padding-top:20px;border-top:1px solid #ffffff33}
+.legal-row span {margin-right:auto}
+
+/* Homepage and recommendations */
+.chapter {margin-block:clamp(44px,6vw,92px)}
+.chapter-head,.place-picker>div:first-child,.end-programme,.agenda h2 {display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.chapter-head {margin-bottom:22px}
+.chapter h2 {font:700 clamp(2rem,3.6vw,3.65rem)/1.1 var(--font);letter-spacing:-.055em}
+.chapter h2 em {color:#8012ba;font-family:var(--font-display)}
+.chapter-head a,.answers a {color:#6814bf;font-weight:700}
+.chapter-head a:hover,.answers a:hover {text-decoration:underline}
+.spots,.bites {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.spot,.campus-view {position:relative;isolation:isolate;overflow:hidden;border-radius:26px;background:#391062}
+.spot>a,.campus-view {display:flex;flex-direction:column;align-items:start;justify-content:space-between;gap:44px;color:white;min-height:clamp(310px,27vw,430px);padding:24px;height:100%}
+.spot img,.spot>a:after {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.spot>a:after {content:'';z-index:-1;background:linear-gradient(180deg,#1d003e33,transparent 22%,#1c032f86 56%,#1a022ffc)}
+.spot-date,.campus-view>span {background:#fff;color:#420a70;padding:7px 13px;font-size:.84rem;font-weight:700;border-radius:12px}
+#main .spot h3,.travel-card h3 {color:white;font:700 clamp(1.5rem,2.1vw,2.3rem)/1.1 var(--font);margin:9px 0;overflow-wrap:anywhere}
+.spot small,.food-banner small,.travel-card small {font-weight:700;color:#ffc4fa;letter-spacing:.04em}
+.spot div span,.slot-row span {display:flex;align-items:center;gap:6px;font-size:.84rem;line-height:1.4}
+.spot svg,.slot-row svg {flex:none}
+.mark {position:absolute;top:18px;right:18px;display:grid;place-items:center;width:40px;height:40px;color:#5b10ad;border:0;border-radius:50%;background:white;cursor:pointer}
+.mark[aria-pressed=true] {background:#740ac8;color:white}
+.mark[aria-pressed=true] svg {fill:white}
+.food-banner,.campus-window,.visit {display:grid;grid-template-columns:1fr 1.2fr;align-items:stretch;gap:26px}
+.food-banner,.travel-card {background:linear-gradient(120deg,#35066d,#8214bf 72%,#ba109b);border-radius:28px;padding:clamp(24px,4vw,56px);color:white}
+.food-banner {align-items:center}
+.food-banner h2 {color:white;margin-block:6px}
+.food-banner p,.travel-card p {color:#f5dcff;margin-bottom:20px}
+.bites a {display:grid;place-content:end center;aspect-ratio:1;background:linear-gradient(transparent 40%,#21003ccc),url('../img/menu.webp') var(--tile)/200% 200%;border-radius:50%;padding-bottom:16%;font-weight:700;color:white}
+.bites a:first-child {--tile:0 0}
+.bites a:nth-child(2){--tile:0 100%;transform:translateY(12%)}
+.bites a:last-child {--tile:100% 100%}
+.campus-window {grid-template-columns:1.3fr 1fr}
+.campus-view {background:linear-gradient(transparent 40%,#220039ce),url('../img/college.jpg') center/cover}
+.campus-view strong {font-size:clamp(1.35rem,2.4vw,2.5rem);letter-spacing:-.045em}
+.place-picker,.answers,.overview,.hosts,.instructions {padding:26px;background:white;border:1px solid #e3d6fa;border-radius:24px;min-width:0}
+#place-query {width:100%;font:500 1rem var(--font);border-radius:12px;background:#f7f2ff;color:#250335;padding:12px 14px;border:1px solid #e0d3f3;margin-block:14px}
+#home-map-list {max-height:245px;overflow:auto;scrollbar-width:thin}
+#home-map-list a {display:flex;align-items:center;gap:12px;padding:10px;color:#330b57;font-weight:600}
+#home-map-list a:hover {background:#f6eeff;border-radius:12px}
+#home-map-list a span {flex:1}
+#home-map-list small {display:block;color:#795996}
+#home-announcements {display:grid;gap:12px}
+.chapter details {border-bottom:1px solid #ebdff8}
+#home-announcements details {background:white;border-radius:20px;border:1px solid #e6dbf7;padding:0 22px}
+#home-announcements details[open] {background:linear-gradient(105deg,#eee4ff,#ffeafc)}
+.chapter summary {display:flex;align-items:center;gap:15px;cursor:pointer;list-style:none;font-size:1.05rem;font-weight:650;padding:18px 0}
+.chapter summary::-webkit-details-marker {display:none}
+.chapter summary::after {content:'+';margin-left:auto;font-size:1.5rem;color:#7611c4;line-height:1}
+.chapter details[open] summary::after {content:'−'}
+#home-announcements summary span {display:grid;place-items:center;background:#6412c8;color:white;width:40px;height:40px;border-radius:15px;flex:none}
+#home-announcements summary small {margin-left:auto;color:#735b89;white-space:nowrap}
+#home-announcements summary::after {margin-left:8px}
+.chapter details p {margin:0 0 20px;overflow-wrap:anywhere}
+#home-announcements p {margin-left:55px}
+.travel-card {display:flex;align-items:start;flex-direction:column;justify-content:center;background:radial-gradient(ellipse at 100% 0%,#b61da7,transparent 60%),#3b0b79}
+.travel-card button {cursor:pointer;border:none}
+#festival-facts {display:flex;flex-wrap:wrap;gap:8px}
+#main #festival-facts .info-tile {padding:12px;flex:1;font-size:.84rem;min-width:125px}
+#main #festival-facts .info-tile::before {display:none}
+
+/* Programme */
+ .catalogue {display:block}
+.filter-head {margin-bottom:18px;padding:18px 20px 12px;border:1px solid #e6d8f8;border-radius:26px;background:#ffffffea;box-shadow:0 10px 36px #42128809}
+.filter-head .search-tools {display:flex;gap:12px}
+.filter-head .big-search,.filter-head #venue-filter {background:#f9f5ff;box-shadow:none;min-height:52px;padding:12px 16px}
+.filter-head #venue-filter {width:26%}
+.filter-head .big-search input {width:100%}
+.filter-head #category-chips {padding:15px 4px 6px;gap:10px;justify-content:space-between}
+.filter-head #category-chips button {padding:5px 7px;flex:none}
+.filter-head #category-chips button span {width:58px;height:58px}
+.filter-head #category-chips button[aria-pressed=true] {color:#680dbe}
+#main .programme .dates-bar {margin:0;background:#eee4fb;border:0;border-radius:18px;padding:5px}
+#main .programme .dates-bar button {flex:1;text-align:center;border:none;border-radius:14px;padding:13px 4px}
+#main .programme .dates-bar button[aria-pressed=true] {background:#5010b9;color:white;box-shadow:0 5px 14px #5110ac26}
+.programme .results-line {margin:16px 0}
+.catalogue .gig>a {grid-template-columns:31% 1fr}
+.catalogue .gig-copy {padding:14px}
+.catalogue .gig-copy h2 {font-size:1.23rem}
+.catalogue .gig-copy small {padding-right:30px}
+.end-programme {margin-top:26px;padding:20px;background:#efe7ff;border-radius:18px}
+.agenda {margin-bottom:30px}
+.agenda h2 {background:#270b47;color:white;padding:16px 20px;border-radius:16px;font:700 1.22rem var(--font);letter-spacing:-.03em}
+.agenda h2 span {font-size:.85rem;color:#fbc4ff}
+.time-slot {display:grid;grid-template-columns:105px 1fr;padding-top:16px}
+.time-slot>strong {padding-top:16px;color:#6c10bf;font-size:.94rem}
+.time-slot>div {border-left:2px solid #e0cdf6;padding-left:22px;position:relative;min-width:0}
+.time-slot>div::before {content:'';position:absolute;left:-7px;top:20px;width:12px;height:12px;background:#aa109c;border-radius:50%;box-shadow:0 0 0 5px #f7e2ff}
+.slot-row {background:white;border:1px solid #e7dafa;border-radius:18px;position:relative}
+.slot-row+.slot-row {margin-top:9px}
+.slot-row a {display:flex;align-items:center;gap:15px;padding:12px 58px 12px 12px;color:#260a43}
+.slot-row img {width:84px;height:80px;object-fit:cover;border-radius:13px;flex:none}
+.slot-row .mark {background:#efe4ff;top:calc(50% - 20px);right:12px}
+.slot-row .mark[aria-pressed=true] {background:#6411be}
+.slot-row h3 {font-size:1.15rem;margin:3px 0}
+.slot-row small {color:#7c12b7;font-weight:700}
+.slot-row span {color:#614370}
+
+/* Event pass and organisers */
+#event-root .event-pass {grid-template-columns:1.2fr 1fr;border:1px solid #e3d8f9}
+.pass-info {background:linear-gradient(145deg,#fff,#f5eaff);border-left:2px dashed #c8a3f3}
+.pass-cover>div {background:linear-gradient(transparent,#1a0036eb)}
+.pass-nav {border-bottom:1px solid #e5d6f9;margin-bottom:22px}
+.pass-nav a {border-radius:32px}
+.event-notes {display:grid;grid-template-columns:1.38fr 1fr;gap:22px;align-items:start}
+.event-notes h2,.event-notes h3 {font:700 1.35rem var(--font);letter-spacing:-.04em;scroll-margin-top:108px}
+.overview p {font-size:1.06rem;line-height:1.8;white-space:pre-line;margin-top:16px}
+.instructions {margin-top:18px}
+#event-root .hosts {background:#311151;color:white;border:0}
+#event-root .hosts h3 {color:white}
+#event-root .hosts .divider {background:#ffffff32}
+.hosts>.divider:first-child {display:none}
+.hosts .info-chip {color:white;background:#ffffff1a;border:0}
+#event-root .hosts .contact-card {background:#fff;color:#231131}
+.hosts .contact-avatar {background:#6110c7;color:white}
+.hosts .contact-body b {color:#270942}
+.hosts a.btn {color:white;background:#ffffff19}
+.hosts .contact-links a {padding:9px 15px;border:0;background:#f1e6ff;color:#5011aa}
+@media(max-width:1180px){
+
+}
+@media(max-width:990px){
+ .closing {grid-template-columns:1fr 1fr}
+ .event-notes,#event-root .event-pass,.visit,.campus-window {grid-template-columns:minmax(0,1fr)}
+ .pass-info {border-left:0;border-top:2px dashed #c8a3f3}
+ .campus-view {min-height:265px}
+ .spots {gap:10px}
+ .spot>a {padding:16px}
+ .spot .mark {top:12px;right:10px}
+}
+@media(max-width:760px){
+ .my-days {padding:9px 12px;font-size:.82rem}
+ #site-footer {padding-bottom:115px}
+ .closing {gap:26px 16px}
+ .closing>div {grid-column:1/-1}
+ .closing .end-help {flex-direction:row;flex-wrap:wrap}
+ .legal-row span {width:100%}
+ .chapter-head {gap:8px;margin-bottom:16px}
+ .chapter-head h2 {font-size:clamp(1.65rem,7vw,2.3rem)}
+ .chapter-head a {font-size:.84rem}
+ .spots {display:flex;overflow:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin;scrollbar-color:#9a5deb #eadffd}
+ .spot {flex:0 0 86%;scroll-snap-align:start}
+ .spot>a {min-height:330px}
+ .food-banner {grid-template-columns:1fr;padding-bottom:40px}
+ .bites {gap:8px;font-size:.8rem}
+ .place-picker,.answers,.overview,.hosts,.instructions {padding:16px}
+ .campus-window,.visit {gap:12px}
+ #home-announcements details {padding:0 14px}
+ .chapter summary {gap:9px;font-size:.95rem}
+ #home-announcements summary span {width:30px;height:30px;border-radius:10px}
+ #home-announcements summary small {font-size:.74rem}
+ #home-announcements p {margin-left:0}
+ .time-slot {display:block;padding-top:12px}
+ .time-slot>strong {display:block;padding:0 0 8px}
+ .time-slot>div {padding-left:10px}
+ .time-slot>div::before {width:8px;height:8px;left:-5px}
+ .slot-row img {width:54px;height:68px}
+ .slot-row a {padding:10px 43px 10px 9px;gap:9px}
+ .slot-row .mark {width:32px;height:32px;right:6px;top:calc(50% - 16px)}
+ .slot-row h3,.agenda h2 {font-size:1rem}
+ .slot-row small,.slot-row span {font-size:.73rem}
+ .agenda h2 {padding:12px;gap:5px}
+ .catalogue .gig-copy {padding:12px 9px}
+ .catalogue .gig-copy h2 {font-size:1.08rem}
+ .end-programme {gap:8px;padding:12px;justify-content:center}
+ .end-programme .btn {font-size:.79rem;white-space:normal}
+}
+@media(prefers-reduced-motion:no-preference){
+ .spot img,.slot-row,.mark,.bites a {transition:transform .42s cubic-bezier(.19,.8,.3,1),box-shadow .3s}
+ .spot:hover img {transform:scale(1.07)}
+ .mark:hover {transform:scale(1.1)}
+ .slot-row:hover {transform:translateX(4px);box-shadow:0 8px 24px #590b9917}
+ .chapter details[open] p,.time-slot:nth-child(-n+6),.is-in .spot {animation:emerge .44s ease-out backwards;animation-delay:calc(var(--i,0)*70ms)}
+ .bites a:hover {translate:0 -6px}
+}
+#event-root .hosts .room-label {color:#f3dcff;margin:10px 0}
+.venue-link {color:#fff;text-decoration:underline;text-underline-offset:4px}
+.status-note {margin:14px 0}
+.status-note .badge {background:#ffffff1f;color:white}
+@media(max-width:600px){#main .chapter {background:none}}
+#event-root .chapter {margin-bottom:0}
+#main .chapter[aria-labelledby=info-title] {background:transparent}
+@media(min-width:1081px) and (max-width:1230px) {
+}
+#event-root .hosts .divider {margin-block:20px}
+#event-root .hosts h3 {margin-bottom:12px}
+#main .chapter[aria-labelledby="featured-events-title"] {background:none}
+
+/* The navigation island floats separately from the event controls. */
+#site-header .nav-actions {border-radius:40px;background:#fdfaffed;border:1px solid #e1cff8;padding:4px;gap:5px;box-shadow:0 6px 24px #33086812}
+#site-header .my-days {background:var(--grad-cta);color:white}
+#site-header .brand-mark {background:#fff;border-radius:50%;box-shadow:0 4px 18px #32145118}
+#site-header .nav-links {transition:padding .3s,gap .3s,transform .3s,box-shadow .3s}
+#site-header.is-scrolled .nav-links {transform:scale(.97)}
+@media(min-width:1081px) and (max-width:1260px) {
+ #site-header .nav-link {padding-inline:10px}
+}
+@media(max-width:1080px) {
+ #site-header .nav {width:min(94%,740px);height:calc(100% - 12px);border-radius:50px;background:linear-gradient(120deg,#fff,#f6edfff5);border:1px solid #dbc4f5;box-shadow:0 7px 21px #37006119;padding:4px 7px;transition:width .3s}
+ #site-header.is-scrolled .nav {width:min(90%,670px)}
+ #site-header .nav-actions {padding:0;border:none;background:none;box-shadow:none}
+ #site-header .brand-mark {width:38px;height:38px;box-shadow:none}
+ #site-header .menu-toggle {display:inline-flex;width:38px;height:38px}
+ .filter-head #category-chips {gap:6px}
+}
+@media(max-width:800px) {
+ .filter-head {padding:10px;border-radius:20px;margin-bottom:10px}
+ .filter-head .search-tools {display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:7px}
+ .filter-head .big-search {grid-column:1/-1;padding:9px 12px;min-height:44px}
+ .filter-head #venue-filter {width:100%;max-width:none;min-height:40px;padding:8px}
+ .filter-head #category-chips {padding:9px 4px 4px;gap:8px}
+ .filter-head #category-chips button {padding:4px 3px}
+ .filter-head #category-chips button span {width:47px;height:47px}
+ .catalogue .gig-grid {grid-template-columns:1fr}
+ #main .schedule-main .host-name {display:block;line-height:1.35}
+}
+@media(prefers-reduced-motion:reduce) {
+ #site-header .nav,#site-header .nav-links {transition:none}
+ #site-header.is-scrolled .nav-links {transform:none}
+}
+.agenda .schedule-list {margin-top:12px}
+@media(max-width:480px){
+ .catalogue .gig-copy h2 {padding-right:0;line-height:1.18}
+ .catalogue .gig-copy small {line-height:1.4;min-height:21px}
+ .agenda .schedule-time,.agenda .schedule-time small {font-size:.78rem}
+ .agenda .schedule-main .host-name {font-size:.72rem}
+}
+/* One native link across each row, with an independent save button. */
+.schedule-row {isolation:isolate}
+.schedule-row .row-open {position:absolute;inset:0;z-index:4;border-radius:inherit}
+.schedule-row .row-open:focus-visible {outline:3px solid #7615be;outline-offset:-3px}
+.schedule-row .bookmark-btn {position:relative;z-index:5}
+.schedule-row:has(.row-open:hover) .schedule-main b {color:#6b10bc}
+
+/* Original ticket proportions with event information on the tear-off stub */
+.festival-ticket {display:grid;grid-template-columns:minmax(0,1fr) max(260px,23%);filter:drop-shadow(0 14px 20px #39067617);--cut:transparent 14px,black 15px}
+.ticket-main,.ticket-info {display:flex;flex-direction:column;min-width:0;overflow:hidden}
+.ticket-main {border-radius:26px 0 0 26px;mask:radial-gradient(circle at right top,var(--cut)) top/100% 51% no-repeat,radial-gradient(circle at right bottom,var(--cut)) bottom/100% 51% no-repeat}
+.ticket-main header {display:flex;align-items:center;justify-content:space-between;padding:15px 32px;background:linear-gradient(105deg,#350773,#7b12ce 70%,#b4169e);color:white}
+.ticket-main header b {display:flex;align-items:center;gap:10px;font-size:1.17rem}
+.ticket-main header span,.ticket-fields small {display:flex;align-items:center;gap:7px;font:700 .72rem var(--font);text-transform:uppercase;letter-spacing:.15em}
+.ticket-photo {position:relative;isolation:isolate;background:#250939;flex:1;display:flex;align-items:end;min-height:410px}
+.ticket-photo img,.ticket-photo:after {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 37%;z-index:-2}
+.ticket-photo:after {content:'';background:linear-gradient(transparent 28%,#17002ce8);z-index:-1}
+.ticket-photo h1 {padding:32px;color:white;font:700 clamp(2rem,4vw,4rem)/1.04 var(--font);letter-spacing:-.055em;overflow-wrap:anywhere}
+.ticket-info {justify-content:space-between;background:linear-gradient(#f2e6ff 26%,white 90%);border-left:2px dashed #b08ace;border-radius:0 26px 26px 0;mask:radial-gradient(circle at left top,var(--cut)) top/100% 51% no-repeat,radial-gradient(circle at left bottom,var(--cut)) bottom/100% 51% no-repeat}
+.ticket-fields {display:grid;align-content:start;flex:1;gap:20px;padding:34px 21px 18px}
+.ticket-fields small {font-size:.67rem;color:#73478f;margin-bottom:9px;letter-spacing:.12em}
+.ticket-fields svg {color:#7219c5;flex:none}
+.ticket-fields strong {display:block;font:700 1.1rem/1.28 var(--font);letter-spacing:-.025em;overflow-wrap:anywhere}
+.ticket-fields .when {text-align:center;color:#291043;font:600 .92rem/1.4 var(--font)}
+.ticket-fields .when small {justify-content:center;font-size:.65rem;letter-spacing:.14em;color:#806396;margin-bottom:4px}
+.ticket-fields .when strong {font:700 2.3rem/1.2 var(--font);letter-spacing:-.06em;color:#4f0c98;margin-bottom:4px}
+.ticket-fields .ticket-status {text-align:center}
+.ticket-fields .where {border-top:1px solid #e0d2f3;padding-top:20px}
+.where a {display:flex;align-items:center;gap:6px;color:#6912c6;margin-top:12px;font:650 .86rem var(--font)}
+.where a:hover {text-decoration:underline}
+.ticket-status {font:700 .8rem var(--font);color:#a01784}
+.ticket-status:empty {display:none}
+.ticket-info .pass-actions {display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:0 18px;padding:18px 0 24px;border-top:1px dashed #c6a6ed}
+.ticket-info .pass-actions .btn {border-radius:13px;min-height:44px;padding:9px 4px;font-size:.82rem;gap:6px}
+.ticket-info .pass-actions .btn-primary {grid-column:1/-1;font-size:.94rem;min-height:48px}
+.ticket-info [data-save-event][aria-pressed=true] svg {fill:currentColor}
+.ticket-info .pass-actions .btn:not(.btn-primary) {background:#f3edff;color:#481280;border:0}
+@media(max-width:760px){
+ .festival-ticket {display:block;--cut:transparent 12px,black 13px}
+ .ticket-main {border-radius:22px 22px 0 0;mask:radial-gradient(circle at left bottom,var(--cut)) left/51% 100% no-repeat,radial-gradient(circle at right bottom,var(--cut)) right/51% 100% no-repeat}
+ .ticket-main header {padding:12px 18px}
+ .ticket-main header b {font-size:clamp(.76rem,3.65vw,1rem);gap:6px}
+ .ticket-main header span {letter-spacing:.05em;font-size:.67rem}
+ .ticket-main header {gap:6px;padding-inline:14px}
+ .ticket-info .pass-actions {padding-block:14px}
+ .ticket-fields .where {padding-top:14px}
+ .ticket-fields small {margin-bottom:5px}
+ .ticket-photo {min-height:clamp(238px,70vw,380px)}
+ .ticket-photo h1 {padding:20px}
+ .ticket-info {border-radius:0 0 22px 22px;border-left:0;border-top:2px dashed #b08ace;mask:radial-gradient(circle at left top,var(--cut)) left/51% 100% no-repeat,radial-gradient(circle at right top,var(--cut)) right/51% 100% no-repeat}
+ .ticket-fields {padding:20px;gap:14px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .ticket-main {animation:emerge .45s ease-out backwards}
+ .ticket-info {animation:emerge .4s .18s ease-out backwards}
+}

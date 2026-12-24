@@ -38,8 +38,12 @@
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
   <link rel="stylesheet" href="assets/css/base.css?v=2.0.71" />
   <link rel="stylesheet" href="assets/css/components.css?v=2.0.71" />
-  <link rel="stylesheet" href="assets/css/pages.css?v=2.0.71" />
-  <script type="module" src="assets/js/pages/map.js"></script>
+  <link rel="stylesheet" href="assets/css/pages.css?v=2.0.83" />
+  <script type="module" src="assets/js/pages/map.js?v=83"></script>
+  <link rel="stylesheet" href="assets/css/festival.css?v=83" />
+  <link rel="stylesheet" href="assets/css/experience.css?v=93" />
+  <link rel="stylesheet" href="assets/css/motion.css?v=98" />
+  <script type="module" src="assets/js/motion.js?v=96"></script>
 </head>
 <body class="map-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -75,6 +79,14 @@
       </div>
 
       <div class="map-layout">
+      <div class="modes"><button id="model-toggle" aria-pressed="true">3D overview</button><button id="flat-toggle" aria-pressed="false">2D &amp; directions</button></div>
+      <div id="model">
+        <div class="model-tools"><button class="chip" id="magnify" aria-pressed="false">Zoom 2×</button><label>Rotate <input type="range" id="spin" min="-180" max="180" value="-12"></label></div>
+        <div class="orbit-view"><svg viewBox="0 0 1000 700" id="scene" aria-label="Illustrative campus model"></svg></div>
+        <div id="building"></div>
+        <small>Approximate building shapes and heights. Use the 2D map for walking routes.</small>
+      </div>
+
         <div>
           <div class="map-frame" id="map-frame">
             <div class="map-frame-bar">
@@ -173,6 +185,10 @@
       <div class="location-list" id="location-list" aria-label="Location directory"></div>
     </section>
 
+    <div class="container campus-shots">
+      <a href="https://aditya.ac.in/assets/img/cerifications.jpg"><img loading="lazy" src="assets/img/college.jpg" alt="Campus view">Aditya campus · Aditya ↗</a>
+      <a href="https://www.collegebatch.com/2767-aditya-college-of-engineering-and-technology-in-east-godavari"><img loading="lazy" src="assets/img/cotton.jpg" alt="Cotton Bhavan">Cotton Bhavan · CollegeBatch ↗</a>
+    </div>
     <section class="container" id="travel-info" aria-labelledby="travel-title" style="margin-top:18px">
       <div class="card card-pad">
         <div class="between" style="gap:12px;flex-wrap:wrap">

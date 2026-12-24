@@ -915,9 +915,9 @@ function render() {
         : `${mapped} of ${locations.length} locations shown`;
   }
   const selected = locations.find((l) => l.id === filters.selected) || null;
-  detail(selected);
+  detail(selected); drawModel(rows);
 
-  document.querySelectorAll('[data-loc]').forEach((node) => {
+  document.querySelectorAll('[data-loc]:not(#scene *)').forEach((node) => {
     node.addEventListener('click', () => {
       filters.selected = node.dataset.loc;
       const url = new URL(location.href);
@@ -960,7 +960,7 @@ async function boot() {
   await store.init();
   mountChrome();
 
-  locations = store.state.locations;
+  locations = store.state.locations; setupModel();
   mountSyncBar($('#map-status'));
 
   if (!locations.length) {
@@ -1004,3 +1004,74 @@ async function boot() {
 }
 
 boot();
+
+function drawModel(rows) {
+  const angle = +$('#spin').value * Math.PI / 180;
+  const c=Math.cos(angle), s=Math.sin(angle);
+  const scale=8.7/(Math.abs(c)+Math.abs(s));
+  function project(x,y,z=0) {
+    x-=50; y-=50;
+    return [500+scale*(x*c-y*s),370+scale*(x*s+y*c)*.66-z];
+  }
+  function poly(points,color) {
+    return `<polygon points="${points.map(p=>project(...p).join(',')).join(' ')}" fill="${color}" stroke="#ffffff" stroke-width="1.4"/>`;
+  }
+  const plane=[[0,0],[100,0],[100,100],[0,100]];
+  let html=poly(plane.map(([x,y])=>[x,y,-14]),'#9675d0')+poly(plane,'#e4d8fa');
+  for(let i=5;i<100;i+=10){
+    html+=poly([[0,i],[100,i],[100,i+.1],[0,i+.1]],'#eee5ff');
+    html+=poly([[i,0],[i,100],[i+.1,100],[i+.1,0]],'#eee5ff');
+  }
+  const places=rows.filter(l=>l.map_x!=null && l.map_y!=null).map(l=>({...l,x:+l.map_x,y:+l.map_y}));
+  places.sort((a,b)=>project(a.x,a.y)[1]-project(b.x,b.y)[1]);
+  for(const l of places){
+    const {x,y}=l, active=l.id===filters.selected;
+    const h=l.location_type==='venue'?38:l.location_type==='stage'?18:4;
+    const w=h===38?2.6:4;
+    const corners=[[x-w,y-2.6],[x+w,y-2.6],[x+w,y+2.6],[x-w,y+2.6]];
+    html+=`<g data-loc="${esc(l.id)}" role="button" tabindex="0" aria-label="${esc(l.name)}"><title>${esc(l.name)}</title>`;
+    corners.forEach((a,i)=>{
+      const b=corners[(i+1)%4];
+      if((b[0]-a[0])*c-(b[1]-a[1])*s>0)return;
+      html+=poly([a,b,[...b,h],[...a,h]],i%2?'#5b2999':'#9564d8');
+      for(let z=7;z<h;z+=10) html+=poly([[...a,z],[...b,z],[...b,z+3],[...a,z+3]],'#c8aff3');
+    });
+    html+=poly(corners.map(p=>[...p,h]),active?'#fc049e':h>10?'#faf7ff':'#c07cdd');
+    const [u,v]=project(x,y,h+8);
+    html+=`<circle cx="${u}" cy="${v}" r="17" fill="${active?'#e0128f':'#441180'}" stroke="white" stroke-width="2"/><text x="${u}" y="${v+6}" fill="white" text-anchor="middle" font-size="17" font-weight="bold">${locations.findIndex(p=>p.id===l.id)+1}</text></g>`;
+  }
+  $('#scene').innerHTML=html;
+  const selected=places.find(l=>l.id===filters.selected);
+  $('#building').innerHTML=`<select aria-label="Select campus location"><option value="">Select a numbered place</option>${places.sort((a,b)=>locations.findIndex(p=>p.id===a.id)-locations.findIndex(p=>p.id===b.id)).map(l=>`<option value="${esc(l.id)}" ${selected===l?'selected':''}>${locations.findIndex(p=>p.id===l.id)+1}. ${esc(l.name)}</option>`).join('')}</select>
+    ${selected?`<p>${esc(selected.description||'')}</p><a class="btn btn-primary" href="map.html?location=${encodeURIComponent(selected.id)}">Locate on 2D map ↗</a>`:''}`;
+}
+function setupModel(){
+  function mode(on){
+    $('#model').hidden=!on;
+    $('#map-frame').hidden=on;
+    $('#model-toggle').setAttribute('aria-pressed',String(on));
+    $('#flat-toggle').setAttribute('aria-pressed',String(!on));
+    if(!on){applyView(); if(filters.selected)focusLocation(filters.selected)}
+  }
+  $('#model-toggle').onclick=()=>mode(true);
+  $('#flat-toggle').onclick=()=>mode(false);
+  $('#magnify').onclick = e => {
+    const box = $('.orbit-view');
+    const zoom = box.classList.toggle('zoomed');
+    e.currentTarget.setAttribute('aria-pressed',String(zoom));
+    e.currentTarget.textContent=zoom?'Fit map':'Zoom 2×';
+    box.scrollLeft=(box.scrollWidth-box.clientWidth)/2;
+  };
+  $('#spin').oninput=()=>drawModel(visible());
+  $('#scene').onclick=e=>{
+    const node=e.target.closest('[data-loc]');
+    if(node) $('#map-markers [data-loc="'+CSS.escape(node.dataset.loc)+'"]')?.click();
+  };
+  $('#scene').onkeydown=e=>{
+    if(['Enter',' '].includes(e.key)){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}
+  };
+  $('#building').onchange=e=>{filters.selected=e.target.value;render();$('#building select').focus({preventScroll:true})};
+  $('#directions-panel').addEventListener('focusin',()=>mode(false));
+  mode(!filters.selected && !directions.from && !directions.to);
+}
+

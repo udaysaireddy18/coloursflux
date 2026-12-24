@@ -38,8 +38,12 @@
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
   <link rel="stylesheet" href="assets/css/base.css?v=2.0.71" />
   <link rel="stylesheet" href="assets/css/components.css?v=2.0.71" />
-  <link rel="stylesheet" href="assets/css/pages.css?v=2.0.71" />
-  <script type="module" src="assets/js/pages/stalls.js"></script>
+  <link rel="stylesheet" href="assets/css/pages.css?v=2.0.83" />
+  <script type="module" src="assets/js/pages/stalls.js?v=83"></script>
+  <link rel="stylesheet" href="assets/css/festival.css?v=83" />
+  <link rel="stylesheet" href="assets/css/experience.css?v=93" />
+  <link rel="stylesheet" href="assets/css/motion.css?v=98" />
+  <script type="module" src="assets/js/motion.js?v=96"></script>
 </head>
 <body class="stalls-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -48,27 +52,18 @@
   <main id="main">
     <section class="page-head">
       <div class="container">
-        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <span>Stalls</span></nav>
-        <span class="eyebrow"><i data-icon="store" data-size="13"></i> Food · Merch · Art</span>
-        <h1>Stalls &amp; <span class="gradient-text">offers</span></h1>
-        <p class="lead">Explore the proposed food stall line-up for Colours 2K27. Stall names come from the official stall list.</p>
-        <div class="page-head-meta">
-          <span class="badge badge-magenta"><i data-icon="store" data-size="12"></i> Proposed line-up</span>
-        </div>
+        <span class="mini">Colours 2K27 / Proposed stalls</span>
+        <h1>Food <span class="gradient-text">street</span></h1>
+        <p class="lead">Build your tasting list. Stall locations and hours are awaiting confirmation.</p>
       </div>
     </section>
-
     <section class="container" aria-label="Food stalls">
-      <div class="between" style="margin:22px 0 14px;gap:12px;flex-wrap:wrap">
-        <div>
-          <span class="eyebrow"><i data-icon="utensils" data-size="13"></i> Food stalls</span>
-          <h2 style="font-size:1.35rem;margin-top:8px">Browse the line-up</h2>
-        </div>
-        <div class="cluster" style="gap:10px">
-          <input id="food-search" class="input" type="search" placeholder="Search food stalls" aria-label="Search food stalls" style="width:min(280px,60vw)" />
-        </div>
+      <div class="flavours">
+        <button data-flavour="Meals">Meals</button><button data-flavour="Drinks">Drinks</button>
+        <button data-flavour="Snacks">Snacks</button><button data-flavour="Sweets">Sweets</button>
       </div>
-
+      <input id="food-search" class="input" type="search" placeholder="Find a dish or drink…" aria-label="Search food stalls">
+      <div class="food-tools"><div class="chip-row" id="food-tabs" aria-label="Food filters"></div><span id="food-total" aria-live="polite"></span></div>
       <div id="food-stall-grid" class="grid grid-3"></div>
 
       <div class="cluster" style="margin-top:22px">

@@ -68,10 +68,10 @@
   </script>
   <link rel="stylesheet" href="assets/css/base.css?v=2.0.71" />
   <link rel="stylesheet" href="assets/css/components.css?v=2.0.71" />
-  <link rel="stylesheet" href="assets/css/pages.css?v=2.0.71" />
+  <link rel="stylesheet" href="assets/css/pages.css?v=2.0.83" />
   <link rel="stylesheet" href="assets/css/intro.css?v=9" />
   <noscript><style>.intro { display: none; }</style></noscript>
-  <script type="module" src="assets/js/pages/home.js?v=2"></script>
+  <script type="module" src="assets/js/pages/home.js?v=5"></script>
   <script type="module">
     // Boot the opening animation independently of the cached home bundle, so
     // it still plays for visitors who have an older home.js in the service
@@ -79,6 +79,10 @@
     import { mountIntro } from './assets/js/intro.js?v=12';
     mountIntro();
   </script>
+  <link rel="stylesheet" href="assets/css/festival.css?v=83" />
+  <link rel="stylesheet" href="assets/css/experience.css?v=93" />
+  <link rel="stylesheet" href="assets/css/motion.css?v=98" />
+  <script type="module" src="assets/js/motion.js?v=96"></script>
 </head>
 <body>
   <div class="intro" id="fest-intro" role="presentation" aria-hidden="true">
@@ -146,38 +150,29 @@
   <header id="site-header" class="site-header"></header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container hero-inner">
-        <div class="hero-copy">
-          <span class="eyebrow eyebrow-glow"><span class="dot"></span> Colours 2K27 · Aditya University</span>
-          <h1>Feel the Flow. <br /><span class="gradient-text">Live the Colours.</span></h1>
-          <div class="hero-date" id="festival-dates">Dates announced soon</div>
-          <p class="lead">Your ultimate digital companion for the biggest cultural fest of the year — schedule, campus navigation, stalls and official notices in one place.</p>
-
-          <div class="cluster hero-actions">
-            <a class="btn btn-gold btn-lg" href="events.html">Explore the fest <i data-icon="arrow-right" data-size="17"></i></a>
-            <a class="btn btn-outline btn-lg" href="map.html">Campus map</a>
-            <button class="btn btn-lg" data-install-app hidden>Install app</button>
+    <div class="festival-opening">
+    <section class="poster" aria-labelledby="fest-title">
+      <div class="container poster-layout">
+        <div class="poster-copy">
+          <span class="poster-sparks" aria-hidden="true">✦</span>
+          <div class="poster-kicker"><i data-icon="sparkles" data-size="18"></i> National-level youth fest</div>
+          <h1 id="fest-title">Colours <em>2K27<svg viewBox="0 0 300 30" aria-hidden="true"><path fill="currentColor" d="M2 23Q112 -10 298 9Q184 10 42 28L61 20Z"/></svg></em></h1>
+          <div class="poster-details">
+            <a id="festival-dates" title="Save all three days to Google Calendar" aria-label="Save 7–9 January 2027 to Google Calendar" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Colours+2K27&amp;dates=20270107/20270110&amp;location=Aditya+University,+Surampalem,+Andhra+Pradesh,+India">7–9 Jan 2027</a>
+            <a title="Open Aditya University, Surampalem in Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=Aditya+University%2C+Surampalem%2C+Andhra+Pradesh%2C+India" target="_blank" rel="noopener"><i data-icon="map-pin" data-size="17"></i>Aditya University</a>
           </div>
-
-          <div class="hero-meta">
-            <span><i data-icon="map-pin" data-size="15"></i> Aditya University campus</span>
-            <span id="festival-phase" class="badge badge-purple">Schedule loading…</span>
+          <aside class="poster-clock" aria-label="Festival countdown">
+            <span id="countdown-label">Festival begins in</span>
+            <div id="countdown-host" aria-live="off"></div>
+          </aside>
+          <div class="poster-actions">
+            <a class="btn btn-primary" href="events.html">Explore events <i data-icon="arrow-right" data-size="18"></i></a>
+            <a class="btn btn-outline" href="stalls.html"><i data-icon="store" data-size="18"></i>Food stalls</a>
           </div>
         </div>
+        <img class="poster-art" width="1536" height="1024" fetchpriority="high" alt="" src="assets/img/festival.webp">
 
-        <aside class="hero-panel" aria-label="Festival countdown">
-          <div class="hero-panel-head">
-            <span class="hero-panel-kicker" id="countdown-label">Festival countdown</span>
-            <span class="badge badge-gold"><i data-icon="sparkles" data-size="12"></i> Colours 2K27</span>
-          </div>
-          <div id="countdown-host" aria-live="off"></div>
-          <div class="hero-panel-foot">
-            <span><i data-icon="navigation" data-size="14"></i> Aditya University</span>
-          </div>
-        </aside>
       </div>
-      <a class="hero-scroll" href="#quick-title"><span>Scroll</span><i aria-hidden="true"></i></a>
     </section>
 
     <div class="fest-ribbon" aria-hidden="true">
@@ -216,179 +211,76 @@
         <span class="ribbon-item">Colours 2K27</span><span class="ribbon-star">✦</span>
       </div>
     </div>
+    </div>
 
     <section class="section-tight" aria-labelledby="quick-title">
       <div class="container">
-        <h2 id="quick-title" class="sr-only">Quick access</h2>
-        <div class="quick-grid">
-          <a class="quick-card" href="events.html">
-            <span class="quick-etop">
-              <span class="quick-icon"><i data-icon="calendar" data-size="20"></i></span>
-              <span class="go" aria-hidden="true"><i data-icon="arrow-up-right" data-size="16"></i></span>
-            </span>
-            <span class="quick-label">Events &amp; Schedule</span>
-            <span class="quick-sub">Day-wise schedule and venue information for every performance and competition.</span>
-            <span class="quick-meta" id="quick-events">Full day-wise schedule</span>
-          </a>
-          <a class="quick-card" href="map.html">
-            <span class="quick-etop">
-              <span class="quick-icon"><i data-icon="map" data-size="20"></i></span>
-              <span class="go" aria-hidden="true"><i data-icon="arrow-up-right" data-size="16"></i></span>
-            </span>
-            <span class="quick-label">Campus Map</span>
-            <span class="quick-sub">Find stages, food, facilities and entry points across the campus.</span>
-            <span class="quick-meta" id="quick-locations">Stages, food court, parking</span>
-          </a>
-          <a class="quick-card" href="stalls.html">
-            <span class="quick-etop">
-              <span class="quick-icon"><i data-icon="store" data-size="20"></i></span>
-              <span class="go" aria-hidden="true"><i data-icon="arrow-up-right" data-size="16"></i></span>
-            </span>
-            <span class="quick-label">Stalls &amp; Vendors</span>
-            <span class="quick-sub">Food, fashion, technology and merchandise from campus and local vendors.</span>
-            <span class="quick-meta" id="quick-vendors">Vendors and festival offers</span>
-          </a>
-          <a class="quick-card" href="announcements.html">
-            <span class="quick-etop">
-              <span class="quick-icon"><i data-icon="megaphone" data-size="20"></i></span>
-              <span class="go" aria-hidden="true"><i data-icon="arrow-up-right" data-size="16"></i></span>
-            </span>
-            <span class="quick-label">Announcements</span>
-            <span class="quick-sub">Festival notices, timing changes and urgent updates from the organisers.</span>
-            <span class="quick-meta" id="quick-announcements">Live notices and updates</span>
-          </a>
+        <h2 id="quick-title" class="guide-title">Festival guide</h2>
+        <nav class="explore" aria-label="Festival guide">
+          <a href="events.html" style="--art:url('../img/events/dance-group.jpg')"><i data-icon="calendar"></i><strong>Events &amp; schedule</strong><span id="quick-events">See the programme</span></a>
+          <a href="stalls.html" style="--art:url('../img/art/vendor-food.svg')"><i data-icon="store"></i><strong>Food stalls</strong><span>Browse the proposed menu</span></a>
+          <a href="map.html" style="--art:url('../img/campus-map.webp')"><i data-icon="map"></i><strong>Campus map</strong><span id="quick-locations">Find a venue</span></a>
+          <a href="announcements.html" style="--art:url('../img/events/singing.jpg')"><i data-icon="megaphone"></i><strong>Updates</strong><span id="quick-announcements">Check notices</span></a>
+        </nav>
+        <div class="planner">
+          <h3>Plan your day</h3>
+          <a href="events.html?day=2027-01-07">Thu <b>7 Jan</b></a>
+          <a href="events.html?day=2027-01-08">Fri <b>8 Jan</b></a>
+          <a href="events.html?day=2027-01-09">Sat <b>9 Jan</b></a>
+          <a href="events.html?saved=1"><i data-icon="bookmark"></i> Saved events</a>
         </div>
         <div id="home-status" style="margin-top:14px"></div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="featured-events-title">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="eyebrow"><i data-icon="sparkles" data-size="13"></i> Don't miss</span>
-            <h2 id="featured-events-title" style="margin-top:10px">Featured events</h2>
-            <p>Headline shows, competitions and the moments everyone will be talking about.</p>
-          </div>
-          <a class="btn btn-outline" href="events.html">Full schedule <i data-icon="arrow-right" data-size="15"></i></a>
-        </div>
-        <div class="grid grid-3" id="featured-events">
-          <div class="sk-card"><div class="sk sk-media"></div><div style="padding:18px;display:grid;gap:10px"><div class="sk sk-line w60"></div><div class="sk sk-line w80"></div><div class="sk sk-line w40"></div></div></div>
-          <div class="sk-card"><div class="sk sk-media"></div><div style="padding:18px;display:grid;gap:10px"><div class="sk sk-line w60"></div><div class="sk sk-line w80"></div><div class="sk sk-line w40"></div></div></div>
-          <div class="sk-card"><div class="sk sk-media"></div><div style="padding:18px;display:grid;gap:10px"><div class="sk sk-line w60"></div><div class="sk sk-line w80"></div><div class="sk sk-line w40"></div></div></div>
+    <section class="container chapter" aria-labelledby="featured-events-title">
+      <div class="chapter-head"><h2 id="featured-events-title">Featured <em>events</em></h2><a href="events.html">All events ↗</a></div>
+      <div class="spots" id="featured-events"></div>
+    </section>
+
+    <section class="container chapter food-banner" aria-labelledby="vendors-title">
+      <div><small>Proposed stalls</small><h2 id="vendors-title">Food street</h2>
+        <p>Find your favourites and save a tasting list.</p><a href="stalls.html">Browse food ↗</a>
+      </div>
+      <div class="bites"><a href="stalls.html?q=biryani">Biryani</a><a href="stalls.html?q=chaat">Chaat</a><a href="stalls.html?q=waffles">Waffles</a></div>
+    </section>
+
+    <section class="container chapter" aria-labelledby="map-preview-title">
+      <div class="chapter-head"><h2 id="map-preview-title">Campus <em>at a glance</em></h2><a href="map.html">3D map ↗</a></div>
+      <div class="campus-window">
+        <a class="campus-view" href="map.html"><span>Aditya University</span><strong>Explore campus ↗</strong></a>
+        <div class="place-picker"><div><h3>Find a venue</h3><small id="home-map-count"></small></div>
+          <input id="place-query" type="search" placeholder="Search buildings and grounds" aria-label="Search campus locations">
+          <div id="home-map-list"></div>
         </div>
       </div>
     </section>
 
-    <section class="section-tight" aria-labelledby="vendors-title">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="eyebrow"><i data-icon="store" data-size="13"></i> Food · Merch · Art</span>
-            <h2 id="vendors-title" style="margin-top:10px">Stalls &amp; offers</h2>
-            <p>Stall listings and offers will be updated here soon.</p>
-          </div>
-          <a class="btn btn-outline" href="stalls.html">Stall updates <i data-icon="arrow-right" data-size="15"></i></a>
-        </div>
-        <div class="chip-row vendor-chips" id="home-vendor-chips" role="navigation" aria-label="Stall updates"></div>
-        <div class="grid grid-3" id="featured-vendors">
-          <div class="state">
-            <div class="state-icon"><i data-icon="store" data-size="24"></i></div>
-            <h3>Stalls are coming soon</h3>
-            <p>Vendor listings and offers will be updated here as they are confirmed.</p>
-          </div>
-        </div>
-      </div>
+    <section class="container chapter" aria-labelledby="announce-title">
+      <div class="chapter-head"><h2 id="announce-title">Announcements</h2><a href="announcements.html">All updates ↗</a></div>
+      <div id="home-announcements"></div>
     </section>
 
-    <section class="section-tight" aria-labelledby="map-preview-title">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="eyebrow"><i data-icon="map" data-size="13"></i> Find your way</span>
-            <h2 id="map-preview-title" style="margin-top:10px">Campus at a glance</h2>
-            <p>Event venues, grounds, hostels and college blocks — tap through for the full interactive map.</p>
-          </div>
-          <a class="btn btn-outline" href="map.html">Explore Campus <i data-icon="arrow-right" data-size="15"></i></a>
+    <section class="container chapter" aria-labelledby="info-title">
+      <div class="chapter-head"><h2 id="info-title">Festival <em>information</em></h2></div>
+      <div class="visit">
+        <div class="travel-card">
+          <small>Before you arrive</small><h3>Take the fest offline</h3>
+          <p>Save the schedule and campus guide while you have a connection. Reconnect for new notices.</p>
+          <button data-download-data><i data-icon="download" data-size="16"></i> Save festival data</button>
         </div>
-
-        <div class="home-map-grid">
-          <div class="map-board map-preview" id="home-map-board" role="group" aria-label="Campus map preview">
-            <div id="home-map-art"></div>
-            <div id="home-map-markers" aria-hidden="true"></div>
-            <span class="map-preview-badge"><span class="dot"></span> Aditya University</span>
-            <a class="map-preview-cta" href="map.html">Explore Campus <i data-icon="arrow-up-right" data-size="14"></i></a>
-          </div>
-
-          <aside class="home-map-panel" aria-label="Campus locations preview">
-            <div class="between">
-              <h3>Locations</h3>
-              <span class="badge badge-cyan" id="home-map-count">—</span>
-            </div>
-            <div class="home-map-list" id="home-map-list"></div>
-            <div class="home-map-legend" id="home-map-legend" aria-label="Location types"></div>
-            <a class="btn btn-outline btn-block" href="map.html">Open full map <i data-icon="arrow-right" data-size="15"></i></a>
-            <p class="micro dim">Positions are set by the organisers and saved to this device for offline use.</p>
-          </aside>
+        <div class="answers">
+          <div id="festival-facts"></div>
+          <details><summary>How do I reach campus?</summary><p>Aditya University is in Surampalem, Andhra Pradesh. <a href="map.html#travel-info">See travel options ↗</a></p></details>
+          <details><summary>How do I register?</summary><p>Register on the <a href="https://colours.adityauniversity.in/events" target="_blank" rel="noopener">official events website ↗</a>. Saving an event here only adds it to your list.</p></details>
+          <details><summary>What if timings change?</summary><p>Check <a href="announcements.html">announcements</a> before leaving for a venue. In an emergency, follow the organisers and campus security.</p></details>
         </div>
       </div>
-    </section>
-
-    <section class="section-tight" aria-labelledby="announce-title">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="eyebrow"><i data-icon="megaphone" data-size="13"></i> Latest</span>
-            <h2 id="announce-title" style="margin-top:10px">Announcements</h2>
-            <p>Timing changes, venue updates and urgent notices from the organisers.</p>
-          </div>
-          <a class="btn btn-outline" href="announcements.html">All notices <i data-icon="arrow-right" data-size="15"></i></a>
-        </div>
-        <div class="announce-feed home-announcements" id="home-announcements"></div>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="info-title">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="eyebrow"><i data-icon="info" data-size="13"></i> Plan your visit</span>
-            <h2 id="info-title" style="margin-top:10px">Festival information</h2>
-            <p>Everything you need before you reach the campus gate.</p>
-          </div>
-        </div>
-
-        <div class="grid grid-2" style="align-items:start">
-          <div class="stack" style="--gap:16px">
-            <div class="info-grid info-grid-2" id="festival-facts"></div>
-            <div class="card card-pad">
-              <div class="between" style="margin-bottom:8px">
-                <h3 style="font-size:1rem">Works without signal</h3>
-                <span class="badge badge-cyan"><i data-icon="wifi-off" data-size="12"></i> Offline-first</span>
-              </div>
-              <p class="small">Campus grounds get crowded and networks get slow. Save the schedule, map and stall list to this device before you arrive — they stay readable with no connection.</p>
-              <div class="cluster" style="margin-top:14px">
-                <button class="btn btn-primary btn-sm" data-download-data><i data-icon="download" data-size="15"></i> Download festival data</button>
-                <a class="btn btn-sm btn-ghost" href="install.html">How it works</a>
-              </div>
-            </div>
-          </div>
-
-          <div class="card card-pad">
-            <h3 style="font-size:1rem;margin-bottom:12px">Good to know</h3>
-            <div class="stack" style="--gap:12px">
-              <div class="meta-row" style="align-items:flex-start"><i data-icon="clock" data-size="16"></i><span style="white-space:normal">Event timings can change on the day — check Announcements before you leave for a venue.</span></div>
-              <div class="meta-row" style="align-items:flex-start"><i data-icon="navigation" data-size="16"></i><span style="white-space:normal">Use the campus map to find stages, food stalls and restrooms.</span></div>
-              <div class="meta-row" style="align-items:flex-start"><i data-icon="alert-triangle" data-size="16"></i><span style="white-space:normal">In an emergency, follow organiser instructions and campus security — this app is not an emergency service.</span></div>
-            </div>
-            <div class="divider" style="margin:16px 0"></div>
-            <div id="sponsor-strip-host"></div>
-          </div>
-        </div>
-      </div>
+      <div id="sponsor-strip-host"></div>
     </section>
   </main>
 
   <footer id="site-footer" class="site-footer"></footer>
 </body>
 </html>
+

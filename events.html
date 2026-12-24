@@ -38,56 +38,29 @@
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
   <link rel="stylesheet" href="assets/css/base.css?v=2.0.71" />
   <link rel="stylesheet" href="assets/css/components.css?v=2.0.71" />
-  <link rel="stylesheet" href="assets/css/pages.css?v=2.0.71" />
-  <script type="module" src="assets/js/pages/events.js"></script>
+  <link rel="stylesheet" href="assets/css/pages.css?v=2.0.83" />
+  <script type="module" src="assets/js/pages/events.js?v=83"></script>
+  <link rel="stylesheet" href="assets/css/festival.css?v=83" />
+  <link rel="stylesheet" href="assets/css/experience.css?v=93" />
+  <link rel="stylesheet" href="assets/css/motion.css?v=98" />
+  <script type="module" src="assets/js/motion.js?v=96"></script>
 </head>
 <body class="events-page">
   <a class="skip-link" href="#main">Skip to content</a>
   <header id="site-header" class="site-header"></header>
 
   <main id="main">
-    <section class="page-head">
-      <div class="container">
-        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <span>Events</span></nav>
-        <span class="eyebrow"><i data-icon="calendar" data-size="13"></i> Festival schedule</span>
-        <h1>Events &amp; <span class="gradient-text">schedule</span></h1>
-        <p class="lead">Every performance, competition and workshop, ordered by day and start time. Save what you like — saved events stay on this device.</p>
-        <div class="page-head-meta">
-          <span class="badge badge-magenta"><i data-icon="alert-circle" data-size="12"></i> Note: all events are at the off-main stage</span>
-          <span class="badge badge-magenta"><i data-icon="globe" data-size="12"></i> Event registration is only on the official website</span>
-          <span class="badge badge-purple"><i data-icon="list" data-size="12"></i> Day-wise schedule</span>
-          <span class="badge badge-cyan"><i data-icon="bookmark" data-size="12"></i> Save events offline</span>
-          <span class="badge badge-magenta"><i data-icon="alert-circle" data-size="12"></i> Timings may change - check announcements</span>
-          <a class="badge badge-purple" href="https://colours.adityauniversity.in/events" target="_blank" rel="noopener noreferrer"><i data-icon="external-link" data-size="12"></i> Official events &amp; registration</a>
-        </div>
+    <section class="container discover" aria-label="Event filters">
+      <div class="discover-head"><h1>Explore <em>events</em></h1><a href="https://colours.adityauniversity.in/events" target="_blank" rel="noopener">Register ↗</a></div>
+      <div class="catalogue"><header class="filter-head" aria-label="Event search and categories"><div class="search-tools">
+        <label class="big-search"><i data-icon="search" data-size="22"></i><input id="event-search" type="search" placeholder="Event, venue or organiser" aria-label="Search events"></label>
+        <select id="day-filter" hidden aria-label="Day"></select>
+        <select id="venue-filter" aria-label="Venue"></select>
+        <button id="saved-toggle" aria-pressed="false"><i data-icon="bookmark" data-size="17"></i>Saved</button>
+        <button id="reset-all">Reset</button>
       </div>
-    </section>
-
-    <section class="container" aria-label="Event filters">
-      <div class="filter-panel">
-        <div class="filter-row">
-          <div class="search-field">
-            <i data-icon="search" data-size="18"></i>
-            <label class="sr-only" for="event-search">Search events</label>
-            <input class="input" id="event-search" type="search" placeholder="Search events, e.g. concert, hackathon…" autocomplete="off" />
-          </div>
-          <label class="sr-only" for="day-filter">Filter by day</label>
-          <select class="select filter-select" id="day-filter"><option value="">All days</option></select>
-          <label class="sr-only" for="venue-filter">Filter by venue</label>
-          <select class="select filter-select" id="venue-filter"><option value="">All venues</option></select>
-          <button class="chip" id="saved-toggle" aria-pressed="false"><i data-icon="bookmark" data-size="14"></i> Saved</button>
-        </div>
-        <div class="chip-row" id="category-chips" role="group" aria-label="Filter by category"></div>
-      </div>
-
-      <section class="day-nav-wrap" id="day-nav-wrap" aria-label="Jump to a festival day" hidden>
-        <div class="day-nav-heading">
-          <span class="day-nav-kicker"><i data-icon="calendar" data-size="14"></i> Pick your day</span>
-          <span class="day-nav-hint">Tap a day to jump straight to its schedule</span>
-        </div>
-        <div class="day-nav" id="day-nav"></div>
-      </section>
-
+      <div id="category-chips" role="group" aria-label="Browse categories"></div>
+      </header><div class="programme"><div id="dates-bar" class="dates-bar"></div>
       <div class="results-line">
         <span id="results-count" aria-live="polite">Loading schedule…</span>
         <div class="segmented" role="group" aria-label="Layout">
@@ -104,13 +77,15 @@
           <div class="sk" style="height:84px"></div>
         </div>
       </div>
-      <div class="cluster" style="margin-top:26px">
+      <div class="end-programme">
         <button class="btn btn-outline btn-sm" data-download-data><i data-icon="download" data-size="15"></i> Save this schedule offline</button>
         <a class="btn btn-ghost btn-sm" href="announcements.html">Check for timing changes</a>
       </div>
+      </div></div>
     </section>
   </main>
 
   <footer id="site-footer" class="site-footer"></footer>
 </body>
 </html>
+

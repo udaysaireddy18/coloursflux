@@ -8,16 +8,34 @@ import {
   toast,
 } from '../ui.js';
 import { mountIcons, icon } from '../icons.js';
-import { timeAgo } from '../util.js';
+import { timeAgo, esc } from '../util.js';
 
 const $ = (sel) => document.querySelector(sel);
 
 const NOTIFY_KEY = 'cf.notify.v1';
 const PRIORITIES = ['urgent', 'high', 'normal', 'low'];
-const PRIORITY_LABEL = { urgent: 'Urgent', high: 'High', normal: 'Notice', low: 'Info' };
-const PRIORITY_COLOR = { urgent: '#b3261e', high: '#a9741a', normal: '#6b2bd0', low: '#2f6f6b' };
+const PRIORITY_LABEL = { urgent: 'Urgent', high: 'Important', normal: 'Notice', low: 'Info' };
+const PRIORITY_COLOR = { urgent: '#b3261e', high: '#bd167d', normal: '#6b2bd0', low: '#2f6f6b' };
 
 let filter = '';
+const pins = new Set();
+try {JSON.parse(localStorage.getItem('cf.pinned') || '[]').forEach(id=>pins.add(id))}catch{}
+function stamp(a) {
+  return a.published_at ? new Date(a.published_at).toLocaleString('en-IN',{timeZone:'Asia/Kolkata',day:'numeric',month:'short',hour:'numeric',minute:'2-digit'}) : '';
+}
+function notice(a,i) {
+  const id = esc(a.id);
+  const pinned = pins.has(a.id);
+  return `<article class="dispatch" style="--i:${Math.min(i,6)}">
+    <button class="read-news" data-read="${id}">
+      <span class="news-stamp"><b>${esc(PRIORITY_LABEL[a.priority]||'Notice')}</b> ${esc(stamp(a))}</span>
+      <strong>${esc(a.title)}</strong>
+      <span class="excerpt">${esc(a.message)}</span>
+      <span class="open-news">Read update ${icon('arrow-right',{size:15})}</span>
+    </button>
+    <button class="pin-news" data-pin="${id}" aria-label="${pinned?'Unsave':'Save'} ${esc(a.title)}" aria-pressed="${pinned}">${icon('bookmark',{size:17})}</button>
+  </article>`;
+}
 
 function notifyPref() {
   try {
@@ -59,13 +77,14 @@ async function maybeNotify(announcements) {
 
 function render() {
   const all = store.publishedAnnouncements();
-  const rows = filter ? all.filter((a) => a.priority === filter) : all;
+  const q = $('#notice-query').value.trim().toLowerCase();
+  const rows = all.filter(a=>(filter==='saved'?pins.has(a.id):!filter || a.priority===filter) && (a.title+' '+a.message).toLowerCase().includes(q));
 
   $('#announce-feed').innerHTML = rows.length
-    ? rows.map(announcementCard).join('')
+    ? rows.map(notice).join('')
     : emptyState({
         iconName: all.length ? 'filter' : 'megaphone',
-        title: all.length ? 'No notices with that priority' : 'No announcements yet',
+        title: all.length ? 'No matching notices' : 'No announcements yet',
         text: all.length
           ? 'Try a different priority filter.'
           : 'When organisers publish a notice it will appear here and in your offline copy.',
@@ -73,11 +92,29 @@ function render() {
       });
 
   $('#announce-feed').querySelector('[data-clear-priority]')?.addEventListener('click', () => {
-    filter = '';
+    filter = ''; $('#notice-query').value='';
     paintChips();
     render();
   });
 
+  $('#announce-feed').onclick = e=>{
+    const btn=e.target.closest('[data-read],[data-pin]');
+    if(!btn)return;
+    const a=rows.find(row=>String(row.id)===(btn.dataset.read||btn.dataset.pin));
+    if(!a)return;
+    if(btn.hasAttribute('data-pin')){
+      if(pins.has(a.id))pins.delete(a.id);else pins.add(a.id);
+      try{localStorage.setItem('cf.pinned',JSON.stringify([...pins]))}catch{}
+      paintChips();render();
+      $('#announce-feed').querySelector('[data-pin="'+CSS.escape(String(a.id))+'"]')?.focus({preventScroll:true});
+      return;
+    }
+    const reader=$('#reader');
+    reader.innerHTML=`<form method="dialog"><button aria-label="Close announcement">×</button></form>
+      <small>${esc(stamp(a))} IST</small>${announcementCard(a)}
+      <div class="reader-links"><a href="events.html">Events ↗</a><a href="map.html">Map ↗</a><a href="stalls.html">Stalls ↗</a></div>`;
+    reader.showModal();
+  };
   const lastUpdated = $('#last-updated');
   lastUpdated.hidden = !store.state.lastSync;
   lastUpdated.textContent = store.state.lastSync ? `Last updated: ${timeAgo(store.state.lastSync)}` : '';
@@ -89,18 +126,15 @@ function paintChips() {
   const all = store.publishedAnnouncements();
   const host = $('#priority-chips');
   const present = PRIORITIES.filter((p) => all.some((a) => a.priority === p));
-  host.innerHTML = [`<button class="chip" data-pri="" aria-pressed="${!filter}">All notices (${all.length})</button>`]
-    .concat(
-      present.map(
-        (p) =>
-          `<button class="chip" data-pri="${p}" aria-pressed="${filter === p}"><span style="width:7px;height:7px;border-radius:50%;background:${PRIORITY_COLOR[p]}"></span> ${PRIORITY_LABEL[p]} (${all.filter((a) => a.priority === p).length})</button>`
-      )
-    )
-    .join('');
+  host.innerHTML=['','saved',...present].map(p=>{
+    const label=p==='saved'?'Saved':p==='high'?'Important':PRIORITY_LABEL[p]||'All updates';
+    const n=all.filter(a=>p==='saved'?pins.has(a.id):!p||a.priority===p).length;
+    return `<button data-pri="${p}" aria-pressed="${filter===p}">${label}<b>${n}</b></button>`;
+  }).join('');
   host.querySelectorAll('[data-pri]').forEach((chip) =>
     chip.addEventListener('click', () => {
       filter = chip.dataset.pri;
-      paintChips();
+      host.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===chip)));
       render();
     })
   );
@@ -177,6 +211,7 @@ async function boot() {
   await store.init();
   mountChrome();
   wireStallPreviews();
+  $('#notice-query').oninput = render;
 
   mountSyncBar($('#announce-status'));
   paintChips();

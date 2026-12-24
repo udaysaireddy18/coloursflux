@@ -38,30 +38,32 @@
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
   <link rel="stylesheet" href="assets/css/base.css?v=2.0.71" />
   <link rel="stylesheet" href="assets/css/components.css?v=2.0.71" />
-  <link rel="stylesheet" href="assets/css/pages.css?v=2.0.71" />
-  <script type="module" src="assets/js/pages/announcements.js"></script>
+  <link rel="stylesheet" href="assets/css/pages.css?v=2.0.83" />
+  <script type="module" src="assets/js/pages/announcements.js?v=83"></script>
+  <link rel="stylesheet" href="assets/css/festival.css?v=83" />
+  <link rel="stylesheet" href="assets/css/experience.css?v=93" />
+  <link rel="stylesheet" href="assets/css/motion.css?v=98" />
+  <script type="module" src="assets/js/motion.js?v=96"></script>
 </head>
-<body>
+<body class="news">
   <a class="skip-link" href="#main">Skip to content</a>
   <header id="site-header" class="site-header"></header>
 
   <main id="main">
-    <section class="page-head">
-      <div class="container">
-        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <span>Announcements</span></nav>
-        <span class="eyebrow"><i data-icon="megaphone" data-size="13"></i> Official notices</span>
-        <h1><span class="gradient-text">Announcements</span></h1>
-        <p class="lead">Timing changes, venue updates, new stalls and urgent notices. Newest first, saved to this device for offline reading.</p>
-        <div class="page-head-meta">
-          <span class="badge badge-purple"><i data-icon="clock" data-size="12"></i> Newest first</span>
-          <span class="badge badge-cyan"><i data-icon="wifi-off" data-size="12"></i> Cached for offline reading</span>
-        </div>
+    <section class="container bulletin" aria-label="Announcements">
+      <div class="discover-head"><h1>Festival <em>updates</em></h1>
+        <button id="refresh-announcements"><i data-icon="refresh" data-size="16"></i> Refresh</button>
       </div>
-    </section>
-
-    <section class="container" aria-label="Announcements">
       <div id="announce-status"></div>
-
+      <div class="news-layout">
+        <aside>
+          <label class="big-search"><i data-icon="search" data-size="20"></i><input type="search" id="notice-query" placeholder="Search updates" aria-label="Search notices"></label>
+          <div id="priority-chips" role="group" aria-label="Filter notices"></div>
+          <small id="last-updated"></small>
+        </aside>
+        <div id="announce-feed"></div>
+      </div>
+      <dialog id="reader" aria-label="Announcement details"></dialog>
       <article class="stall-alert" aria-labelledby="stall-alert-title">
         <span class="badge badge-magenta">Stalls update</span>
         <h2 id="stall-alert-title">Food &amp; game stalls are coming</h2>
@@ -77,28 +79,6 @@
           </figure>
         </div>
       </article>
-
-      <div class="between" style="margin:18px 0 14px">
-        <div class="priority-legend" aria-hidden="true">
-          <span class="priority-dot"><i style="background:#b3261e"></i> Urgent</span>
-          <span class="priority-dot"><i style="background:#a9741a"></i> High</span>
-          <span class="priority-dot"><i style="background:#6b2bd0"></i> Notice</span>
-          <span class="priority-dot"><i style="background:#2f6f6b"></i> Info</span>
-        </div>
-        <div class="cluster">
-          <span class="micro dim" id="last-updated">Last updated: —</span>
-          <button class="btn btn-sm btn-outline" id="refresh-announcements"><i data-icon="refresh" data-size="14"></i> Refresh</button>
-        </div>
-      </div>
-
-      <div class="chip-row" id="priority-chips" role="group" aria-label="Filter by priority" style="margin-bottom:18px"></div>
-
-      <div class="announce-feed" id="announce-feed">
-        <div class="sk" style="height:104px"></div>
-        <div class="sk" style="height:104px"></div>
-        <div class="sk" style="height:104px"></div>
-      </div>
-
       <div class="card card-pad" style="margin-top:26px">
         <div class="between" style="align-items:flex-start">
           <div style="max-width:58ch">

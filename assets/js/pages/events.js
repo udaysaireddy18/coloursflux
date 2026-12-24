@@ -2,8 +2,9 @@ import store from '../store.js';
 import {
   mountChrome,
   mountSyncBar,
-  eventCard,
+  imgTag,
   scheduleRow,
+
   emptyState,
   wireBookmarks,
   wireDataDownload,
@@ -11,7 +12,7 @@ import {
   mountMotion,
 } from '../ui.js';
 import { mountIcons, icon } from '../icons.js';
-import { esc, debounce, param, uniqueDays, groupBy, formatDay, sortByDate } from '../util.js';
+import { esc, debounce, param, formatTime, formatTimeRange, formatDayShort, uniqueDays, groupBy, formatDay, sortByDate } from '../util.js';
 
 const $ = (sel) => document.querySelector(sel);
 
@@ -21,14 +22,14 @@ const filters = {
   cat: param('cat'),
   venue: param('venue'),
   saved: param('saved') === '1',
-  view: param('view') === 'grid' ? 'grid' : 'schedule',
+  view: param('view') === 'schedule' ? 'schedule' : 'grid',
 };
 
 let allEvents = [];
 
 function syncUrl() {
   const url = new URL(location.href);
-  const map = { q: filters.q, day: filters.day, cat: filters.cat, venue: filters.venue, view: filters.view === 'grid' ? 'grid' : '' };
+  const map = { q: filters.q, day: filters.day, cat: filters.cat, venue: filters.venue, view: filters.view };
   for (const [k, v] of Object.entries(map)) {
     if (v) url.searchParams.set(k, v);
     else url.searchParams.delete(k);
@@ -58,16 +59,15 @@ function buildControls() {
     const key = e.category || 'other';
     counts.set(key, (counts.get(key) || 0) + 1);
   });
-  const cats = [...counts.keys()].sort();
-  const chips = $('#category-chips');
-  chips.innerHTML = [`<button class="chip" data-cat="" aria-pressed="${!filters.cat}">All categories <span class="chip-count">${allEvents.length}</span></button>`]
-    .concat(
-      cats.map((c) => {
-        const cat = categoryOf(c);
-        return `<button class="chip" data-cat="${esc(c)}" aria-pressed="${filters.cat === c}"><i class="cat-dot" style="--dot:${cat.color}" aria-hidden="true"></i>${icon(cat.icon, { size: 14 })} ${esc(cat.label)} <span class="chip-count">${counts.get(c)}</span></button>`;
-      })
-    )
-    .join('');
+  const order = ['sports','dance','music','theatre','arts'];
+  const cats = [...new Set([...order.filter(c=>counts.has(c)), ...counts.keys()])];
+  $('#category-chips').innerHTML = ['', ...cats].map(c=>{
+    const label = c ? categoryOf(c).label : 'All events';
+    const photo = ({music:'assets/img/events/singing.jpg',arts:'assets/img/events/spot-painting.jpg',theatre:'assets/img/events/skit.jpg'})[c] || allEvents.find(e=>e.category===c)?.image_url;
+    return `<button data-cat="${esc(c)}" aria-pressed="${filters.cat===c}"><span>${photo?imgTag(photo,'',{eager:true}):icon('sparkles',{size:26})}</span>${esc(label)}</button>`;
+  }).join('');
+  const active = $('#category-chips [aria-pressed=true]');
+  if(active) $('#category-chips').scrollLeft = active.offsetLeft - 8;
 
   $('#saved-toggle').setAttribute('aria-pressed', String(filters.saved));
   $('#event-search').value = filters.q;
@@ -75,7 +75,7 @@ function buildControls() {
 }
 
 function applyFilters() {
-  const q = filters.q.trim().toLowerCase();
+  const q = filters.q.trim().toLowerCase().replace(/^sings?$/, 'singing');
   return sortByDate(
     allEvents.filter((ev) => {
       if (filters.day && ev.event_date !== filters.day) return false;
@@ -84,81 +84,32 @@ function applyFilters() {
       if (filters.saved && !store.isBookmarked(ev.id)) return false;
       if (q) {
         const loc = store.locationOf(ev);
-        const haystack = `${ev.title} ${ev.description || ''} ${ev.category || ''} ${loc?.name || ''}`.toLowerCase();
-        if (!haystack.includes(q)) return false;
+        const names = (ev.coordinators || []).map(c => c.name || c).join(" ");
+        const haystack = `${names} ${ev.title} ${ev.description || ''} ${ev.category || ''} ${categoryOf(ev.category).label} ${loc?.name || ''}`.toLowerCase();
+        if (!q.split(/\s+/).every(word => haystack.includes(word))) return false;
       }
       return true;
     })
   );
 }
 
-let dayObserver = null;
-
-/** Build the tappable day cards above the schedule. Counts follow the active filters. */
-function renderDayNav(rows, days) {
-  const wrap = $('#day-nav-wrap');
-  const host = $('#day-nav');
-  if (!days.length) {
-    wrap.hidden = true;
-    host.innerHTML = '';
-    return;
-  }
-  wrap.hidden = false;
-
-  host.innerHTML = days
-    .map((day, index) => {
-      const list = rows.filter((e) => (e.event_date || 'TBA') === day);
-      const mix = new Map();
-      list.forEach((e) => {
-        const key = e.category || 'other';
-        mix.set(key, (mix.get(key) || 0) + 1);
-      });
-      const bars = [...mix.entries()]
-        .sort((a, b) => b[1] - a[1])
-        .slice(0, 4)
-        .map(([cat, n]) => {
-          const c = categoryOf(cat);
-          return `<i style="width:${Math.round((n / list.length) * 100)}%;background:${c.color}" title="${esc(c.label)}: ${n}"></i>`;
-        })
-        .join('');
-
-      const date = day !== 'TBA' ? new Date(`${day}T00:00:00`) : null;
-      const weekday = date ? date.toLocaleDateString('en-IN', { weekday: 'long' }) : 'To be announced';
-      const month = date ? date.toLocaleDateString('en-IN', { month: 'long', year: 'numeric' }) : 'Date TBA';
-
-      return `<button type="button" class="day-card" data-jump="${esc(day)}" data-active="${index === 0}" aria-label="Jump to ${esc(formatDay(day))}">
-        <span class="day-card-top">
-          <b class="day-card-num">${esc(day !== 'TBA' ? day.slice(8) : '--')}</b>
-          <span class="day-card-day">Day ${index + 1}</span>
-          ${icon('arrow-right', { size: 14 })}
-        </span>
-        <span class="day-card-meta"><b>${esc(weekday)}</b><small>${esc(month)}</small></span>
-        <span class="day-card-foot">
-          <span class="day-card-count">${list.length} event${list.length === 1 ? '' : 's'}</span>
-          <span class="mix-bar" aria-hidden="true">${bars}</span>
-        </span>
-      </button>`;
-    })
-    .join('');
-}
-
-/** Light up the card whose day is currently in view. */
-function observeDays() {
-  dayObserver?.disconnect();
-  if (!('IntersectionObserver' in window)) return;
-  dayObserver = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        const day = entry.target.id.replace(/^day-/, '');
-        document.querySelectorAll('#day-nav .day-card').forEach((card) => {
-          card.dataset.active = String(card.dataset.jump === day);
-        });
-      });
-    },
-    { rootMargin: '-8% 0px -72% 0px', threshold: 0 }
-  );
-  document.querySelectorAll('.day-block[id^="day-"]').forEach((block) => dayObserver.observe(block));
+function programmeCard(ev,index) {
+  const venue = store.locationOf(ev)?.name || 'Venue TBA';
+  const host = ev.coordinators?.[0]?.name;
+  const saved = store.isBookmarked(ev.id);
+  return `<article class="gig" style="--i:${Math.min(index,5)}">
+    <a href="event.html?slug=${encodeURIComponent(ev.slug||ev.id)}">
+      <div class="gig-photo">${imgTag(ev.image_url,'',{eager:index<4})}<b>${esc(formatDayShort(ev.event_date))}<br>${esc(formatTime(ev.start_time)||"TBA")}</b></div>
+      <div class="gig-copy">
+        <small>${esc(categoryOf(ev.category).label)}${ev.status==='cancelled'?' · CANCELLED':''}</small>
+        <h2>${esc(ev.title.replace(/\s*\(/g,' (').replace(/\)(?=[A-Za-z])/g,') ').replace(/-(solo|group|duet)/gi,' · $1'))}</h2>
+        <span>${icon('clock',{size:16})}${esc(formatTimeRange(ev.start_time,ev.end_time)||'Time TBA')}</span>
+        <span>${icon('map-pin',{size:16})}${esc(venue)}</span>
+        ${host?`<span class="gig-host">${icon('users',{size:16})}${esc(host)}</span>`:''}
+      </div>
+    </a>
+    <button data-bookmark="${esc(ev.id)}" aria-label="${saved?'Remove from saved events':'Save this event'}" aria-pressed="${saved}">${icon('bookmark',{size:17})}</button>
+  </article>`;
 }
 
 function render() {
@@ -166,9 +117,18 @@ function render() {
   const count = $('#results-count');
   const rows = applyFilters();
   const days = uniqueDays(rows);
+  host.classList.toggle("is-agenda",filters.view==="schedule");
 
-  dayObserver?.disconnect();
-  renderDayNav(rows, days);
+
+  $('#dates-bar').innerHTML = ['', ...uniqueDays(allEvents)].map((d,i) =>
+    `<button data-date="${esc(d)}" aria-pressed="${filters.day === d}">${i ? esc(formatDay(d).split(',')[0])+' '+Number(d.slice(8))+' Jan' : 'All days'}</button>`).join('');
+  $('#dates-bar').onclick = e => {
+    const day = e.target.closest('[data-date]');
+    if (!day) return;
+    $('#day-filter').value = day.dataset.date;
+    $('#day-filter').dispatchEvent(new Event('change'));
+    $('#dates-bar [aria-pressed=true]')?.focus({preventScroll:true});
+  };
 
   count.textContent = rows.length
     ? `${rows.length} event${rows.length === 1 ? '' : 's'} · ${days.length} day${days.length === 1 ? '' : 's'}`
@@ -200,32 +160,19 @@ function render() {
   }
 
   if (filters.view === 'grid') {
-    host.innerHTML = `<div class="grid grid-3">${rows.map(eventCard).join('')}</div>`;
+    host.innerHTML = `<div class="gig-grid">${rows.map(programmeCard).join('')}</div>`;
     mountMotion(host);
     return;
   }
 
-  const grouped = groupBy(rows, (e) => e.event_date || 'TBA');
-  host.innerHTML = [...grouped.entries()]
-    .map(([day, list]) => {
-      const weekday = day !== 'TBA' ? new Date(`${day}T00:00:00`).toLocaleDateString('en-IN', { weekday: 'long' }) : '';
-      return `<section class="day-block" id="day-${esc(day)}" aria-label="${esc(weekday || day)}">
-        <div class="day-head">
-          <div class="day-badge">
-            <b>${esc(day !== 'TBA' ? day.slice(8) : '--')}</b>
-            <span>${esc(day !== 'TBA' ? new Date(`${day}T00:00:00`).toLocaleDateString('en-IN', { month: 'short' }) : 'TBA')}</span>
-          </div>
-          <div>
-            <h2>${esc(weekday || 'Date to be announced')}</h2>
-            <small>${esc(formatDay(day))} · ${list.length} event${list.length === 1 ? '' : 's'}</small>
-          </div>
-        </div>
-        <div class="schedule-list">${list.map(scheduleRow).join('')}</div>
-      </section>`;
-    })
-    .join('');
+  host.innerHTML = [...groupBy(rows,e=>e.event_date||'TBA')].map(([date,list])=>{
+    return `<section class="agenda">
+      <h2>${esc(date==='TBA'?'Date pending':formatDay(date,{long:true}))}<span>${list.length} event${list.length===1?'':'s'}</span></h2>
+      <div class="schedule-list">${list.map(scheduleRow).join('')}</div>
+    </section>`;
+  }).join('');
   mountMotion(host);
-  observeDays();
+
 }
 
 function clearFilters() {
@@ -236,6 +183,7 @@ function clearFilters() {
 }
 
 function bind() {
+  $('#reset-all').onclick = clearFilters;
   $('#event-search').addEventListener(
     'input',
     debounce((e) => {
@@ -261,18 +209,9 @@ function bind() {
     const chip = e.target.closest('[data-cat]');
     if (!chip) return;
     filters.cat = chip.dataset.cat;
-    document.querySelectorAll('#category-chips .chip').forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
+    document.querySelectorAll('#category-chips button').forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
     syncUrl();
     render();
-  });
-
-  $('#day-nav').addEventListener('click', (e) => {
-    const card = e.target.closest('[data-jump]');
-    if (!card) return;
-    const target = document.getElementById(`day-${card.dataset.jump}`);
-    if (!target) return;
-    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
   });
 
   $('#saved-toggle').addEventListener('click', (e) => {
@@ -302,7 +241,7 @@ function bind() {
   });
 
   document.addEventListener('keydown', (e) => {
-    if (e.key === '/' && document.activeElement !== $('#event-search')) {
+    if (e.key === '/' && !document.querySelector('dialog[open]') && document.activeElement !== $('#event-search')) {
       e.preventDefault();
       $('#event-search').focus();
     }
@@ -328,3 +267,4 @@ async function boot() {
 }
 
 boot();
+

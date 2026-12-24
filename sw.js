@@ -12,13 +12,23 @@
  *  - /admin/ is network-only by design.
  */
 
-const VERSION = 'v2.0.75';
+const VERSION = 'v2.0.98';
 const SHELL_CACHE = `coloursflux-shell-${VERSION}`;
 const IMAGE_CACHE = `coloursflux-images-${VERSION}`;
 const OFFLINE_URL = 'offline.html';
 const IMAGE_LIMIT = 60;
 
 const SHELL = [
+  './assets/css/motion.css?v=98',
+  './assets/js/motion.js?v=96',
+  './assets/css/experience.css?v=93',
+  './assets/img/menu.webp',
+  './assets/img/cotton.jpg',
+  './assets/img/college.jpg',
+  './assets/js/festival.js',
+  './assets/js/food.js',
+  './assets/css/festival.css?v=83',
+  './assets/img/festival.webp',
   './',
   './index.html',
   './events.html',
@@ -34,7 +44,7 @@ const SHELL = [
   './manifest.webmanifest',
   './assets/css/base.css?v=2.0.71',
   './assets/css/components.css?v=2.0.71',
-  './assets/css/pages.css?v=2.0.71',
+  './assets/css/pages.css?v=2.0.83',
   './assets/css/intro.css?v=9',
   './assets/js/env.js',
   './assets/js/config.js',
@@ -49,12 +59,12 @@ const SHELL = [
   './assets/js/intro.js?v=12',
   './assets/js/pwa.js',
   './assets/js/qr.js',
-  './assets/js/pages/home.js?v=2',
-  './assets/js/pages/events.js',
-  './assets/js/pages/event.js',
-  './assets/js/pages/map.js',
-  './assets/js/pages/stalls.js',
-  './assets/js/pages/announcements.js',
+  './assets/js/pages/home.js?v=5',
+  './assets/js/pages/events.js?v=83',
+  './assets/js/pages/event.js?v=93',
+  './assets/js/pages/map.js?v=83',
+  './assets/js/pages/stalls.js?v=83',
+  './assets/js/pages/announcements.js?v=83',
   './assets/js/pages/about.js',
   './assets/js/pages/install.js',
   './assets/js/pages/offline.js',

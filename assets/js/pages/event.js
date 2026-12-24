@@ -2,7 +2,7 @@ import store from '../store.js';
 import {
   mountChrome,
   mountSyncBar,
-  eventCard,
+  spotlight,
   emptyState,
   wireBookmarks,
   categoryOf,
@@ -10,7 +10,6 @@ import {
   phaseBadge,
   eventPhase,
   toast,
-  previewButton,
   mountMotion,
 } from '../ui.js';
 import { mountIcons, icon } from '../icons.js';
@@ -148,6 +147,8 @@ function renderNotFound() {
 
 function render(ev) {
   current = ev;
+  const previous = new URL(document.referrer || location.href);
+  if(previous.origin===location.origin && previous.pathname.endsWith('/events.html')) $('#return-events').href=previous.href;
   const cat = categoryOf(ev.category);
   const loc = store.locationOf(ev);
   const saved = store.isBookmarked(ev.id);
@@ -165,57 +166,68 @@ function render(ev) {
   document.title = `${ev.title} · ColoursFlux`;
   $('#crumb-current').textContent = ev.title;
 
-  const related = store
-    .publishedEvents()
-    .filter((other) => other.id !== ev.id && (other.category === ev.category || other.location_id === ev.location_id))
-    .slice(0, 3);
+  const relevance = other =>
+    (other.category===ev.category ? 4 : 0) +
+    (ev.location_id && other.location_id===ev.location_id ? 2 : 0) +
+    (ev.event_date && other.event_date===ev.event_date ? 1 : 0);
+  const related = store.publishedEvents()
+    .filter(other=>other.id!==ev.id && other.status!=='cancelled' && relevance(other))
+    .sort((a,b)=>relevance(b)-relevance(a)).slice(0,3);
+  const room = intro.match(/Venue:\s*([^.!?]+)/i)?.[1];
 
   $('#event-root').innerHTML = `
-    <div class="detail-layout">
-      <article>
-        <div class="detail-hero">
-          ${imgTag(ev.image_url, `${ev.title} artwork`, { eager: true })}
-          ${previewButton(ev.image_url, ev.title, { cls: 'detail-preview' })}
-          <div class="hero-tags">
-            <span class="badge cat-badge-solid" style="--cat:${cat.color}">${icon(cat.icon, { size: 12 })} ${esc(cat.label)}</span>
-            ${ev.featured ? `<span class="badge badge-magenta">${icon('star', { size: 12 })} Featured</span>` : ''}
-            ${phaseBadge(ev)}
+    <article class="festival-ticket" aria-label="Event ticket">
+      <div class="ticket-main">
+        <header><b>Colours 2K27</b><span>${icon(cat.icon,{size:17})} ${esc(ev.arena==='Culturals'?'Cultural':ev.arena && ev.arena!=='Other'?ev.arena:cat.label)}</span></header>
+      <div class="ticket-photo">
+        ${imgTag(ev.image_url,'',{eager:true})}
+        <h1>${esc(ev.title.replace(/\s*\(/g,' (').replace(/-(solo|group|duet)/gi,' · $1'))}</h1>
+      </div>
+      </div>
+      <div class="ticket-info">
+        <div class="ticket-fields">
+          <div class="when">
+            <small>Aditya University</small>
+            <strong title="${esc(dayLabel)}" aria-label="${esc(dayLabel)}">${esc(formatDayShort(ev.event_date))}</strong>
+            <span title="Indian Standard Time">${esc(timeLabel)}</span>
+          </div>
+          <div class="ticket-status">${phaseBadge(ev)}${ev.featured?'Featured event':''}</div>
+          <div class="where"><small>${icon('map-pin',{size:16})} Venue</small>
+            <strong>${esc(venueName)}</strong>
+            ${loc?`<a href="map.html?location=${encodeURIComponent(loc.id)}">View campus map ${icon('arrow-up-right',{size:15})}</a>`:''}
+            ${mapsUrl?`<a href="${esc(mapsUrl)}" target="_blank" rel="noopener">Google Maps ↗</a>`:''}
           </div>
         </div>
-
-        <h1 class="detail-title">${esc(ev.title)}</h1>
-
+        <div class="pass-actions">
+          <button class="btn btn-primary" data-save-event aria-pressed="${saved}">
+            ${icon('bookmark', { size: 16 })} <span>${saved ? 'Saved to My fest' : 'Save to My fest'}</span>
+          </button>
+          <button class="btn" data-calendar>${icon('calendar', { size: 16 })} Calendar</button>
+          <button class="btn btn-ghost" data-share>${icon('share', { size: 16 })} Share</button>
+        </div>
+      </div>
+    </article>
         ${isCancelled
           ? `<div class="cancelled-banner" style="margin-top:16px">${icon('alert-triangle', { size: 18 })}
               <div><b>This event has been cancelled.</b><br />The organiser has marked it cancelled. Check Announcements for any replacement or refund information.</div>
             </div>`
           : ''}
 
-        <div class="quick-facts" aria-label="Event at a glance">
-          <div class="qfact">
-            <span class="qfact-ico">${icon('calendar', { size: 17 })}</span>
-            <b>${esc(formatDayShort(ev.event_date))}</b>
-            <small>${esc(dayLabel.split(',')[0] || 'Day')} · Festival day</small>
-          </div>
-          <div class="qfact">
-            <span class="qfact-ico">${icon('clock', { size: 17 })}</span>
-            <b>${esc(timeLabel)}</b>
-            <small>Campus time</small>
-          </div>
-          <div class="qfact">
-            <span class="qfact-ico">${icon('map-pin', { size: 17 })}</span>
-            <b title="${esc(venueName)}">${esc(venueName)}</b>
-            <small>Venue</small>
-          </div>
-        </div>
-
-        <section class="about-panel" aria-labelledby="about-heading">
+    <nav class="pass-nav" aria-label="Event sections">
+      <a href="#about-heading">Overview</a>
+      ${rules.length?'<a href="#rules-heading">Rules</a>':''}
+      ${coords.length?'<a href="#organisers">Organisers</a>':''}
+      ${!isCancelled?'<a href="https://colours.adityauniversity.in/events" target="_blank" rel="noopener">Register ↗</a>':''}
+    </nav>
+    <div class="event-notes">
+      <article>
+        <section class="overview" aria-labelledby="about-heading">
           <h2 id="about-heading" class="info-heading">${icon('sparkles', { size: 15 })} About this event</h2>
           <p>${esc(intro)}</p>
         </section>
 
         ${rules.length
-          ? `<section class="rules-panel" aria-labelledby="rules-heading">
+          ? `<section class="instructions" aria-labelledby="rules-heading">
               <div class="rules-head">
                 <h2 id="rules-heading">${icon('list', { size: 16 })} Format &amp; rules</h2>
                 <span class="rules-count">${rules.length} points</span>
@@ -235,30 +247,16 @@ function render(ev) {
             </section>`
           : ''}
 
-        <div class="cluster" style="margin-top:22px">
-          <button class="btn btn-primary" data-save-event aria-pressed="${saved}">
-            ${icon('bookmark', { size: 16 })} <span>${saved ? 'Saved on this device' : 'Save this event'}</span>
-          </button>
-          <button class="btn" data-calendar>${icon('calendar', { size: 16 })} Add to calendar</button>
-          <button class="btn btn-ghost" data-share>${icon('share', { size: 16 })} Share</button>
-        </div>
-
         <div class="pill-note" style="margin-top:20px">
           ${icon('info', { size: 16 })}
-          <span>Timings are set by the festival organisers and can change on the day. This page works offline once loaded, but new changes need a connection.</span>
+          <span>Timings can change. <a href="announcements.html">Check festival updates ↗</a></span>
         </div>
       </article>
 
-      <aside class="card side-card">
-        <h3>Venue</h3>
-        <div class="stack" style="--gap:10px">
-          <div class="meta-row" style="align-items:flex-start">${icon('map-pin', { size: 16 })}<span style="white-space:normal">${esc(loc?.name || 'Venue to be announced')}</span></div>
-          ${loc ? `<a class="btn btn-sm btn-outline btn-block" href="map.html?location=${encodeURIComponent(loc.id)}">${icon('map', { size: 15 })} Open campus map</a>` : ''}
-          ${mapsUrl ? `<a class="btn btn-sm btn-ghost btn-block" href="${esc(mapsUrl)}" target="_blank" rel="noopener noreferrer">${icon('navigation', { size: 15 })} Open in maps</a>` : `<p class="micro dim">Directions appear once the organiser adds verified map coordinates for this venue.</p>`}
-        </div>
+      <aside class="hosts">
         ${ev.participation || ev.arena || ev.registration_deadline
           ? `<div class="divider"></div>
-             <h3>Good to know</h3>
+             <h3>Participation</h3>
              <div class="info-chips">
                ${ev.participation ? `<span class="info-chip">${icon('users', { size: 14 })} ${esc(ev.participation)}</span>` : ''}
                ${ev.arena ? `<span class="info-chip">${icon('layers', { size: 14 })} ${esc(ev.arena)} arena</span>` : ''}
@@ -267,7 +265,7 @@ function render(ev) {
           : ''}
         ${coords.length
           ? `<div class="divider"></div>
-             <h3>Organiser contacts</h3>
+             <h3 id="organisers">Organisers</h3>
              <div class="contact-list">
                ${coords
                  .map((c) => {
@@ -289,8 +287,10 @@ function render(ev) {
              </div>`
           : ''}
         <div class="divider"></div>
-        <h3>Status</h3>
-        <div class="stack" style="--gap:8px">
+        <h3>Venue guide</h3>
+        <p class="room-label">${esc(room || venueName)}</p>
+        ${loc?`<a class="venue-link" href="map.html?location=${encodeURIComponent(loc.id)}">Find on campus ↗</a>`:''}
+        <div class="status-note">
           <span class="badge ${isCancelled ? 'badge-red' : ev.featured ? 'badge-magenta' : 'badge-neutral'}">${isCancelled ? 'Cancelled' : ev.featured ? 'Featured event' : 'Scheduled'}</span>
         </div>
         <div class="divider"></div>
@@ -298,9 +298,9 @@ function render(ev) {
       </aside>
     </div>
 
-    ${related.length ? `<section style="margin-top:44px">
-      <div class="section-head"><div><span class="eyebrow">More like this</span><h2 style="margin-top:10px;font-size:1.4rem">Related events</h2></div></div>
-      <div class="grid grid-3">${related.map(eventCard).join('')}</div>
+    ${related.length ? `<section class="chapter">
+      <div class="chapter-head"><h2>Related <em>events</em></h2><a href="events.html">All events ↗</a></div>
+      <div class="spots">${related.map(spotlight).join('')}</div>
     </section>` : ''}
   `;
 
@@ -308,7 +308,7 @@ function render(ev) {
   saveBtn?.addEventListener('click', () => {
     const next = store.toggleBookmark(ev.id);
     saveBtn.setAttribute('aria-pressed', String(next));
-    saveBtn.querySelector('span').textContent = next ? 'Saved on this device' : 'Save this event';
+    saveBtn.querySelector('span').textContent = next ? 'Saved to My fest' : 'Save to My fest';
     toast(next ? 'Event saved to this device.' : 'Event removed from saved events.', { type: next ? 'success' : 'info' });
   });
 

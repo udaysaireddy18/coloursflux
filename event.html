@@ -38,23 +38,22 @@
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
   <link rel="stylesheet" href="assets/css/base.css?v=2.0.71" />
   <link rel="stylesheet" href="assets/css/components.css?v=2.0.71" />
-  <link rel="stylesheet" href="assets/css/pages.css?v=2.0.71" />
-  <script type="module" src="assets/js/pages/event.js"></script>
+  <link rel="stylesheet" href="assets/css/pages.css?v=2.0.83" />
+  <script type="module" src="assets/js/pages/event.js?v=93"></script>
+  <link rel="stylesheet" href="assets/css/festival.css?v=83" />
+  <link rel="stylesheet" href="assets/css/experience.css?v=93" />
+  <link rel="stylesheet" href="assets/css/motion.css?v=98" />
+  <script type="module" src="assets/js/motion.js?v=96"></script>
 </head>
 <body class="event-page">
   <a class="skip-link" href="#main">Skip to content</a>
   <header id="site-header" class="site-header"></header>
 
   <main id="main">
-    <section class="page-head">
-      <div class="container">
-        <nav class="crumbs" aria-label="Breadcrumb">
-          <a href="index.html">Home</a> / <a href="events.html">Events</a> / <span id="crumb-current">Details</span>
-        </nav>
-        <div id="event-status"></div>
-      </div>
-    </section>
-
+    <div class="container return-link">
+      <a id="return-events" href="events.html">← Back to events</a><span id="crumb-current" hidden></span>
+      <div id="event-status"></div>
+    </div>
     <section class="container" style="padding-bottom:40px">
       <div id="event-root">
         <div class="sk" style="height:280px;border-radius:22px"></div>

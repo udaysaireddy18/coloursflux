@@ -1,3 +1,4 @@
+import { mountFestival } from './festival.js';
 /**
  * Shared UI chrome + reusable render helpers.
  * Every page includes `<header id="site-header">` / `<div id="site-footer">`
@@ -603,108 +604,9 @@ export function mountMotion(root = document) {
 }
 
 /* ---------------------------------------------------------------- */
-/* Pointer flourish                                                 */
-/* ---------------------------------------------------------------- */
-
-const BURST_COLOURS = ['#6b2bd0', '#8b22c2', '#b7209b', '#c0249f', '#7c3ad9', '#a8437a'];
-
-/** A colour burst wherever the user clicks or taps. */
-function mountPointerFx() {
-  if (window.__cfPointerFx) return;
-  window.__cfPointerFx = true;
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
-  let layer = null;
-  const touchStarts = new Map();
-  const dropIfEmpty = () => {
-    if (layer && !layer.childElementCount) {
-      layer.remove();
-      layer = null;
-    }
-  };
-  const burstAt = (x, y) => {
-    if (!layer) {
-      layer = document.createElement('div');
-      layer.className = 'tap-burst';
-      layer.setAttribute('aria-hidden', 'true');
-      document.body.appendChild(layer);
-    }
-
-    const ring = document.createElement('i');
-    ring.className = 'tap-ring';
-    ring.style.left = `${x}px`;
-    ring.style.top = `${y}px`;
-    layer.appendChild(ring);
-    ring
-      .animate(
-        [
-          { transform: 'scale(0.35)', opacity: 0.75 },
-          { transform: 'scale(2.7)', opacity: 0 },
-        ],
-        { duration: 560, easing: 'cubic-bezier(.2,.72,.3,1)' }
-      )
-      .addEventListener('finish', () => { ring.remove(); dropIfEmpty(); }, { once: true });
-
-    for (let i = 0; i < 11; i += 1) {
-      const colour = BURST_COLOURS[i % BURST_COLOURS.length];
-      const dot = document.createElement('i');
-      const size = 4 + Math.random() * 6;
-      const angle = (Math.PI * 2 * i) / 11 + Math.random() * 0.7;
-      const reach = 26 + Math.random() * 46;
-      dot.style.left = `${x}px`;
-      dot.style.top = `${y}px`;
-      dot.style.width = `${size}px`;
-      dot.style.height = `${size}px`;
-      dot.style.background = colour;
-      dot.style.boxShadow = `0 0 12px -2px ${colour}`;
-      layer.appendChild(dot);
-      dot
-        .animate(
-          [
-            { transform: 'translate(0, 0) scale(1)', opacity: 0.95 },
-            {
-              transform: `translate(${Math.cos(angle) * reach}px, ${Math.sin(angle) * reach}px) scale(${0.35 + Math.random() * 0.45})`,
-              opacity: 0,
-            },
-          ],
-          { duration: 520 + Math.random() * 280, easing: 'cubic-bezier(.16,.72,.3,1)' }
-        )
-        .addEventListener('finish', () => { dot.remove(); dropIfEmpty(); }, { once: true });
-    }
-  };
-
-  window.addEventListener(
-    'pointerdown',
-    (e) => {
-      if (e.pointerType === 'touch') {
-        touchStarts.set(e.pointerId, { x: e.clientX, y: e.clientY, t: Date.now() });
-        return;
-      }
-      burstAt(e.clientX, e.clientY);
-    },
-    { passive: true }
-  );
-
-  // a touch only bursts on a tap, never while scrolling
-  window.addEventListener(
-    'pointerup',
-    (e) => {
-      if (e.pointerType !== 'touch') return;
-      const start = touchStarts.get(e.pointerId);
-      touchStarts.delete(e.pointerId);
-      if (!start) return;
-      const moved = Math.hypot(e.clientX - start.x, e.clientY - start.y);
-      if (moved > 12 || Date.now() - start.t > 700) return;
-      burstAt(e.clientX, e.clientY);
-    },
-    { passive: true }
-  );
-
-  window.addEventListener('pointercancel', (e) => touchStarts.delete(e.pointerId), { passive: true });
-}
-
 export function mountChrome({ active } = {}) {
-  const page = active || currentPage();
+  const current = active || currentPage();
+  const page = current === 'event.html' ? 'events.html' : current;
   const header = document.getElementById('site-header');
   const footer = document.getElementById('site-footer');
 
@@ -723,6 +625,8 @@ export function mountChrome({ active } = {}) {
         </nav>
 
         <div class="nav-actions">
+          <button class="find-button" aria-label="Search festival" title="Search festival (Ctrl K)">${icon('search',{size:19})}</button>
+          <a class="my-days" href="events.html?saved=1" aria-label="My saved events">${icon('bookmark',{size:17})} My fest</a>
           <span class="net-pill" id="net-pill" data-state="${navigator.onLine ? 'online' : 'offline'}" title="Connection status">
             <span class="dot"></span><span class="label">${navigator.onLine ? 'Online' : 'Offline'}</span>
           </span>
@@ -756,6 +660,7 @@ export function mountChrome({ active } = {}) {
       </div>`;
     document.body.appendChild(menu);
 
+    mountFestival(header);
     const toggle = header.querySelector('#menu-toggle');
     const close = menu.querySelector('#menu-close');
     const open = () => {
@@ -813,7 +718,7 @@ export function mountChrome({ active } = {}) {
   mountIcons();
   mountMotion();
   initReveals();
-  mountPointerFx();
+
   chromeMounted = true;
 }
 
@@ -855,53 +760,45 @@ function footerMarkup() {
   if (cfg.contact_email) contact.push(esc(cfg.contact_email));
   if (cfg.contact_phone) contact.push(esc(cfg.contact_phone));
 
-  return `
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <span class="brand footer-logo" aria-label="${APP.name} home">
-            <span class="brand-mark">${BRAND_MARK}</span>
-          </span>
-          <p>${esc(cfg.tagline || APP.tagline)} An unofficial digital campaign for ${esc(APP.institution)} — schedule, campus map, stalls and live notices in one place.</p>
-          ${social.length ? `<div class="footer-social">${social
-            .map((s) => `<span class="social-btn" aria-label="${esc(s.label || 'Social link')}">${icon(s.icon || 'link', { size: 17 })}</span>`)
-            .join('')}</div>` : ''}
-        </div>
-
-        <div class="footer-col">
-          <h4>Festival</h4>
-          <ul>
-            <li>Events &amp; schedule</li>
-            <li>Campus map</li>
-            <li>Stalls &amp; offers</li>
-            <li>Announcements</li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Using the app</h4>
-          <ul>
-            <li><a href="install.html">Install &amp; go offline</a></li>
-            <li><a href="about.html#offline">How offline mode works</a></li>
-            <li><a href="about.html#faq-list">FAQ</a></li>
-            <li><a href="about.html#help">Help</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Official</h4>
-          <ul>
-            <li><a href="https://colours.adityauniversity.in/" target="_blank" rel="noopener noreferrer">Official website — https://colours.adityauniversity.in/</a></li>
-            ${contact.length ? `<li>${contact.join('</li><li>')}</li>` : ''}
-          </ul>
-        </div>
+  return `<div class="container">
+    <div class="closing">
+      <div><a class="end-logo" href="index.html" aria-label="Home">${BRAND_MARK}</a>
+        <h2>7–9 January 2027</h2><p>Aditya University · Surampalem</p>
+        <a class="offline-link" href="install.html">${icon('download',{size:16})} Install for offline use</a>
       </div>
-
-      <div class="footer-bottom">
-        <span>© ${new Date().getFullYear()} ${esc(APP.name)} · ${esc(APP.institution)}. Built as a student festival project.</span>
-        <p class="footer-legal"><span>Privacy</span><span>Terms</span><span>About</span></p>
+      <nav aria-label="Festival"><b>Explore</b>
+        <a href="events.html">Events</a><a href="events.html?view=schedule">Schedule</a>
+        <a href="stalls.html">Food street</a><a href="map.html">Campus map</a>
+      </nav>
+      <nav aria-label="Visitor links"><b>Plan your visit</b>
+        <a href="events.html?saved=1">My saved events</a><a href="announcements.html">Updates</a>
+        <a href="about.html#faq-list">FAQs</a><a href="https://colours.adityauniversity.in/" target="_blank" rel="noopener">Official site ↗</a>
+      </nav>
+      <div class="end-help"><b>Get in touch</b>
+        ${contact.map(c=>`<span>${c}</span>`).join('')}
+        ${social.filter(s=>/^https?:/.test(s.url)).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label||'Social link')} ↗</a>`).join('')}
+        <a href="about.html#help">Help &amp; support</a>
+        <a href="#main">Back to top ↑</a>
       </div>
-    </div>`;
+    </div>
+    <div class="legal-row"><span>Unofficial student guide to Colours 2K27</span><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="about.html">About</a></div>
+  </div>`;
+}
+
+export function spotlight(ev,i) {
+  const saved=store.isBookmarked(ev.id);
+  const loc=store.locationOf(ev);
+  return `<article class="spot" style="--i:${i}">
+    <a href="event.html?slug=${encodeURIComponent(ev.slug||ev.id)}">
+      ${imgTag(ev.image_url,'')}
+      <span class="spot-date">${esc(formatDayShort(ev.event_date))}</span>
+      <div><small>${esc(categoryOf(ev.category).label)} · ${ev.status==='cancelled'?'Cancelled':esc(formatTimeRange(ev.start_time,ev.end_time)||'Time TBA')}</small>
+        <h3>${esc(ev.title.replace(/\s*\(/g,' ('))}</h3>
+        <span>${icon('map-pin',{size:15})} ${esc(loc?.name||'Venue TBA')}</span>
+      </div>
+    </a>
+    <button class="mark" data-bookmark="${esc(ev.id)}" aria-pressed="${saved}" aria-label="${saved?'Remove from saved events':'Save this event'}">${icon('bookmark',{size:18})}</button>
+  </article>`;
 }
 
 /* ---------------------------------------------------------------- */
@@ -1198,19 +1095,21 @@ export function scheduleRow(ev) {
   const cat = categoryOf(ev.category);
   const saved = store.isBookmarked(ev.id);
   return `<div class="schedule-row" style="--cat:${cat.color}">
+    <a class="row-open" href="event.html?slug=${encodeURIComponent(ev.slug || ev.id)}" aria-label="Open ${esc(ev.title)}"></a>
     <div class="schedule-time">${esc(formatTime(ev.start_time)) || 'TBA'}<small>${esc(formatTime(ev.end_time) || '')}</small></div>
     <div class="schedule-main">
-      <b><a href="event.html?slug=${encodeURIComponent(ev.slug || ev.id)}">${esc(ev.title)}</a></b>
+      <b>${esc(ev.title)}</b>
       <small>
         ${icon('map-pin', { size: 12 })} ${esc(loc?.name || 'TBA')}
         <span aria-hidden="true">·</span> <i class="cat-dot" style="--dot:${cat.color}" aria-hidden="true"></i>${esc(cat.label)}
         ${ev.status === 'cancelled' ? '<span class="badge badge-red" style="margin-left:6px">Cancelled</span>' : ''}
         ${ev.featured ? '<span class="badge badge-magenta" style="margin-left:6px">Featured</span>' : ''}
       </small>
+      ${ev.coordinators?.[0]?.name ? `<small class="host-name">Organiser · ${esc(ev.coordinators[0].name)}</small>` : ''}
     </div>
     <div class="schedule-actions">
       <button class="bookmark-btn" data-bookmark="${esc(ev.id)}" aria-pressed="${saved}" aria-label="${saved ? 'Remove from saved events' : 'Save this event'}">${icon('bookmark', { size: 16 })}</button>
-      <a class="btn btn-icon" href="event.html?slug=${encodeURIComponent(ev.slug || ev.id)}" aria-label="Open ${esc(ev.title)}">${icon('chevron-right', { size: 16 })}</a>
+      <span class="btn btn-icon" aria-hidden="true">${icon('chevron-right', { size: 16 })}</span>
     </div>
   </div>`;
 }
