@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T08:03:40.492Z",
+  "fetchedAt": "2026-12-24T15:38:29.734Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -36,18 +36,18 @@
       "department": [
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
-          "name": "BCA",
-          "alternativeNames": "117"
+          "alternativeNames": "117",
+          "name": "BCA"
         },
         {
           "_id": "6a929b7d6a55f539bd3b9f5f",
-          "name": "SOP",
-          "alternativeNames": "BP,PH,PQ,PC"
+          "alternativeNames": "BP,PH,PQ,PC",
+          "name": "SOP"
         },
         {
           "_id": "6a911360d31618dba723c025",
-          "name": "FS",
-          "alternativeNames": "CS & DF,FIS,CFS,FS"
+          "alternativeNames": "CS & DF,FIS,CFS,FS",
+          "name": "FS"
         },
         {
           "_id": "6a9112d7d31618dba723c024",
@@ -55,13 +55,13 @@
         },
         {
           "_id": "6a67007924146819830da65a",
-          "name": "IOT",
-          "alternativeNames": "CSE-IOT"
+          "alternativeNames": "CSE-IOT",
+          "name": "IOT"
         },
         {
           "_id": "6a67007324146819830da659",
-          "name": "DS",
-          "alternativeNames": "CSE-DS"
+          "alternativeNames": "CSE-DS",
+          "name": "DS"
         },
         {
           "_id": "6a64785ab5c75ed0c4bdd910",
@@ -73,8 +73,8 @@
         },
         {
           "_id": "6a647839b5c75ed0c4bdd90e",
-          "name": "ME",
-          "alternativeNames": "MEC"
+          "alternativeNames": "MEC",
+          "name": "ME"
         },
         {
           "_id": "6a647830b5c75ed0c4bdd90d",
@@ -82,8 +82,8 @@
         },
         {
           "_id": "6a647829b5c75ed0c4bdd90c",
-          "name": "SOB",
-          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY",
+          "name": "SOB"
         },
         {
           "_id": "6a647820b5c75ed0c4bdd90b",
@@ -91,18 +91,18 @@
         },
         {
           "_id": "6a63368e29a814639ba8a553",
-          "name": "MS",
-          "alternativeNames": "BBA-FT-EY"
+          "alternativeNames": "BBA-FT-EY",
+          "name": "MS"
         },
         {
           "_id": "6a63366a29a814639ba8a552",
-          "name": "AIML",
-          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS",
+          "name": "AIML"
         },
         {
           "_id": "6a6335ad29a814639ba8a551",
-          "name": "Ag.E",
-          "alternativeNames": "AG"
+          "alternativeNames": "AG",
+          "name": "Ag.E"
         },
         {
           "_id": "6a6335a029a814639ba8a550",
@@ -110,13 +110,13 @@
         },
         {
           "_id": "6a63359029a814639ba8a54f",
-          "name": "CSE",
-          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC",
+          "name": "CSE"
         },
         {
           "_id": "6a63357f29a814639ba8a54e",
-          "name": "CE",
-          "alternativeNames": "CIV"
+          "alternativeNames": "CIV",
+          "name": "CE"
         }
       ],
       "mode": "OFFLINE",
@@ -209,18 +209,18 @@
       "department": [
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
-          "name": "BCA",
-          "alternativeNames": "117"
+          "alternativeNames": "117",
+          "name": "BCA"
         },
         {
           "_id": "6a929b7d6a55f539bd3b9f5f",
-          "name": "SOP",
-          "alternativeNames": "BP,PH,PQ,PC"
+          "alternativeNames": "BP,PH,PQ,PC",
+          "name": "SOP"
         },
         {
           "_id": "6a911360d31618dba723c025",
-          "name": "FS",
-          "alternativeNames": "CS & DF,FIS,CFS,FS"
+          "alternativeNames": "CS & DF,FIS,CFS,FS",
+          "name": "FS"
         },
         {
           "_id": "6a9112d7d31618dba723c024",
@@ -228,13 +228,13 @@
         },
         {
           "_id": "6a67007924146819830da65a",
-          "name": "IOT",
-          "alternativeNames": "CSE-IOT"
+          "alternativeNames": "CSE-IOT",
+          "name": "IOT"
         },
         {
           "_id": "6a67007324146819830da659",
-          "name": "DS",
-          "alternativeNames": "CSE-DS"
+          "alternativeNames": "CSE-DS",
+          "name": "DS"
         },
         {
           "_id": "6a64785ab5c75ed0c4bdd910",
@@ -246,8 +246,8 @@
         },
         {
           "_id": "6a647839b5c75ed0c4bdd90e",
-          "name": "ME",
-          "alternativeNames": "MEC"
+          "alternativeNames": "MEC",
+          "name": "ME"
         },
         {
           "_id": "6a647830b5c75ed0c4bdd90d",
@@ -255,8 +255,8 @@
         },
         {
           "_id": "6a647829b5c75ed0c4bdd90c",
-          "name": "SOB",
-          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY",
+          "name": "SOB"
         },
         {
           "_id": "6a647820b5c75ed0c4bdd90b",
@@ -264,18 +264,18 @@
         },
         {
           "_id": "6a63368e29a814639ba8a553",
-          "name": "MS",
-          "alternativeNames": "BBA-FT-EY"
+          "alternativeNames": "BBA-FT-EY",
+          "name": "MS"
         },
         {
           "_id": "6a63366a29a814639ba8a552",
-          "name": "AIML",
-          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS",
+          "name": "AIML"
         },
         {
           "_id": "6a6335ad29a814639ba8a551",
-          "name": "Ag.E",
-          "alternativeNames": "AG"
+          "alternativeNames": "AG",
+          "name": "Ag.E"
         },
         {
           "_id": "6a6335a029a814639ba8a550",
@@ -283,13 +283,13 @@
         },
         {
           "_id": "6a63359029a814639ba8a54f",
-          "name": "CSE",
-          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC",
+          "name": "CSE"
         },
         {
           "_id": "6a63357f29a814639ba8a54e",
-          "name": "CE",
-          "alternativeNames": "CIV"
+          "alternativeNames": "CIV",
+          "name": "CE"
         }
       ],
       "mode": "OFFLINE",
@@ -383,18 +383,18 @@
       "department": [
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
-          "name": "BCA",
-          "alternativeNames": "117"
+          "alternativeNames": "117",
+          "name": "BCA"
         },
         {
           "_id": "6a929b7d6a55f539bd3b9f5f",
-          "name": "SOP",
-          "alternativeNames": "BP,PH,PQ,PC"
+          "alternativeNames": "BP,PH,PQ,PC",
+          "name": "SOP"
         },
         {
           "_id": "6a911360d31618dba723c025",
-          "name": "FS",
-          "alternativeNames": "CS & DF,FIS,CFS,FS"
+          "alternativeNames": "CS & DF,FIS,CFS,FS",
+          "name": "FS"
         },
         {
           "_id": "6a9112d7d31618dba723c024",
@@ -402,13 +402,13 @@
         },
         {
           "_id": "6a67007924146819830da65a",
-          "name": "IOT",
-          "alternativeNames": "CSE-IOT"
+          "alternativeNames": "CSE-IOT",
+          "name": "IOT"
         },
         {
           "_id": "6a67007324146819830da659",
-          "name": "DS",
-          "alternativeNames": "CSE-DS"
+          "alternativeNames": "CSE-DS",
+          "name": "DS"
         },
         {
           "_id": "6a64785ab5c75ed0c4bdd910",
@@ -420,8 +420,8 @@
         },
         {
           "_id": "6a647839b5c75ed0c4bdd90e",
-          "name": "ME",
-          "alternativeNames": "MEC"
+          "alternativeNames": "MEC",
+          "name": "ME"
         },
         {
           "_id": "6a647830b5c75ed0c4bdd90d",
@@ -429,8 +429,8 @@
         },
         {
           "_id": "6a647829b5c75ed0c4bdd90c",
-          "name": "SOB",
-          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY",
+          "name": "SOB"
         },
         {
           "_id": "6a647820b5c75ed0c4bdd90b",
@@ -438,18 +438,18 @@
         },
         {
           "_id": "6a63368e29a814639ba8a553",
-          "name": "MS",
-          "alternativeNames": "BBA-FT-EY"
+          "alternativeNames": "BBA-FT-EY",
+          "name": "MS"
         },
         {
           "_id": "6a63366a29a814639ba8a552",
-          "name": "AIML",
-          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS",
+          "name": "AIML"
         },
         {
           "_id": "6a6335ad29a814639ba8a551",
-          "name": "Ag.E",
-          "alternativeNames": "AG"
+          "alternativeNames": "AG",
+          "name": "Ag.E"
         },
         {
           "_id": "6a6335a029a814639ba8a550",
@@ -457,13 +457,13 @@
         },
         {
           "_id": "6a63359029a814639ba8a54f",
-          "name": "CSE",
-          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC",
+          "name": "CSE"
         },
         {
           "_id": "6a63357f29a814639ba8a54e",
-          "name": "CE",
-          "alternativeNames": "CIV"
+          "alternativeNames": "CIV",
+          "name": "CE"
         }
       ],
       "mode": "OFFLINE",
@@ -556,18 +556,18 @@
       "department": [
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
-          "name": "BCA",
-          "alternativeNames": "117"
+          "alternativeNames": "117",
+          "name": "BCA"
         },
         {
           "_id": "6a929b7d6a55f539bd3b9f5f",
-          "name": "SOP",
-          "alternativeNames": "BP,PH,PQ,PC"
+          "alternativeNames": "BP,PH,PQ,PC",
+          "name": "SOP"
         },
         {
           "_id": "6a911360d31618dba723c025",
-          "name": "FS",
-          "alternativeNames": "CS & DF,FIS,CFS,FS"
+          "alternativeNames": "CS & DF,FIS,CFS,FS",
+          "name": "FS"
         },
         {
           "_id": "6a9112d7d31618dba723c024",
@@ -575,13 +575,13 @@
         },
         {
           "_id": "6a67007924146819830da65a",
-          "name": "IOT",
-          "alternativeNames": "CSE-IOT"
+          "alternativeNames": "CSE-IOT",
+          "name": "IOT"
         },
         {
           "_id": "6a67007324146819830da659",
-          "name": "DS",
-          "alternativeNames": "CSE-DS"
+          "alternativeNames": "CSE-DS",
+          "name": "DS"
         },
         {
           "_id": "6a64785ab5c75ed0c4bdd910",
@@ -593,8 +593,8 @@
         },
         {
           "_id": "6a647839b5c75ed0c4bdd90e",
-          "name": "ME",
-          "alternativeNames": "MEC"
+          "alternativeNames": "MEC",
+          "name": "ME"
         },
         {
           "_id": "6a647830b5c75ed0c4bdd90d",
@@ -602,8 +602,8 @@
         },
         {
           "_id": "6a647829b5c75ed0c4bdd90c",
-          "name": "SOB",
-          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY",
+          "name": "SOB"
         },
         {
           "_id": "6a647820b5c75ed0c4bdd90b",
@@ -611,18 +611,18 @@
         },
         {
           "_id": "6a63368e29a814639ba8a553",
-          "name": "MS",
-          "alternativeNames": "BBA-FT-EY"
+          "alternativeNames": "BBA-FT-EY",
+          "name": "MS"
         },
         {
           "_id": "6a63366a29a814639ba8a552",
-          "name": "AIML",
-          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS",
+          "name": "AIML"
         },
         {
           "_id": "6a6335ad29a814639ba8a551",
-          "name": "Ag.E",
-          "alternativeNames": "AG"
+          "alternativeNames": "AG",
+          "name": "Ag.E"
         },
         {
           "_id": "6a6335a029a814639ba8a550",
@@ -630,13 +630,13 @@
         },
         {
           "_id": "6a63359029a814639ba8a54f",
-          "name": "CSE",
-          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC",
+          "name": "CSE"
         },
         {
           "_id": "6a63357f29a814639ba8a54e",
-          "name": "CE",
-          "alternativeNames": "CIV"
+          "alternativeNames": "CIV",
+          "name": "CE"
         }
       ],
       "mode": "OFFLINE",
@@ -819,18 +819,18 @@
       "department": [
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
-          "name": "BCA",
-          "alternativeNames": "117"
+          "alternativeNames": "117",
+          "name": "BCA"
         },
         {
           "_id": "6a929b7d6a55f539bd3b9f5f",
-          "name": "SOP",
-          "alternativeNames": "BP,PH,PQ,PC"
+          "alternativeNames": "BP,PH,PQ,PC",
+          "name": "SOP"
         },
         {
           "_id": "6a911360d31618dba723c025",
-          "name": "FS",
-          "alternativeNames": "CS & DF,FIS,CFS,FS"
+          "alternativeNames": "CS & DF,FIS,CFS,FS",
+          "name": "FS"
         },
         {
           "_id": "6a9112d7d31618dba723c024",
@@ -838,13 +838,13 @@
         },
         {
           "_id": "6a67007924146819830da65a",
-          "name": "IOT",
-          "alternativeNames": "CSE-IOT"
+          "alternativeNames": "CSE-IOT",
+          "name": "IOT"
         },
         {
           "_id": "6a67007324146819830da659",
-          "name": "DS",
-          "alternativeNames": "CSE-DS"
+          "alternativeNames": "CSE-DS",
+          "name": "DS"
         },
         {
           "_id": "6a64785ab5c75ed0c4bdd910",
@@ -856,8 +856,8 @@
         },
         {
           "_id": "6a647839b5c75ed0c4bdd90e",
-          "name": "ME",
-          "alternativeNames": "MEC"
+          "alternativeNames": "MEC",
+          "name": "ME"
         },
         {
           "_id": "6a647830b5c75ed0c4bdd90d",
@@ -865,8 +865,8 @@
         },
         {
           "_id": "6a647829b5c75ed0c4bdd90c",
-          "name": "SOB",
-          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY",
+          "name": "SOB"
         },
         {
           "_id": "6a647820b5c75ed0c4bdd90b",
@@ -874,18 +874,18 @@
         },
         {
           "_id": "6a63368e29a814639ba8a553",
-          "name": "MS",
-          "alternativeNames": "BBA-FT-EY"
+          "alternativeNames": "BBA-FT-EY",
+          "name": "MS"
         },
         {
           "_id": "6a63366a29a814639ba8a552",
-          "name": "AIML",
-          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS",
+          "name": "AIML"
         },
         {
           "_id": "6a6335ad29a814639ba8a551",
-          "name": "Ag.E",
-          "alternativeNames": "AG"
+          "alternativeNames": "AG",
+          "name": "Ag.E"
         },
         {
           "_id": "6a6335a029a814639ba8a550",
@@ -893,13 +893,13 @@
         },
         {
           "_id": "6a63359029a814639ba8a54f",
-          "name": "CSE",
-          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC",
+          "name": "CSE"
         },
         {
           "_id": "6a63357f29a814639ba8a54e",
-          "name": "CE",
-          "alternativeNames": "CIV"
+          "alternativeNames": "CIV",
+          "name": "CE"
         }
       ],
       "mode": "OFFLINE",
@@ -993,18 +993,18 @@
       "department": [
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
-          "name": "BCA",
-          "alternativeNames": "117"
+          "alternativeNames": "117",
+          "name": "BCA"
         },
         {
           "_id": "6a929b7d6a55f539bd3b9f5f",
-          "name": "SOP",
-          "alternativeNames": "BP,PH,PQ,PC"
+          "alternativeNames": "BP,PH,PQ,PC",
+          "name": "SOP"
         },
         {
           "_id": "6a911360d31618dba723c025",
-          "name": "FS",
-          "alternativeNames": "CS & DF,FIS,CFS,FS"
+          "alternativeNames": "CS & DF,FIS,CFS,FS",
+          "name": "FS"
         },
         {
           "_id": "6a9112d7d31618dba723c024",
@@ -1012,13 +1012,13 @@
         },
         {
           "_id": "6a67007924146819830da65a",
-          "name": "IOT",
-          "alternativeNames": "CSE-IOT"
+          "alternativeNames": "CSE-IOT",
+          "name": "IOT"
         },
         {
           "_id": "6a67007324146819830da659",
-          "name": "DS",
-          "alternativeNames": "CSE-DS"
+          "alternativeNames": "CSE-DS",
+          "name": "DS"
         },
         {
           "_id": "6a64785ab5c75ed0c4bdd910",
@@ -1030,8 +1030,8 @@
         },
         {
           "_id": "6a647839b5c75ed0c4bdd90e",
-          "name": "ME",
-          "alternativeNames": "MEC"
+          "alternativeNames": "MEC",
+          "name": "ME"
         },
         {
           "_id": "6a647830b5c75ed0c4bdd90d",
@@ -1039,8 +1039,8 @@
         },
         {
           "_id": "6a647829b5c75ed0c4bdd90c",
-          "name": "SOB",
-          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY",
+          "name": "SOB"
         },
         {
           "_id": "6a647820b5c75ed0c4bdd90b",
@@ -1048,18 +1048,18 @@
         },
         {
           "_id": "6a63368e29a814639ba8a553",
-          "name": "MS",
-          "alternativeNames": "BBA-FT-EY"
+          "alternativeNames": "BBA-FT-EY",
+          "name": "MS"
         },
         {
           "_id": "6a63366a29a814639ba8a552",
-          "name": "AIML",
-          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS",
+          "name": "AIML"
         },
         {
           "_id": "6a6335ad29a814639ba8a551",
-          "name": "Ag.E",
-          "alternativeNames": "AG"
+          "alternativeNames": "AG",
+          "name": "Ag.E"
         },
         {
           "_id": "6a6335a029a814639ba8a550",
@@ -1067,13 +1067,13 @@
         },
         {
           "_id": "6a63359029a814639ba8a54f",
-          "name": "CSE",
-          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC",
+          "name": "CSE"
         },
         {
           "_id": "6a63357f29a814639ba8a54e",
-          "name": "CE",
-          "alternativeNames": "CIV"
+          "alternativeNames": "CIV",
+          "name": "CE"
         }
       ],
       "mode": "OFFLINE",
@@ -1165,18 +1165,18 @@
       "department": [
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
-          "name": "BCA",
-          "alternativeNames": "117"
+          "alternativeNames": "117",
+          "name": "BCA"
         },
         {
           "_id": "6a929b7d6a55f539bd3b9f5f",
-          "name": "SOP",
-          "alternativeNames": "BP,PH,PQ,PC"
+          "alternativeNames": "BP,PH,PQ,PC",
+          "name": "SOP"
         },
         {
           "_id": "6a911360d31618dba723c025",
-          "name": "FS",
-          "alternativeNames": "CS & DF,FIS,CFS,FS"
+          "alternativeNames": "CS & DF,FIS,CFS,FS",
+          "name": "FS"
         },
         {
           "_id": "6a9112d7d31618dba723c024",
@@ -1184,13 +1184,13 @@
         },
         {
           "_id": "6a67007924146819830da65a",
-          "name": "IOT",
-          "alternativeNames": "CSE-IOT"
+          "alternativeNames": "CSE-IOT",
+          "name": "IOT"
         },
         {
           "_id": "6a67007324146819830da659",
-          "name": "DS",
-          "alternativeNames": "CSE-DS"
+          "alternativeNames": "CSE-DS",
+          "name": "DS"
         },
         {
           "_id": "6a64785ab5c75ed0c4bdd910",
@@ -1202,8 +1202,8 @@
         },
         {
           "_id": "6a647839b5c75ed0c4bdd90e",
-          "name": "ME",
-          "alternativeNames": "MEC"
+          "alternativeNames": "MEC",
+          "name": "ME"
         },
         {
           "_id": "6a647830b5c75ed0c4bdd90d",
@@ -1211,8 +1211,8 @@
         },
         {
           "_id": "6a647829b5c75ed0c4bdd90c",
-          "name": "SOB",
-          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY",
+          "name": "SOB"
         },
         {
           "_id": "6a647820b5c75ed0c4bdd90b",
@@ -1220,18 +1220,18 @@
         },
         {
           "_id": "6a63368e29a814639ba8a553",
-          "name": "MS",
-          "alternativeNames": "BBA-FT-EY"
+          "alternativeNames": "BBA-FT-EY",
+          "name": "MS"
         },
         {
           "_id": "6a63366a29a814639ba8a552",
-          "name": "AIML",
-          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS",
+          "name": "AIML"
         },
         {
           "_id": "6a6335ad29a814639ba8a551",
-          "name": "Ag.E",
-          "alternativeNames": "AG"
+          "alternativeNames": "AG",
+          "name": "Ag.E"
         },
         {
           "_id": "6a6335a029a814639ba8a550",
@@ -1239,13 +1239,13 @@
         },
         {
           "_id": "6a63359029a814639ba8a54f",
-          "name": "CSE",
-          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC",
+          "name": "CSE"
         },
         {
           "_id": "6a63357f29a814639ba8a54e",
-          "name": "CE",
-          "alternativeNames": "CIV"
+          "alternativeNames": "CIV",
+          "name": "CE"
         }
       ],
       "mode": "OFFLINE",
@@ -1339,18 +1339,18 @@
       "department": [
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
-          "name": "BCA",
-          "alternativeNames": "117"
+          "alternativeNames": "117",
+          "name": "BCA"
         },
         {
           "_id": "6a929b7d6a55f539bd3b9f5f",
-          "name": "SOP",
-          "alternativeNames": "BP,PH,PQ,PC"
+          "alternativeNames": "BP,PH,PQ,PC",
+          "name": "SOP"
         },
         {
           "_id": "6a911360d31618dba723c025",
-          "name": "FS",
-          "alternativeNames": "CS & DF,FIS,CFS,FS"
+          "alternativeNames": "CS & DF,FIS,CFS,FS",
+          "name": "FS"
         },
         {
           "_id": "6a9112d7d31618dba723c024",
@@ -1358,13 +1358,13 @@
         },
         {
           "_id": "6a67007924146819830da65a",
-          "name": "IOT",
-          "alternativeNames": "CSE-IOT"
+          "alternativeNames": "CSE-IOT",
+          "name": "IOT"
         },
         {
           "_id": "6a67007324146819830da659",
-          "name": "DS",
-          "alternativeNames": "CSE-DS"
+          "alternativeNames": "CSE-DS",
+          "name": "DS"
         },
         {
           "_id": "6a64785ab5c75ed0c4bdd910",
@@ -1376,8 +1376,8 @@
         },
         {
           "_id": "6a647839b5c75ed0c4bdd90e",
-          "name": "ME",
-          "alternativeNames": "MEC"
+          "alternativeNames": "MEC",
+          "name": "ME"
         },
         {
           "_id": "6a647830b5c75ed0c4bdd90d",
@@ -1385,8 +1385,8 @@
         },
         {
           "_id": "6a647829b5c75ed0c4bdd90c",
-          "name": "SOB",
-          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY",
+          "name": "SOB"
         },
         {
           "_id": "6a647820b5c75ed0c4bdd90b",
@@ -1394,18 +1394,18 @@
         },
         {
           "_id": "6a63368e29a814639ba8a553",
-          "name": "MS",
-          "alternativeNames": "BBA-FT-EY"
+          "alternativeNames": "BBA-FT-EY",
+          "name": "MS"
         },
         {
           "_id": "6a63366a29a814639ba8a552",
-          "name": "AIML",
-          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS",
+          "name": "AIML"
         },
         {
           "_id": "6a6335ad29a814639ba8a551",
-          "name": "Ag.E",
-          "alternativeNames": "AG"
+          "alternativeNames": "AG",
+          "name": "Ag.E"
         },
         {
           "_id": "6a6335a029a814639ba8a550",
@@ -1413,13 +1413,13 @@
         },
         {
           "_id": "6a63359029a814639ba8a54f",
-          "name": "CSE",
-          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC",
+          "name": "CSE"
         },
         {
           "_id": "6a63357f29a814639ba8a54e",
-          "name": "CE",
-          "alternativeNames": "CIV"
+          "alternativeNames": "CIV",
+          "name": "CE"
         }
       ],
       "mode": "OFFLINE",
@@ -1512,18 +1512,18 @@
       "department": [
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
-          "name": "BCA",
-          "alternativeNames": "117"
+          "alternativeNames": "117",
+          "name": "BCA"
         },
         {
           "_id": "6a929b7d6a55f539bd3b9f5f",
-          "name": "SOP",
-          "alternativeNames": "BP,PH,PQ,PC"
+          "alternativeNames": "BP,PH,PQ,PC",
+          "name": "SOP"
         },
         {
           "_id": "6a911360d31618dba723c025",
-          "name": "FS",
-          "alternativeNames": "CS & DF,FIS,CFS,FS"
+          "alternativeNames": "CS & DF,FIS,CFS,FS",
+          "name": "FS"
         },
         {
           "_id": "6a9112d7d31618dba723c024",
@@ -1531,13 +1531,13 @@
         },
         {
           "_id": "6a67007924146819830da65a",
-          "name": "IOT",
-          "alternativeNames": "CSE-IOT"
+          "alternativeNames": "CSE-IOT",
+          "name": "IOT"
         },
         {
           "_id": "6a67007324146819830da659",
-          "name": "DS",
-          "alternativeNames": "CSE-DS"
+          "alternativeNames": "CSE-DS",
+          "name": "DS"
         },
         {
           "_id": "6a64785ab5c75ed0c4bdd910",
@@ -1549,8 +1549,8 @@
         },
         {
           "_id": "6a647839b5c75ed0c4bdd90e",
-          "name": "ME",
-          "alternativeNames": "MEC"
+          "alternativeNames": "MEC",
+          "name": "ME"
         },
         {
           "_id": "6a647830b5c75ed0c4bdd90d",
@@ -1558,8 +1558,8 @@
         },
         {
           "_id": "6a647829b5c75ed0c4bdd90c",
-          "name": "SOB",
-          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY",
+          "name": "SOB"
         },
         {
           "_id": "6a647820b5c75ed0c4bdd90b",
@@ -1567,18 +1567,18 @@
         },
         {
           "_id": "6a63368e29a814639ba8a553",
-          "name": "MS",
-          "alternativeNames": "BBA-FT-EY"
+          "alternativeNames": "BBA-FT-EY",
+          "name": "MS"
         },
         {
           "_id": "6a63366a29a814639ba8a552",
-          "name": "AIML",
-          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS",
+          "name": "AIML"
         },
         {
           "_id": "6a6335ad29a814639ba8a551",
-          "name": "Ag.E",
-          "alternativeNames": "AG"
+          "alternativeNames": "AG",
+          "name": "Ag.E"
         },
         {
           "_id": "6a6335a029a814639ba8a550",
@@ -1586,13 +1586,13 @@
         },
         {
           "_id": "6a63359029a814639ba8a54f",
-          "name": "CSE",
-          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC",
+          "name": "CSE"
         },
         {
           "_id": "6a63357f29a814639ba8a54e",
-          "name": "CE",
-          "alternativeNames": "CIV"
+          "alternativeNames": "CIV",
+          "name": "CE"
         }
       ],
       "mode": "OFFLINE",
@@ -1685,18 +1685,18 @@
       "department": [
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
-          "name": "BCA",
-          "alternativeNames": "117"
+          "alternativeNames": "117",
+          "name": "BCA"
         },
         {
           "_id": "6a929b7d6a55f539bd3b9f5f",
-          "name": "SOP",
-          "alternativeNames": "BP,PH,PQ,PC"
+          "alternativeNames": "BP,PH,PQ,PC",
+          "name": "SOP"
         },
         {
           "_id": "6a911360d31618dba723c025",
-          "name": "FS",
-          "alternativeNames": "CS & DF,FIS,CFS,FS"
+          "alternativeNames": "CS & DF,FIS,CFS,FS",
+          "name": "FS"
         },
         {
           "_id": "6a9112d7d31618dba723c024",
@@ -1704,13 +1704,13 @@
         },
         {
           "_id": "6a67007924146819830da65a",
-          "name": "IOT",
-          "alternativeNames": "CSE-IOT"
+          "alternativeNames": "CSE-IOT",
+          "name": "IOT"
         },
         {
           "_id": "6a67007324146819830da659",
-          "name": "DS",
-          "alternativeNames": "CSE-DS"
+          "alternativeNames": "CSE-DS",
+          "name": "DS"
         },
         {
           "_id": "6a64785ab5c75ed0c4bdd910",
@@ -1722,8 +1722,8 @@
         },
         {
           "_id": "6a647839b5c75ed0c4bdd90e",
-          "name": "ME",
-          "alternativeNames": "MEC"
+          "alternativeNames": "MEC",
+          "name": "ME"
         },
         {
           "_id": "6a647830b5c75ed0c4bdd90d",
@@ -1731,8 +1731,8 @@
         },
         {
           "_id": "6a647829b5c75ed0c4bdd90c",
-          "name": "SOB",
-          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY",
+          "name": "SOB"
         },
         {
           "_id": "6a647820b5c75ed0c4bdd90b",
@@ -1740,18 +1740,18 @@
         },
         {
           "_id": "6a63368e29a814639ba8a553",
-          "name": "MS",
-          "alternativeNames": "BBA-FT-EY"
+          "alternativeNames": "BBA-FT-EY",
+          "name": "MS"
         },
         {
           "_id": "6a63366a29a814639ba8a552",
-          "name": "AIML",
-          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS",
+          "name": "AIML"
         },
         {
           "_id": "6a6335ad29a814639ba8a551",
-          "name": "Ag.E",
-          "alternativeNames": "AG"
+          "alternativeNames": "AG",
+          "name": "Ag.E"
         },
         {
           "_id": "6a6335a029a814639ba8a550",
@@ -1759,13 +1759,13 @@
         },
         {
           "_id": "6a63359029a814639ba8a54f",
-          "name": "CSE",
-          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC",
+          "name": "CSE"
         },
         {
           "_id": "6a63357f29a814639ba8a54e",
-          "name": "CE",
-          "alternativeNames": "CIV"
+          "alternativeNames": "CIV",
+          "name": "CE"
         }
       ],
       "mode": "OFFLINE",
@@ -1816,7 +1816,7 @@
         "key": "1796988240777-cef293f7-Split-Scene_Athletics_Sprint_Showdown.png"
       },
       "capacity": 100,
-      "registrationCount": 8,
+      "registrationCount": 10,
       "status": "PUBLISHED",
       "createdAt": "2026-11-16T05:18:19.408Z",
       "genderCategories": [
@@ -1850,18 +1850,18 @@
       "department": [
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
-          "name": "BCA",
-          "alternativeNames": "117"
+          "alternativeNames": "117",
+          "name": "BCA"
         },
         {
           "_id": "6a929b7d6a55f539bd3b9f5f",
-          "name": "SOP",
-          "alternativeNames": "BP,PH,PQ,PC"
+          "alternativeNames": "BP,PH,PQ,PC",
+          "name": "SOP"
         },
         {
           "_id": "6a911360d31618dba723c025",
-          "name": "FS",
-          "alternativeNames": "CS & DF,FIS,CFS,FS"
+          "alternativeNames": "CS & DF,FIS,CFS,FS",
+          "name": "FS"
         },
         {
           "_id": "6a9112d7d31618dba723c024",
@@ -1869,13 +1869,13 @@
         },
         {
           "_id": "6a67007924146819830da65a",
-          "name": "IOT",
-          "alternativeNames": "CSE-IOT"
+          "alternativeNames": "CSE-IOT",
+          "name": "IOT"
         },
         {
           "_id": "6a67007324146819830da659",
-          "name": "DS",
-          "alternativeNames": "CSE-DS"
+          "alternativeNames": "CSE-DS",
+          "name": "DS"
         },
         {
           "_id": "6a64785ab5c75ed0c4bdd910",
@@ -1887,8 +1887,8 @@
         },
         {
           "_id": "6a647839b5c75ed0c4bdd90e",
-          "name": "ME",
-          "alternativeNames": "MEC"
+          "alternativeNames": "MEC",
+          "name": "ME"
         },
         {
           "_id": "6a647830b5c75ed0c4bdd90d",
@@ -1896,8 +1896,8 @@
         },
         {
           "_id": "6a647829b5c75ed0c4bdd90c",
-          "name": "SOB",
-          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY",
+          "name": "SOB"
         },
         {
           "_id": "6a647820b5c75ed0c4bdd90b",
@@ -1905,18 +1905,18 @@
         },
         {
           "_id": "6a63368e29a814639ba8a553",
-          "name": "MS",
-          "alternativeNames": "BBA-FT-EY"
+          "alternativeNames": "BBA-FT-EY",
+          "name": "MS"
         },
         {
           "_id": "6a63366a29a814639ba8a552",
-          "name": "AIML",
-          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS",
+          "name": "AIML"
         },
         {
           "_id": "6a6335ad29a814639ba8a551",
-          "name": "Ag.E",
-          "alternativeNames": "AG"
+          "alternativeNames": "AG",
+          "name": "Ag.E"
         },
         {
           "_id": "6a6335a029a814639ba8a550",
@@ -1924,13 +1924,13 @@
         },
         {
           "_id": "6a63359029a814639ba8a54f",
-          "name": "CSE",
-          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC",
+          "name": "CSE"
         },
         {
           "_id": "6a63357f29a814639ba8a54e",
-          "name": "CE",
-          "alternativeNames": "CIV"
+          "alternativeNames": "CIV",
+          "name": "CE"
         }
       ],
       "mode": "OFFLINE",
@@ -1981,7 +1981,7 @@
         "key": "1796988306228-55caa795-Split-Scene_Athletics_Relay_Handoff.png"
       },
       "capacity": 100,
-      "registrationCount": 2,
+      "registrationCount": 3,
       "status": "PUBLISHED",
       "createdAt": "2026-12-01T10:11:06.188Z",
       "genderCategories": [
@@ -2015,18 +2015,18 @@
       "department": [
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
-          "name": "BCA",
-          "alternativeNames": "117"
+          "alternativeNames": "117",
+          "name": "BCA"
         },
         {
           "_id": "6a929b7d6a55f539bd3b9f5f",
-          "name": "SOP",
-          "alternativeNames": "BP,PH,PQ,PC"
+          "alternativeNames": "BP,PH,PQ,PC",
+          "name": "SOP"
         },
         {
           "_id": "6a911360d31618dba723c025",
-          "name": "FS",
-          "alternativeNames": "CS & DF,FIS,CFS,FS"
+          "alternativeNames": "CS & DF,FIS,CFS,FS",
+          "name": "FS"
         },
         {
           "_id": "6a9112d7d31618dba723c024",
@@ -2034,13 +2034,13 @@
         },
         {
           "_id": "6a67007924146819830da65a",
-          "name": "IOT",
-          "alternativeNames": "CSE-IOT"
+          "alternativeNames": "CSE-IOT",
+          "name": "IOT"
         },
         {
           "_id": "6a67007324146819830da659",
-          "name": "DS",
-          "alternativeNames": "CSE-DS"
+          "alternativeNames": "CSE-DS",
+          "name": "DS"
         },
         {
           "_id": "6a64785ab5c75ed0c4bdd910",
@@ -2052,8 +2052,8 @@
         },
         {
           "_id": "6a647839b5c75ed0c4bdd90e",
-          "name": "ME",
-          "alternativeNames": "MEC"
+          "alternativeNames": "MEC",
+          "name": "ME"
         },
         {
           "_id": "6a647830b5c75ed0c4bdd90d",
@@ -2061,8 +2061,8 @@
         },
         {
           "_id": "6a647829b5c75ed0c4bdd90c",
-          "name": "SOB",
-          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY",
+          "name": "SOB"
         },
         {
           "_id": "6a647820b5c75ed0c4bdd90b",
@@ -2070,18 +2070,18 @@
         },
         {
           "_id": "6a63368e29a814639ba8a553",
-          "name": "MS",
-          "alternativeNames": "BBA-FT-EY"
+          "alternativeNames": "BBA-FT-EY",
+          "name": "MS"
         },
         {
           "_id": "6a63366a29a814639ba8a552",
-          "name": "AIML",
-          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS",
+          "name": "AIML"
         },
         {
           "_id": "6a6335ad29a814639ba8a551",
-          "name": "Ag.E",
-          "alternativeNames": "AG"
+          "alternativeNames": "AG",
+          "name": "Ag.E"
         },
         {
           "_id": "6a6335a029a814639ba8a550",
@@ -2089,13 +2089,13 @@
         },
         {
           "_id": "6a63359029a814639ba8a54f",
-          "name": "CSE",
-          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC",
+          "name": "CSE"
         },
         {
           "_id": "6a63357f29a814639ba8a54e",
-          "name": "CE",
-          "alternativeNames": "CIV"
+          "alternativeNames": "CIV",
+          "name": "CE"
         }
       ],
       "mode": "OFFLINE",
@@ -2146,7 +2146,7 @@
         "key": "1796986397514-c8897396-Dynamic_Track_and_Field_Duo.png"
       },
       "capacity": 100,
-      "registrationCount": 5,
+      "registrationCount": 6,
       "status": "PUBLISHED",
       "createdAt": "2026-12-01T10:58:44.037Z",
       "genderCategories": [
@@ -2179,18 +2179,18 @@
       "department": [
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
-          "name": "BCA",
-          "alternativeNames": "117"
+          "alternativeNames": "117",
+          "name": "BCA"
         },
         {
           "_id": "6a929b7d6a55f539bd3b9f5f",
-          "name": "SOP",
-          "alternativeNames": "BP,PH,PQ,PC"
+          "alternativeNames": "BP,PH,PQ,PC",
+          "name": "SOP"
         },
         {
           "_id": "6a911360d31618dba723c025",
-          "name": "FS",
-          "alternativeNames": "CS & DF,FIS,CFS,FS"
+          "alternativeNames": "CS & DF,FIS,CFS,FS",
+          "name": "FS"
         },
         {
           "_id": "6a9112d7d31618dba723c024",
@@ -2198,13 +2198,13 @@
         },
         {
           "_id": "6a67007924146819830da65a",
-          "name": "IOT",
-          "alternativeNames": "CSE-IOT"
+          "alternativeNames": "CSE-IOT",
+          "name": "IOT"
         },
         {
           "_id": "6a67007324146819830da659",
-          "name": "DS",
-          "alternativeNames": "CSE-DS"
+          "alternativeNames": "CSE-DS",
+          "name": "DS"
         },
         {
           "_id": "6a64785ab5c75ed0c4bdd910",
@@ -2216,8 +2216,8 @@
         },
         {
           "_id": "6a647839b5c75ed0c4bdd90e",
-          "name": "ME",
-          "alternativeNames": "MEC"
+          "alternativeNames": "MEC",
+          "name": "ME"
         },
         {
           "_id": "6a647830b5c75ed0c4bdd90d",
@@ -2225,8 +2225,8 @@
         },
         {
           "_id": "6a647829b5c75ed0c4bdd90c",
-          "name": "SOB",
-          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY",
+          "name": "SOB"
         },
         {
           "_id": "6a647820b5c75ed0c4bdd90b",
@@ -2234,18 +2234,18 @@
         },
         {
           "_id": "6a63368e29a814639ba8a553",
-          "name": "MS",
-          "alternativeNames": "BBA-FT-EY"
+          "alternativeNames": "BBA-FT-EY",
+          "name": "MS"
         },
         {
           "_id": "6a63366a29a814639ba8a552",
-          "name": "AIML",
-          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS",
+          "name": "AIML"
         },
         {
           "_id": "6a6335ad29a814639ba8a551",
-          "name": "Ag.E",
-          "alternativeNames": "AG"
+          "alternativeNames": "AG",
+          "name": "Ag.E"
         },
         {
           "_id": "6a6335a029a814639ba8a550",
@@ -2253,13 +2253,13 @@
         },
         {
           "_id": "6a63359029a814639ba8a54f",
-          "name": "CSE",
-          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC",
+          "name": "CSE"
         },
         {
           "_id": "6a63357f29a814639ba8a54e",
-          "name": "CE",
-          "alternativeNames": "CIV"
+          "alternativeNames": "CIV",
+          "name": "CE"
         }
       ],
       "mode": "OFFLINE",
@@ -2343,18 +2343,18 @@
       "department": [
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
-          "name": "BCA",
-          "alternativeNames": "117"
+          "alternativeNames": "117",
+          "name": "BCA"
         },
         {
           "_id": "6a929b7d6a55f539bd3b9f5f",
-          "name": "SOP",
-          "alternativeNames": "BP,PH,PQ,PC"
+          "alternativeNames": "BP,PH,PQ,PC",
+          "name": "SOP"
         },
         {
           "_id": "6a911360d31618dba723c025",
-          "name": "FS",
-          "alternativeNames": "CS & DF,FIS,CFS,FS"
+          "alternativeNames": "CS & DF,FIS,CFS,FS",
+          "name": "FS"
         },
         {
           "_id": "6a9112d7d31618dba723c024",
@@ -2362,13 +2362,13 @@
         },
         {
           "_id": "6a67007924146819830da65a",
-          "name": "IOT",
-          "alternativeNames": "CSE-IOT"
+          "alternativeNames": "CSE-IOT",
+          "name": "IOT"
         },
         {
           "_id": "6a67007324146819830da659",
-          "name": "DS",
-          "alternativeNames": "CSE-DS"
+          "alternativeNames": "CSE-DS",
+          "name": "DS"
         },
         {
           "_id": "6a64785ab5c75ed0c4bdd910",
@@ -2380,8 +2380,8 @@
         },
         {
           "_id": "6a647839b5c75ed0c4bdd90e",
-          "name": "ME",
-          "alternativeNames": "MEC"
+          "alternativeNames": "MEC",
+          "name": "ME"
         },
         {
           "_id": "6a647830b5c75ed0c4bdd90d",
@@ -2389,8 +2389,8 @@
         },
         {
           "_id": "6a647829b5c75ed0c4bdd90c",
-          "name": "SOB",
-          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY",
+          "name": "SOB"
         },
         {
           "_id": "6a647820b5c75ed0c4bdd90b",
@@ -2398,18 +2398,18 @@
         },
         {
           "_id": "6a63368e29a814639ba8a553",
-          "name": "MS",
-          "alternativeNames": "BBA-FT-EY"
+          "alternativeNames": "BBA-FT-EY",
+          "name": "MS"
         },
         {
           "_id": "6a63366a29a814639ba8a552",
-          "name": "AIML",
-          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS",
+          "name": "AIML"
         },
         {
           "_id": "6a6335ad29a814639ba8a551",
-          "name": "Ag.E",
-          "alternativeNames": "AG"
+          "alternativeNames": "AG",
+          "name": "Ag.E"
         },
         {
           "_id": "6a6335a029a814639ba8a550",
@@ -2417,13 +2417,13 @@
         },
         {
           "_id": "6a63359029a814639ba8a54f",
-          "name": "CSE",
-          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC",
+          "name": "CSE"
         },
         {
           "_id": "6a63357f29a814639ba8a54e",
-          "name": "CE",
-          "alternativeNames": "CIV"
+          "alternativeNames": "CIV",
+          "name": "CE"
         }
       ],
       "mode": "OFFLINE",
@@ -2507,18 +2507,18 @@
       "department": [
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
-          "name": "BCA",
-          "alternativeNames": "117"
+          "alternativeNames": "117",
+          "name": "BCA"
         },
         {
           "_id": "6a929b7d6a55f539bd3b9f5f",
-          "name": "SOP",
-          "alternativeNames": "BP,PH,PQ,PC"
+          "alternativeNames": "BP,PH,PQ,PC",
+          "name": "SOP"
         },
         {
           "_id": "6a911360d31618dba723c025",
-          "name": "FS",
-          "alternativeNames": "CS & DF,FIS,CFS,FS"
+          "alternativeNames": "CS & DF,FIS,CFS,FS",
+          "name": "FS"
         },
         {
           "_id": "6a9112d7d31618dba723c024",
@@ -2526,13 +2526,13 @@
         },
         {
           "_id": "6a67007924146819830da65a",
-          "name": "IOT",
-          "alternativeNames": "CSE-IOT"
+          "alternativeNames": "CSE-IOT",
+          "name": "IOT"
         },
         {
           "_id": "6a67007324146819830da659",
-          "name": "DS",
-          "alternativeNames": "CSE-DS"
+          "alternativeNames": "CSE-DS",
+          "name": "DS"
         },
         {
           "_id": "6a64785ab5c75ed0c4bdd910",
@@ -2544,8 +2544,8 @@
         },
         {
           "_id": "6a647839b5c75ed0c4bdd90e",
-          "name": "ME",
-          "alternativeNames": "MEC"
+          "alternativeNames": "MEC",
+          "name": "ME"
         },
         {
           "_id": "6a647830b5c75ed0c4bdd90d",
@@ -2553,8 +2553,8 @@
         },
         {
           "_id": "6a647829b5c75ed0c4bdd90c",
-          "name": "SOB",
-          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY",
+          "name": "SOB"
         },
         {
           "_id": "6a647820b5c75ed0c4bdd90b",
@@ -2562,18 +2562,18 @@
         },
         {
           "_id": "6a63368e29a814639ba8a553",
-          "name": "MS",
-          "alternativeNames": "BBA-FT-EY"
+          "alternativeNames": "BBA-FT-EY",
+          "name": "MS"
         },
         {
           "_id": "6a63366a29a814639ba8a552",
-          "name": "AIML",
-          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS",
+          "name": "AIML"
         },
         {
           "_id": "6a6335ad29a814639ba8a551",
-          "name": "Ag.E",
-          "alternativeNames": "AG"
+          "alternativeNames": "AG",
+          "name": "Ag.E"
         },
         {
           "_id": "6a6335a029a814639ba8a550",
@@ -2581,13 +2581,13 @@
         },
         {
           "_id": "6a63359029a814639ba8a54f",
-          "name": "CSE",
-          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC",
+          "name": "CSE"
         },
         {
           "_id": "6a63357f29a814639ba8a54e",
-          "name": "CE",
-          "alternativeNames": "CIV"
+          "alternativeNames": "CIV",
+          "name": "CE"
         }
       ],
       "mode": "OFFLINE",
@@ -2672,18 +2672,18 @@
       "department": [
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
-          "name": "BCA",
-          "alternativeNames": "117"
+          "alternativeNames": "117",
+          "name": "BCA"
         },
         {
           "_id": "6a929b7d6a55f539bd3b9f5f",
-          "name": "SOP",
-          "alternativeNames": "BP,PH,PQ,PC"
+          "alternativeNames": "BP,PH,PQ,PC",
+          "name": "SOP"
         },
         {
           "_id": "6a911360d31618dba723c025",
-          "name": "FS",
-          "alternativeNames": "CS & DF,FIS,CFS,FS"
+          "alternativeNames": "CS & DF,FIS,CFS,FS",
+          "name": "FS"
         },
         {
           "_id": "6a9112d7d31618dba723c024",
@@ -2691,13 +2691,13 @@
         },
         {
           "_id": "6a67007924146819830da65a",
-          "name": "IOT",
-          "alternativeNames": "CSE-IOT"
+          "alternativeNames": "CSE-IOT",
+          "name": "IOT"
         },
         {
           "_id": "6a67007324146819830da659",
-          "name": "DS",
-          "alternativeNames": "CSE-DS"
+          "alternativeNames": "CSE-DS",
+          "name": "DS"
         },
         {
           "_id": "6a64785ab5c75ed0c4bdd910",
@@ -2709,8 +2709,8 @@
         },
         {
           "_id": "6a647839b5c75ed0c4bdd90e",
-          "name": "ME",
-          "alternativeNames": "MEC"
+          "alternativeNames": "MEC",
+          "name": "ME"
         },
         {
           "_id": "6a647830b5c75ed0c4bdd90d",
@@ -2718,8 +2718,8 @@
         },
         {
           "_id": "6a647829b5c75ed0c4bdd90c",
-          "name": "SOB",
-          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY",
+          "name": "SOB"
         },
         {
           "_id": "6a647820b5c75ed0c4bdd90b",
@@ -2727,18 +2727,18 @@
         },
         {
           "_id": "6a63368e29a814639ba8a553",
-          "name": "MS",
-          "alternativeNames": "BBA-FT-EY"
+          "alternativeNames": "BBA-FT-EY",
+          "name": "MS"
         },
         {
           "_id": "6a63366a29a814639ba8a552",
-          "name": "AIML",
-          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS",
+          "name": "AIML"
         },
         {
           "_id": "6a6335ad29a814639ba8a551",
-          "name": "Ag.E",
-          "alternativeNames": "AG"
+          "alternativeNames": "AG",
+          "name": "Ag.E"
         },
         {
           "_id": "6a6335a029a814639ba8a550",
@@ -2746,13 +2746,13 @@
         },
         {
           "_id": "6a63359029a814639ba8a54f",
-          "name": "CSE",
-          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC",
+          "name": "CSE"
         },
         {
           "_id": "6a63357f29a814639ba8a54e",
-          "name": "CE",
-          "alternativeNames": "CIV"
+          "alternativeNames": "CIV",
+          "name": "CE"
         }
       ],
       "mode": "OFFLINE",
@@ -2837,18 +2837,18 @@
       "department": [
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
-          "name": "BCA",
-          "alternativeNames": "117"
+          "alternativeNames": "117",
+          "name": "BCA"
         },
         {
           "_id": "6a929b7d6a55f539bd3b9f5f",
-          "name": "SOP",
-          "alternativeNames": "BP,PH,PQ,PC"
+          "alternativeNames": "BP,PH,PQ,PC",
+          "name": "SOP"
         },
         {
           "_id": "6a911360d31618dba723c025",
-          "name": "FS",
-          "alternativeNames": "CS & DF,FIS,CFS,FS"
+          "alternativeNames": "CS & DF,FIS,CFS,FS",
+          "name": "FS"
         },
         {
           "_id": "6a9112d7d31618dba723c024",
@@ -2856,13 +2856,13 @@
         },
         {
           "_id": "6a67007924146819830da65a",
-          "name": "IOT",
-          "alternativeNames": "CSE-IOT"
+          "alternativeNames": "CSE-IOT",
+          "name": "IOT"
         },
         {
           "_id": "6a67007324146819830da659",
-          "name": "DS",
-          "alternativeNames": "CSE-DS"
+          "alternativeNames": "CSE-DS",
+          "name": "DS"
         },
         {
           "_id": "6a64785ab5c75ed0c4bdd910",
@@ -2874,8 +2874,8 @@
         },
         {
           "_id": "6a647839b5c75ed0c4bdd90e",
-          "name": "ME",
-          "alternativeNames": "MEC"
+          "alternativeNames": "MEC",
+          "name": "ME"
         },
         {
           "_id": "6a647830b5c75ed0c4bdd90d",
@@ -2883,8 +2883,8 @@
         },
         {
           "_id": "6a647829b5c75ed0c4bdd90c",
-          "name": "SOB",
-          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY",
+          "name": "SOB"
         },
         {
           "_id": "6a647820b5c75ed0c4bdd90b",
@@ -2892,18 +2892,18 @@
         },
         {
           "_id": "6a63368e29a814639ba8a553",
-          "name": "MS",
-          "alternativeNames": "BBA-FT-EY"
+          "alternativeNames": "BBA-FT-EY",
+          "name": "MS"
         },
         {
           "_id": "6a63366a29a814639ba8a552",
-          "name": "AIML",
-          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS",
+          "name": "AIML"
         },
         {
           "_id": "6a6335ad29a814639ba8a551",
-          "name": "Ag.E",
-          "alternativeNames": "AG"
+          "alternativeNames": "AG",
+          "name": "Ag.E"
         },
         {
           "_id": "6a6335a029a814639ba8a550",
@@ -2911,13 +2911,13 @@
         },
         {
           "_id": "6a63359029a814639ba8a54f",
-          "name": "CSE",
-          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC",
+          "name": "CSE"
         },
         {
           "_id": "6a63357f29a814639ba8a54e",
-          "name": "CE",
-          "alternativeNames": "CIV"
+          "alternativeNames": "CIV",
+          "name": "CE"
         }
       ],
       "mode": "OFFLINE",
@@ -2973,7 +2973,7 @@
         "key": "1796987184563-7e891934-Split_Kho-Kho_Showdown__Women_and_Men.png"
       },
       "capacity": 100,
-      "registrationCount": 1,
+      "registrationCount": 3,
       "status": "PUBLISHED",
       "createdAt": "2026-12-03T09:47:55.297Z",
       "sortOrder": 8
@@ -3002,18 +3002,18 @@
       "department": [
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
-          "name": "BCA",
-          "alternativeNames": "117"
+          "alternativeNames": "117",
+          "name": "BCA"
         },
         {
           "_id": "6a929b7d6a55f539bd3b9f5f",
-          "name": "SOP",
-          "alternativeNames": "BP,PH,PQ,PC"
+          "alternativeNames": "BP,PH,PQ,PC",
+          "name": "SOP"
         },
         {
           "_id": "6a911360d31618dba723c025",
-          "name": "FS",
-          "alternativeNames": "CS & DF,FIS,CFS,FS"
+          "alternativeNames": "CS & DF,FIS,CFS,FS",
+          "name": "FS"
         },
         {
           "_id": "6a9112d7d31618dba723c024",
@@ -3021,13 +3021,13 @@
         },
         {
           "_id": "6a67007924146819830da65a",
-          "name": "IOT",
-          "alternativeNames": "CSE-IOT"
+          "alternativeNames": "CSE-IOT",
+          "name": "IOT"
         },
         {
           "_id": "6a67007324146819830da659",
-          "name": "DS",
-          "alternativeNames": "CSE-DS"
+          "alternativeNames": "CSE-DS",
+          "name": "DS"
         },
         {
           "_id": "6a64785ab5c75ed0c4bdd910",
@@ -3039,8 +3039,8 @@
         },
         {
           "_id": "6a647839b5c75ed0c4bdd90e",
-          "name": "ME",
-          "alternativeNames": "MEC"
+          "alternativeNames": "MEC",
+          "name": "ME"
         },
         {
           "_id": "6a647830b5c75ed0c4bdd90d",
@@ -3048,8 +3048,8 @@
         },
         {
           "_id": "6a647829b5c75ed0c4bdd90c",
-          "name": "SOB",
-          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY",
+          "name": "SOB"
         },
         {
           "_id": "6a647820b5c75ed0c4bdd90b",
@@ -3057,18 +3057,18 @@
         },
         {
           "_id": "6a63368e29a814639ba8a553",
-          "name": "MS",
-          "alternativeNames": "BBA-FT-EY"
+          "alternativeNames": "BBA-FT-EY",
+          "name": "MS"
         },
         {
           "_id": "6a63366a29a814639ba8a552",
-          "name": "AIML",
-          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS",
+          "name": "AIML"
         },
         {
           "_id": "6a6335ad29a814639ba8a551",
-          "name": "Ag.E",
-          "alternativeNames": "AG"
+          "alternativeNames": "AG",
+          "name": "Ag.E"
         },
         {
           "_id": "6a6335a029a814639ba8a550",
@@ -3076,13 +3076,13 @@
         },
         {
           "_id": "6a63359029a814639ba8a54f",
-          "name": "CSE",
-          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC",
+          "name": "CSE"
         },
         {
           "_id": "6a63357f29a814639ba8a54e",
-          "name": "CE",
-          "alternativeNames": "CIV"
+          "alternativeNames": "CIV",
+          "name": "CE"
         }
       ],
       "mode": "OFFLINE",
@@ -3166,18 +3166,18 @@
       "department": [
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
-          "name": "BCA",
-          "alternativeNames": "117"
+          "alternativeNames": "117",
+          "name": "BCA"
         },
         {
           "_id": "6a929b7d6a55f539bd3b9f5f",
-          "name": "SOP",
-          "alternativeNames": "BP,PH,PQ,PC"
+          "alternativeNames": "BP,PH,PQ,PC",
+          "name": "SOP"
         },
         {
           "_id": "6a911360d31618dba723c025",
-          "name": "FS",
-          "alternativeNames": "CS & DF,FIS,CFS,FS"
+          "alternativeNames": "CS & DF,FIS,CFS,FS",
+          "name": "FS"
         },
         {
           "_id": "6a9112d7d31618dba723c024",
@@ -3185,13 +3185,13 @@
         },
         {
           "_id": "6a67007924146819830da65a",
-          "name": "IOT",
-          "alternativeNames": "CSE-IOT"
+          "alternativeNames": "CSE-IOT",
+          "name": "IOT"
         },
         {
           "_id": "6a67007324146819830da659",
-          "name": "DS",
-          "alternativeNames": "CSE-DS"
+          "alternativeNames": "CSE-DS",
+          "name": "DS"
         },
         {
           "_id": "6a64785ab5c75ed0c4bdd910",
@@ -3203,8 +3203,8 @@
         },
         {
           "_id": "6a647839b5c75ed0c4bdd90e",
-          "name": "ME",
-          "alternativeNames": "MEC"
+          "alternativeNames": "MEC",
+          "name": "ME"
         },
         {
           "_id": "6a647830b5c75ed0c4bdd90d",
@@ -3212,8 +3212,8 @@
         },
         {
           "_id": "6a647829b5c75ed0c4bdd90c",
-          "name": "SOB",
-          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY"
+          "alternativeNames": "BA,BBA,BBA(DM),IMB,MB,MBA,BBA-BA-KPM,BBA-GF-PWC,BBA-Deloit,BBA-HCM-RV,BBA-FT-EY",
+          "name": "SOB"
         },
         {
           "_id": "6a647820b5c75ed0c4bdd90b",
@@ -3221,18 +3221,18 @@
         },
         {
           "_id": "6a63368e29a814639ba8a553",
-          "name": "MS",
-          "alternativeNames": "BBA-FT-EY"
+          "alternativeNames": "BBA-FT-EY",
+          "name": "MS"
         },
         {
           "_id": "6a63366a29a814639ba8a552",
-          "name": "AIML",
-          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS"
+          "alternativeNames": "CSE-AI&ML,AIML-GC,AIML-MS",
+          "name": "AIML"
         },
         {
           "_id": "6a6335ad29a814639ba8a551",
-          "name": "Ag.E",
-          "alternativeNames": "AG"
+          "alternativeNames": "AG",
+          "name": "Ag.E"
         },
         {
           "_id": "6a6335a029a814639ba8a550",
@@ -3240,13 +3240,13 @@
         },
         {
           "_id": "6a63359029a814639ba8a54f",
-          "name": "CSE",
-          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC"
+          "alternativeNames": "CSE-SAP,CSE-GC,CSE-DS-GC",
+          "name": "CSE"
         },
         {
           "_id": "6a63357f29a814639ba8a54e",
-          "name": "CE",
-          "alternativeNames": "CIV"
+          "alternativeNames": "CIV",
+          "name": "CE"
         }
       ],
       "mode": "OFFLINE",
