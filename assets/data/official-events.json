@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T21:36:42.807Z",
+  "fetchedAt": "2026-12-24T08:03:40.492Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -2643,7 +2643,7 @@
         "key": "1796988102110-c1167cb4-Split-Court_Basketball_Showdown.png"
       },
       "capacity": 100,
-      "registrationCount": 1,
+      "registrationCount": 2,
       "status": "PUBLISHED",
       "createdAt": "2026-12-02T11:12:48.334Z",
       "sortOrder": 6
@@ -2808,7 +2808,7 @@
         "key": "1796987316521-921668b1-Split-Scene_Kabaddi_Showdown.png"
       },
       "capacity": 100,
-      "registrationCount": 1,
+      "registrationCount": 2,
       "status": "PUBLISHED",
       "createdAt": "2026-12-03T05:58:37.282Z",
       "sortOrder": 7
