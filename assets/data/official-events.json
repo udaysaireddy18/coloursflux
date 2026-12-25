@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T15:04:40.522Z",
+  "fetchedAt": "2026-12-25T20:30:18.268Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -1816,7 +1816,7 @@
         "key": "1796988240777-cef293f7-Split-Scene_Athletics_Sprint_Showdown.png"
       },
       "capacity": 100,
-      "registrationCount": 10,
+      "registrationCount": 11,
       "status": "PUBLISHED",
       "createdAt": "2026-11-16T05:18:19.408Z",
       "genderCategories": [
