@@ -239,3 +239,72 @@ function openTicket() {
   expand();
 }
 openTicket();
+
+// Short, opt-in UI sounds. Never delay a link or depend on autoplay.
+function mountSounds(actions) {
+  const key = 'colours:sounds';
+  let enabled = false;
+  try { enabled = localStorage.getItem(key) === 'on'; } catch {}
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'sound-switch';
+  button.setAttribute('aria-label','Sound effects');
+  button.innerHTML = '<svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h4l6-5v16l-6-5H3z"/><path class="silent" d="m17 10 5 5m0-5-5 5"/><path class="audible" d="M16 9q3 3 0 6m3-9q6 6 0 12"/></svg>';
+  actions.prepend(button);
+  const clips = new Map();
+  function update(on) {
+    enabled = on;
+    button.setAttribute('aria-pressed',String(on));
+    button.title = on ? 'Mute sound effects' : 'Enable sound effects';
+    for (const sound of clips.values()) sound.pause();
+    if (on && !clips.size) {
+      for (const name of ['tap','save','open']) {
+        const clip = new Audio(new URL('../audio/'+name+'.wav',import.meta.url).href);
+        clip.volume = name === 'tap' ? .52 : .28;
+        clips.set(name,clip);
+      }
+    }
+  }
+  function cue(name) {
+    if (!enabled) return;
+    for (const clip of clips.values()) clip.pause();
+    const clip = clips.get(name);
+    clip.currentTime = 0;
+    clip.play().catch(()=>{});
+  }
+  update(enabled);
+  button.addEventListener('click',()=>{
+    update(!enabled);
+    try { localStorage.setItem(key,enabled?'on':'off'); } catch {}
+    cue('save');
+  });
+  window.addEventListener('storage',e=>{
+    if (e.key === key || e.key === null) update(e.newValue === 'on');
+  });
+  window.addEventListener('pageshow',e=>{
+    if (e.persisted) {
+      try { update(localStorage.getItem(key)==='on'); } catch {}
+    }
+  });
+  document.addEventListener('click',e=>{
+    if (!enabled || button.contains(e.target) || !e.isTrusted) return;
+    const target = e.target.closest('button,a,summary,#fest-intro');
+    if (!target || target.matches(':disabled,[aria-disabled=true]')) return;
+    if (target.matches('[data-bookmark],[data-save-event],[data-item],[data-pin]') && target.getAttribute('aria-pressed') !== 'true') cue('save');
+    else if (target.matches('#fest-intro,.read-news,.find-button,.row-open,a[href*="event.html?"]')) cue('open');
+    else cue('tap');
+  },true);
+  if (document.documentElement.classList.contains('intro-open')) cue('open');
+}
+const soundHeader = document.querySelector('#site-header');
+if (soundHeader) {
+  const ready = new MutationObserver(attachSounds);
+  function attachSounds() {
+    const actions = soundHeader.querySelector('.nav-actions');
+    if (!actions) return;
+    ready.disconnect();
+    mountSounds(actions);
+  }
+  ready.observe(soundHeader,{childList:true,subtree:true});
+  attachSounds();
+}
