@@ -12,7 +12,7 @@
  *  - /admin/ is network-only by design.
  */
 
-const VERSION = 'v2.0.99';
+const VERSION = 'v2.0.100';
 const SHELL_CACHE = `coloursflux-shell-${VERSION}`;
 const IMAGE_CACHE = `coloursflux-images-${VERSION}`;
 const OFFLINE_URL = 'offline.html';
@@ -20,7 +20,7 @@ const IMAGE_LIMIT = 60;
 
 const SHELL = [
   './assets/css/motion.css?v=99',
-  './assets/js/motion.js?v=99',
+  './assets/js/motion.js?v=100',
   './assets/audio/tap.wav',
   './assets/audio/open.wav',
   './assets/audio/save.wav',

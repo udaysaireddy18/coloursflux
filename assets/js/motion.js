@@ -240,11 +240,11 @@ function openTicket() {
 }
 openTicket();
 
-// Short, opt-in UI sounds. Never delay a link or depend on autoplay.
+// Short, mutable UI sounds. Never delay a link or depend on autoplay.
 function mountSounds(actions) {
   const key = 'colours:sounds';
-  let enabled = false;
-  try { enabled = localStorage.getItem(key) === 'on'; } catch {}
+  let enabled = true;
+  try { enabled = localStorage.getItem(key) !== 'off'; } catch {}
   const button = document.createElement('button');
   button.type = 'button';
   button.className = 'sound-switch';
@@ -260,7 +260,7 @@ function mountSounds(actions) {
     if (on && !clips.size) {
       for (const name of ['tap','save','open']) {
         const clip = new Audio(new URL('../audio/'+name+'.wav',import.meta.url).href);
-        clip.volume = name === 'tap' ? .52 : .28;
+        clip.volume = name === 'tap' ? .85 : .46;
         clips.set(name,clip);
       }
     }
@@ -279,21 +279,33 @@ function mountSounds(actions) {
     cue('save');
   });
   window.addEventListener('storage',e=>{
-    if (e.key === key || e.key === null) update(e.newValue === 'on');
+    if (e.key === key || e.key === null) update(e.newValue !== 'off');
   });
   window.addEventListener('pageshow',e=>{
     if (e.persisted) {
       try { update(localStorage.getItem(key)==='on'); } catch {}
     }
   });
+  // Start link feedback before navigation. Keyboard activation still uses click.
+  let pressedLink;
+  document.addEventListener('pointerdown',e=>{
+    pressedLink = null;
+    if (!enabled || !e.isTrusted || e.button !== 0 || !e.isPrimary) return;
+    pressedLink = e.target.closest('a[href]');
+    if (pressedLink) cue(pressedLink.matches('.row-open,a[href*="event.html?"]') ? 'open' : 'tap');
+  },true);
+  document.addEventListener('pointercancel',()=>{ pressedLink = null; },true);
   document.addEventListener('click',e=>{
+    const link = pressedLink;
+    pressedLink = null;
     if (!enabled || button.contains(e.target) || !e.isTrusted) return;
     const target = e.target.closest('button,a,summary,#fest-intro');
-    if (!target || target.matches(':disabled,[aria-disabled=true]')) return;
+    if (!target || (target === link && e.detail) || target.matches(':disabled,[aria-disabled=true]')) return;
     if (target.matches('[data-bookmark],[data-save-event],[data-item],[data-pin]') && target.getAttribute('aria-pressed') !== 'true') cue('save');
     else if (target.matches('#fest-intro,.read-news,.find-button,.row-open,a[href*="event.html?"]')) cue('open');
     else cue('tap');
   },true);
+  // Browsers may block autoplay until a gesture. The intro click above also works.
   if (document.documentElement.classList.contains('intro-open')) cue('open');
 }
 const soundHeader = document.querySelector('#site-header');
