@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T14:50:59.466Z",
+  "fetchedAt": "2026-12-27T19:14:51.889Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -3137,7 +3137,7 @@
         "key": "1796900451276-b13ad67f-Dynamic_Women___s_Throwball_Action_Poster.png"
       },
       "capacity": 100,
-      "registrationCount": 0,
+      "registrationCount": 1,
       "status": "PUBLISHED",
       "createdAt": "2026-12-03T09:53:23.506Z",
       "sortOrder": 9
