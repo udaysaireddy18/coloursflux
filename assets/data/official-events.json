@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T22:14:17.384Z",
+  "fetchedAt": "2026-12-27T14:50:59.466Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -3301,7 +3301,7 @@
         "key": "1796987787049-a151c8ac-Championship_Table_Tennis_Doubles_Showdown.png"
       },
       "capacity": 100,
-      "registrationCount": 0,
+      "registrationCount": 1,
       "status": "PUBLISHED",
       "createdAt": "2026-12-03T10:02:50.861Z",
       "sortOrder": 10
