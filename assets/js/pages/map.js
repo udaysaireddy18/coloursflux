@@ -1007,20 +1007,40 @@ async function boot() {
 boot();
 
 function setupModel() {
-  const atlas = mountAtlas(locations,store.publishedEvents());
-  function mode(on) {
-    $('.map-page-stack').classList.toggle('touring',on);
-    $('#model').hidden = !on;
-    $('#map-frame').hidden = on;
-    $('#model-toggle').setAttribute('aria-pressed',String(on));
-    $('#flat-toggle').setAttribute('aria-pressed',String(!on));
-    if (on) atlas();
-    else {
+  const frame = $('#campus-frame');
+  const status = $('#campus-status');
+  const modes = ['model','finder','flat'];
+  let atlas;
+  function fallback() {
+    status.hidden = false;
+    status.textContent = 'The 3D view needs WebGL 2 and a cached or online campus file. Choose Venues or 2D routes instead.';
+    frame.hidden = true;
+  }
+  frame.onload = () => {
+    const doc = frame.contentDocument;
+    const canvas = doc?.querySelector('canvas#scene');
+    if (!canvas || !canvas.getContext('webgl2')) return fallback();
+    status.hidden = true;
+    canvas.addEventListener('webglcontextlost',fallback);
+  };
+  function mode(view) {
+    const flat = view === 'flat';
+    $('.map-page-stack').classList.toggle('touring',!flat);
+    $('#model').hidden = flat;
+    $('#map-frame').hidden = !flat;
+    $('#detailed-campus').hidden = view !== 'model';
+    $('#venue-finder').hidden = view !== 'finder';
+    for (const key of modes) $('#'+key+'-toggle').setAttribute('aria-pressed',String(view===key));
+    if (view === 'model') {
+      if (!frame.hasAttribute('src')) frame.src = 'assets/campus-3d.html?v=103';
+    } else if (view === 'finder') {
+      atlas ??= mountAtlas(locations,store.publishedEvents());
+      atlas();
+    } else {
       applyView();
       if (filters.selected) focusLocation(filters.selected);
     }
   }
-  $('#model-toggle').onclick = () => mode(true);
-  $('#flat-toggle').onclick = () => mode(false);
-  mode(!filters.selected && !directions.from && !directions.to);
+  for (const key of modes) $('#'+key+'-toggle').onclick = () => mode(key);
+  mode(filters.selected || directions.from || directions.to ? 'flat' : 'model');
 }

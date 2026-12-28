@@ -39,7 +39,7 @@
   <link rel="stylesheet" href="assets/css/base.css?v=2.0.71" />
   <link rel="stylesheet" href="assets/css/components.css?v=2.0.71" />
   <link rel="stylesheet" href="assets/css/pages.css?v=2.0.83" />
-  <script type="module" src="assets/js/pages/map.js?v=102"></script>
+  <script type="module" src="assets/js/pages/map.js?v=103"></script>
   <link rel="stylesheet" href="assets/css/festival.css?v=83" />
   <link rel="stylesheet" href="assets/css/experience.css?v=93" />
   <link rel="stylesheet" href="assets/css/motion.css?v=99" />
@@ -77,6 +77,9 @@
       .atlas-side {padding:8px}
       #campus-tour {height:clamp(320px,calc(100svh - 470px),530px)}
     }
+    #campus-frame {display:block;width:100%;border:0;border-radius:16px;height:clamp(400px,calc(100svh - 265px),850px)}
+    #model [hidden] {display:none!important}
+    @media(max-width:480px){.map-layout .modes {gap:4px}.map-layout .modes button {font-size:.78rem;padding:10px 9px}}
   </style>
 </head>
 <body class="map-page">
@@ -113,8 +116,18 @@
       </div>
 
       <div class="map-layout">
-      <div class="modes"><button id="model-toggle" aria-pressed="true">3D campus</button><button id="flat-toggle" aria-pressed="false">2D &amp; directions</button></div>
+      <div class="modes"><button id="model-toggle" aria-pressed="true">3D campus</button><button id="finder-toggle" aria-pressed="false">Venues</button><button id="flat-toggle" aria-pressed="false">2D routes</button></div>
       <div id="model">
+        <div id="detailed-campus">
+          <div class="tour-bar">
+            <h1 style="font-size:1rem">Aditya University</h1>
+            <a class="chip" href="assets/campus-3d.html?v=103" target="_blank" rel="noopener">Full screen ↗</a>
+          </div>
+          <p id="campus-status" role="status">Loading campus…</p>
+          <iframe id="campus-frame" title="Aditya University 3D campus and walking tour" allow="fullscreen; geolocation; gyroscope; accelerometer" allowfullscreen></iframe>
+          <small>Search a building or tap its label. Choose Walk to explore on foot.</small>
+        </div>
+        <div id="venue-finder" hidden>
         <div class="tour-bar">
           <h1 style="font-size:1rem">Aditya University</h1>
           <button class="chip" id="atlas-reset">Reset view</button>
@@ -141,6 +154,7 @@
         </div>
         <div id="place-info" aria-live="polite">Choose a place or drag the map to explore. Use + and − to zoom.</div>
         <small>Illustrative building heights · Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, Wikimapia</small>
+        </div>
       </div>
 
         <div>
