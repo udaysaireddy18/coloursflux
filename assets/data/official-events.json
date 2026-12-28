@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T19:14:51.889Z",
+  "fetchedAt": "2026-12-28T10:25:36.430Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -1981,7 +1981,7 @@
         "key": "1796988306228-55caa795-Split-Scene_Athletics_Relay_Handoff.png"
       },
       "capacity": 100,
-      "registrationCount": 3,
+      "registrationCount": 4,
       "status": "PUBLISHED",
       "createdAt": "2026-12-01T10:11:06.188Z",
       "genderCategories": [
