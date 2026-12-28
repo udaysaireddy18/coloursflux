@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T10:25:36.430Z",
+  "fetchedAt": "2026-12-28T20:58:53.107Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -158,6 +158,14 @@
             "email": "kasisrinivasaviswanadham@gmail.com",
             "designation": "Asst. Professor",
             "department": "AUS-IT"
+          },
+          {
+            "name": "AMBATI VIJAYA BHARGAVI",
+            "empId": "2526",
+            "phone": "9291545969",
+            "email": "vijayabhargavi.a@adityauniversity.in",
+            "designation": "Asst. Professor",
+            "department": "AUS-MS"
           }
         ],
         "student": []
@@ -331,6 +339,14 @@
             "email": "bkvidyasagar@adityauniversity.in",
             "designation": "Asst. Professor",
             "department": ""
+          },
+          {
+            "name": "DADI VIJAYA LAKSHMI",
+            "empId": "5835",
+            "phone": "8106412844",
+            "email": "vijjikallalakshmi@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "AUS-MS"
           }
         ],
         "student": []
@@ -505,6 +521,14 @@
             "email": "bkvidyasagar@adityauniversity.in",
             "designation": "Asst. Professor",
             "department": ""
+          },
+          {
+            "name": "DADI VIJAYA LAKSHMI",
+            "empId": "5835",
+            "phone": "8106412844",
+            "email": "vijjikallalakshmi@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "AUS-MS"
           }
         ],
         "student": []
@@ -678,6 +702,14 @@
             "email": "prameela566@gmail.com",
             "designation": "Asst. Professor",
             "department": ""
+          },
+          {
+            "name": "VIROTULA SANTHI SWAROOPA",
+            "empId": "2066",
+            "phone": "9603405333",
+            "email": "santhisrinivasaswaroopa@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "AUS-SoP"
           }
         ],
         "student": []
@@ -687,7 +719,7 @@
         "key": "1795862255824-7dae10d9-Vibrant_Classical_Dance_Solo_Festival_Poster.png"
       },
       "capacity": 100,
-      "registrationCount": 1,
+      "registrationCount": 2,
       "status": "PUBLISHED",
       "createdAt": "2026-11-27T05:26:43.148Z",
       "genderCategories": [
@@ -768,6 +800,14 @@
             "email": "prameela566@gmail.com",
             "designation": "Asst. Professor",
             "department": ""
+          },
+          {
+            "name": "VIROTULA SANTHI SWAROOPA",
+            "empId": "2066",
+            "phone": "9603405333",
+            "email": "santhisrinivasaswaroopa@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "AUS-SoP"
           }
         ],
         "student": []
@@ -941,6 +981,14 @@
             "email": "gottalasrinivasagottala@gmail.com",
             "designation": "Assistant Professor",
             "department": ""
+          },
+          {
+            "name": "CHITRA LAKSHMI MADHAVI",
+            "empId": "4752",
+            "phone": "9951495231",
+            "email": "lakshmisrinivasamadhavi@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "AUS-SoP"
           }
         ],
         "student": []
@@ -1115,6 +1163,14 @@
             "email": "gottalasrinivasagottala@gmail.com",
             "designation": "Assistant Professor",
             "department": ""
+          },
+          {
+            "name": "CHITRA LAKSHMI MADHAVI",
+            "empId": "4752",
+            "phone": "9951495231",
+            "email": "lakshmisrinivasamadhavi@gmail.com",
+            "designation": "Asst. Professor",
+            "department": "AUS-SoP"
           }
         ],
         "student": []
@@ -1287,6 +1343,14 @@
             "email": "santhoshisrinivasasanthoshi@gmail.com",
             "designation": "Assistant Professor",
             "department": "ACET-IT"
+          },
+          {
+            "name": "DR. MUTHYALA SAI CHAITHANYA",
+            "empId": "6170",
+            "phone": "8328151192",
+            "email": "saichaithanyam@adityauniversity.in",
+            "designation": "Asst. Professor",
+            "department": "AUS-CE"
           }
         ],
         "student": []
@@ -1461,6 +1525,14 @@
             "email": "santhoshisrinivasasanthoshi@gmail.com",
             "designation": "Assistant Professor",
             "department": "ACET-IT"
+          },
+          {
+            "name": "DR. MUTHYALA SAI CHAITHANYA",
+            "empId": "6170",
+            "phone": "8328151192",
+            "email": "saichaithanyam@adityauniversity.in",
+            "designation": "Asst. Professor",
+            "department": "AUS-CE"
           }
         ],
         "student": []
