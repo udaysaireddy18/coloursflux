@@ -1,3 +1,4 @@
+import { mountAtlas } from '../campus.js?v=102';
 import store from '../store.js';
 import { mountChrome, mountSyncBar, emptyState, mapPlate, locationTypeOf, mountMotion } from '../ui.js';
 import { mountIcons, icon } from '../icons.js';
@@ -1006,39 +1007,15 @@ async function boot() {
 boot();
 
 function setupModel() {
-  const frame = $('#campus-tour');
-  const status = $('#tour-status');
-  function unavailable() {
-    frame.hidden = true;
-    status.hidden = false;
-    status.textContent = '3D requires WebGL 2 and a downloaded campus map. Try 2D & directions instead.';
-  }
-  frame.onload = () => {
-    if (!frame.hasAttribute('src')) return;
-    const doc = frame.contentDocument;
-    if (!doc?.querySelector('canvas#scene')) return unavailable();
-    status.hidden = true;
-    doc.querySelector('#scene').addEventListener('webglcontextlost', unavailable);
-    frame.contentWindow.addEventListener('unhandledrejection', unavailable);
-  };
+  const atlas = mountAtlas(locations,store.publishedEvents());
   function mode(on) {
     $('.map-page-stack').classList.toggle('touring',on);
     $('#model').hidden = !on;
     $('#map-frame').hidden = on;
     $('#model-toggle').setAttribute('aria-pressed',String(on));
     $('#flat-toggle').setAttribute('aria-pressed',String(!on));
-    if (on) {
-      if (frame.hasAttribute('src')) return;
-      const gl = document.createElement('canvas').getContext('webgl2');
-      if (!gl) return unavailable();
-      gl.getExtension('WEBGL_lose_context')?.loseContext();
-      status.hidden = false;
-      status.textContent = 'Loading the 3D campus…';
-      frame.hidden = false;
-      frame.src = 'assets/campus-3d.html';
-    } else {
-      // Release the game's render loop and audio when returning to directions.
-      frame.removeAttribute('src');
+    if (on) atlas();
+    else {
       applyView();
       if (filters.selected) focusLocation(filters.selected);
     }

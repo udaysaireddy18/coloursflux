@@ -39,7 +39,7 @@
   <link rel="stylesheet" href="assets/css/base.css?v=2.0.71" />
   <link rel="stylesheet" href="assets/css/components.css?v=2.0.71" />
   <link rel="stylesheet" href="assets/css/pages.css?v=2.0.83" />
-  <script type="module" src="assets/js/pages/map.js?v=101"></script>
+  <script type="module" src="assets/js/pages/map.js?v=102"></script>
   <link rel="stylesheet" href="assets/css/festival.css?v=83" />
   <link rel="stylesheet" href="assets/css/experience.css?v=93" />
   <link rel="stylesheet" href="assets/css/motion.css?v=99" />
@@ -51,11 +51,32 @@
     .map-page:has(.touring) #main {padding-top:14px}
     .touring #model {padding:12px;overflow:hidden}
     .tour-bar {display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 4px 10px;color:#45127b}
-    .tour-bar a {white-space:nowrap}
-    #campus-tour {display:block;width:100%;height:clamp(400px,calc(100svh - 265px),850px);border:0;border-radius:16px;background:#eee4ff}
-    #campus-tour[hidden] {display:none}
-    #tour-status {padding:12px;color:#5314a1}
-    @media(max-width:600px){.touring #model {padding:6px}.tour-bar {font-size:.85rem;padding-top:5px}}
+    #campus-tour {display:block;width:100%;height:clamp(385px,62svh,740px);touch-action:none;cursor:grab}
+    #campus-tour:active {cursor:grabbing}
+    .atlas {display:grid;grid-template-columns:minmax(250px,28%) 1fr;gap:12px}
+    .atlas-side,.atlas-view {border-radius:18px;overflow:hidden;background:#fff}
+    .atlas-side {padding:12px}
+    .atlas-view {position:relative;background:radial-gradient(ellipse at center,#fffaff,#e9dfff)}
+    .atlas-actions {display:flex;position:absolute;bottom:10px;right:10px;gap:5px}
+    .atlas-actions button,#places button {cursor:pointer;background:white;color:#481589;border:0;font-weight:650}
+    .atlas-actions button {height:40px;min-width:40px;border-radius:13px;box-shadow:0 2px 12px #35156520;font-size:1.15rem}
+    #places {max-height:clamp(230px,43svh,530px);overflow:auto;margin-top:10px}
+    #places button {display:block;text-align:left;width:100%;padding:10px;border-radius:11px}
+    #places button:is(:hover,[aria-pressed=true]),.atlas-actions button:hover {background:#6022bc;color:white}
+    #places span {display:block;font-size:.75rem;opacity:.84}
+    #place-info {padding:12px;font-size:.9rem;color:#441277}
+    #place-info a {display:inline-block;margin:4px 10px 0 0;text-decoration:underline}
+    .atlas-side {min-width:0}
+    .atlas-tabs {display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+    .atlas-tabs button {padding:6px 10px;font-size:.8rem}
+    @media(max-width:760px){
+      .touring #model {padding:6px}.tour-bar {font-size:.85rem;padding-top:5px}
+      .atlas {grid-template-columns:100%;gap:6px}
+      #places {display:flex;max-height:115px;gap:6px}
+      #places button {width:auto;flex:none;background:#f3edff;padding:7px 10px}
+      .atlas-side {padding:8px}
+      #campus-tour {height:clamp(320px,calc(100svh - 470px),530px)}
+    }
   </style>
 </head>
 <body class="map-page">
@@ -96,11 +117,30 @@
       <div id="model">
         <div class="tour-bar">
           <h1 style="font-size:1rem">Aditya University</h1>
-          <a class="chip" href="assets/campus-3d.html" target="_blank" rel="noopener">Full screen ↗</a>
+          <button class="chip" id="atlas-reset">Reset view</button>
         </div>
-        <p id="tour-status" role="status">Loading the 3D campus…</p>
-        <iframe id="campus-tour" title="Aditya University 3D campus map and game" allow="fullscreen; geolocation; accelerometer; gyroscope" allowfullscreen></iframe>
-        <small>Drag to look around. Pinch or scroll to zoom. Choose Walk to explore on foot or Play to start the game.</small>
+        <div class="atlas">
+          <div class="atlas-side">
+            <input class="input" type="search" id="atlas-search" aria-label="Find event or campus place" placeholder="Find an event or place…">
+            <div class="atlas-tabs">
+              <button class="chip" data-group="all" aria-pressed="true">All</button>
+              <button class="chip" data-group="events" aria-pressed="false">Events</button>
+              <button class="chip" data-group="food" aria-pressed="false">Food</button>
+              <button class="chip" data-group="transport" aria-pressed="false">Travel</button>
+            </div>
+            <div id="places" aria-label="Campus locations"></div>
+          </div>
+          <div class="atlas-view">
+            <canvas id="campus-tour" aria-label="3D campus overview. Select a place in the directory to focus it."></canvas>
+            <div class="atlas-actions">
+              <button id="turn" aria-label="Rotate map">↻</button>
+              <button id="less" aria-label="Zoom out">−</button>
+              <button id="more" aria-label="Zoom in">+</button>
+            </div>
+          </div>
+        </div>
+        <div id="place-info" aria-live="polite">Choose a place or drag the map to explore. Use + and − to zoom.</div>
+        <small>Illustrative building heights · Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, Wikimapia</small>
       </div>
 
         <div>
