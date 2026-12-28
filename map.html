@@ -27,7 +27,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Campus Map · ColoursFlux</title>
-  <meta name="description" content="Find event venues, grounds, hostels, parking and college blocks across the Aditya University campus at Colours 2K27. Works offline." />
+  <meta name="description" content="Find event venues, grounds, hostels, parking and college blocks across the Aditya University campus at Colours 2K27. 2D map offline." />
   <meta name="theme-color" content="#f8f5fb" />
   <meta name="color-scheme" content="light" />
   <link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin />
@@ -39,11 +39,24 @@
   <link rel="stylesheet" href="assets/css/base.css?v=2.0.71" />
   <link rel="stylesheet" href="assets/css/components.css?v=2.0.71" />
   <link rel="stylesheet" href="assets/css/pages.css?v=2.0.83" />
-  <script type="module" src="assets/js/pages/map.js?v=83"></script>
+  <script type="module" src="assets/js/pages/map.js?v=101"></script>
   <link rel="stylesheet" href="assets/css/festival.css?v=83" />
   <link rel="stylesheet" href="assets/css/experience.css?v=93" />
   <link rel="stylesheet" href="assets/css/motion.css?v=99" />
   <script type="module" src="assets/js/motion.js?v=100"></script>
+  <style>
+    #main .map-page-stack.touring {display:block}
+    .touring > :is(.filter-panel,#location-detail,#location-list,#directions-panel) {display:none!important}
+    .map-page:has(.touring) .page-head {display:none}
+    .map-page:has(.touring) #main {padding-top:14px}
+    .touring #model {padding:12px;overflow:hidden}
+    .tour-bar {display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 4px 10px;color:#45127b}
+    .tour-bar a {white-space:nowrap}
+    #campus-tour {display:block;width:100%;height:clamp(400px,calc(100svh - 265px),850px);border:0;border-radius:16px;background:#eee4ff}
+    #campus-tour[hidden] {display:none}
+    #tour-status {padding:12px;color:#5314a1}
+    @media(max-width:600px){.touring #model {padding:6px}.tour-bar {font-size:.85rem;padding-top:5px}}
+  </style>
 </head>
 <body class="map-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -59,7 +72,7 @@
         <p class="lead map-lead-mobile">Find campus places and walk between them — offline.</p>
         <div class="page-head-meta">
           <span class="badge badge-purple"><i data-icon="map" data-size="12"></i> Aditya University campus</span>
-          <span class="badge badge-cyan"><i data-icon="wifi-off" data-size="12"></i> Works offline</span>
+          <span class="badge badge-cyan"><i data-icon="wifi-off" data-size="12"></i> 2D map offline</span>
           <a class="btn btn-ghost btn-sm" href="#travel-info"><i data-icon="navigation" data-size="14"></i> How to reach</a>
         </div>
       </div>
@@ -79,12 +92,15 @@
       </div>
 
       <div class="map-layout">
-      <div class="modes"><button id="model-toggle" aria-pressed="true">3D overview</button><button id="flat-toggle" aria-pressed="false">2D &amp; directions</button></div>
+      <div class="modes"><button id="model-toggle" aria-pressed="true">3D campus</button><button id="flat-toggle" aria-pressed="false">2D &amp; directions</button></div>
       <div id="model">
-        <div class="model-tools"><button class="chip" id="magnify" aria-pressed="false">Zoom 2×</button><label>Rotate <input type="range" id="spin" min="-180" max="180" value="-12"></label></div>
-        <div class="orbit-view"><svg viewBox="0 0 1000 700" id="scene" aria-label="Illustrative campus model"></svg></div>
-        <div id="building"></div>
-        <small>Approximate building shapes and heights. Use the 2D map for walking routes.</small>
+        <div class="tour-bar">
+          <h1 style="font-size:1rem">Aditya University</h1>
+          <a class="chip" href="assets/campus-3d.html" target="_blank" rel="noopener">Full screen ↗</a>
+        </div>
+        <p id="tour-status" role="status">Loading the 3D campus…</p>
+        <iframe id="campus-tour" title="Aditya University 3D campus map and game" allow="fullscreen; geolocation; accelerometer; gyroscope" allowfullscreen></iframe>
+        <small>Drag to look around. Pinch or scroll to zoom. Choose Walk to explore on foot or Play to start the game.</small>
       </div>
 
         <div>
