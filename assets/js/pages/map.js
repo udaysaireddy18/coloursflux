@@ -1032,7 +1032,7 @@ function setupModel() {
     $('#venue-finder').hidden = view !== 'finder';
     for (const key of modes) $('#'+key+'-toggle').setAttribute('aria-pressed',String(view===key));
     if (view === 'model') {
-      if (!frame.hasAttribute('src')) frame.src = 'assets/campus-3d.html?v=103';
+      if (!frame.hasAttribute('src')) frame.src = 'assets/campus-3d.html?v=104';
     } else if (view === 'finder') {
       atlas ??= mountAtlas(locations,store.publishedEvents());
       atlas();
