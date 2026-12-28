@@ -1,4 +1,4 @@
-import { mountAtlas } from '../campus.js?v=102';
+import { mountAtlas } from '../campus.js?v=105';
 import store from '../store.js';
 import { mountChrome, mountSyncBar, emptyState, mapPlate, locationTypeOf, mountMotion } from '../ui.js';
 import { mountIcons, icon } from '../icons.js';
@@ -1032,7 +1032,7 @@ function setupModel() {
     $('#venue-finder').hidden = view !== 'finder';
     for (const key of modes) $('#'+key+'-toggle').setAttribute('aria-pressed',String(view===key));
     if (view === 'model') {
-      if (!frame.hasAttribute('src')) frame.src = 'assets/campus-3d.html?v=104';
+      if (!frame.hasAttribute('src')) frame.src = 'assets/campus-3d.html?v=105';
     } else if (view === 'finder') {
       atlas ??= mountAtlas(locations,store.publishedEvents());
       atlas();

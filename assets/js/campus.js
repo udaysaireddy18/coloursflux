@@ -1,9 +1,9 @@
-import data from './campus-data.js?v=102';
+import data from './campus-data.js?v=105';
 import { esc } from './util.js';
 
 // Only link locations with a known match. Other festival grounds keep their 2D pins.
 const matches = {
-  'cotton-bhavan':'cotton','ratan-tata-bhavan':'rtb','kl-rao-bhavan':'klrao-bhavan',
+  'lakeside-block':'guest-house','cotton-bhavan':'cotton','ratan-tata-bhavan':'rtb','kl-rao-bhavan':'klrao-bhavan',
   'bill-gates-bhavan':'billgates','visvesvaraya-bhavan':'visweswaraya',
   'cv-raman-bhavan':'cvraman-bhavan','ramanujan-bhavan':'ramanujan',
   'newton-bhavan':'newton','open-air-theatre':'open-air-auditorium','abdul-kalam-bhavan':'abdul-kalam'
@@ -26,7 +26,7 @@ export function mountAtlas(locations,events) {
     p.events = p.loc ? events.filter(e=>e.location_id===p.loc.id) : [];
     p.key = normalize([p.name,p.loc?.name,...(p.depts||[]),...p.events.map(e=>e.title)].join(' '));
   }
-  const highlights = ['main-gate','open-air-theatre','sports-ground','cotton-bhavan','pencil-food-court','ramanujan-bhavan'];
+  const highlights = ['basketball-court','kakinada-bus-ground','main-gate','open-air-theatre','sports-ground','cotton-bhavan','pencil-food-court','ramanujan-bhavan'];
   const rank = p => highlights.includes(p.id) ? highlights.indexOf(p.id) : p.events.length ? 7 : p.at ? 8 : 9;
   places.sort((a,b)=>rank(a)-rank(b)||a.name.localeCompare(b.name));
   let group='all', selected, results, zoom=1, angle=0, center=[432,420], scale=1, hits=[], pending=false;

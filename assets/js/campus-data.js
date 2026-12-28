@@ -129,7 +129,7 @@ export default {
   },
   {
    "id": "visvesvaraya-west",
-   "name": "West Block (Visvesvaraya)",
+   "name": "Bhaskar Bhavan",
    "cat": "academic",
    "floors": 4,
    "outer": [
@@ -234,7 +234,7 @@ export default {
   },
   {
    "id": "gate-block",
-   "name": "Entrance Block",
+   "name": "Department of Technical Training (DOTT)",
    "cat": "academic",
    "floors": 5,
    "outer": [
@@ -273,7 +273,7 @@ export default {
   },
   {
    "id": "polytechnic-annex",
-   "name": "Polytechnic Annex",
+   "name": "Edison Bhavan",
    "cat": "academic",
    "floors": 3,
    "outer": [
@@ -288,7 +288,7 @@ export default {
   },
   {
    "id": "polytechnic-east",
-   "name": "Polytechnic East Block",
+   "name": "School of Business",
    "cat": "academic",
    "floors": 4,
    "outer": [
@@ -352,7 +352,7 @@ export default {
   },
   {
    "id": "east-h-block",
-   "name": "East H Block",
+   "name": "Einstein Bhavan",
    "cat": "academic",
    "floors": 6,
    "outer": [
@@ -642,7 +642,7 @@ export default {
   },
   {
    "id": "lakeside-block",
-   "name": "Lakeside Block",
+   "name": "Guest House",
    "cat": "residential",
    "floors": 5,
    "outer": [
@@ -818,8 +818,8 @@ export default {
   },
   {
    "id": "basketball-court",
-   "name": "Basketball Court",
-   "cat": "sport",
+   "name": "Main Stage Ground",
+   "cat": "place",
    "at": [
     364,
     598
@@ -827,8 +827,8 @@ export default {
   },
   {
    "id": "kakinada-bus-ground",
-   "name": "Kakinada Buses Ground",
-   "cat": "transport",
+   "name": "Stalls Ground",
+   "cat": "food",
    "at": [
     350,
     498
