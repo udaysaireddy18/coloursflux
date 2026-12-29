@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T11:35:19.074Z",
+  "fetchedAt": "2026-12-29T19:04:48.756Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -2550,7 +2550,7 @@
         "key": "1797049230022-12d4d1b6-High-Stakes_Volleyball_Showdown.png"
       },
       "capacity": 100,
-      "registrationCount": 0,
+      "registrationCount": 1,
       "status": "PUBLISHED",
       "createdAt": "2026-12-03T09:16:15.513Z",
       "sortOrder": 5
