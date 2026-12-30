@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T07:04:44.561Z",
+  "fetchedAt": "2026-12-30T15:00:52.547Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -538,7 +538,7 @@
         "key": "1795860549798-421d0817-Colours_Youth_Festival__Instrumental_Group.png"
       },
       "capacity": 100,
-      "registrationCount": 0,
+      "registrationCount": 1,
       "status": "PUBLISHED",
       "createdAt": "2026-10-16T06:11:26.665Z",
       "sortOrder": 3,
@@ -719,7 +719,7 @@
         "key": "1795862255824-7dae10d9-Vibrant_Classical_Dance_Solo_Festival_Poster.png"
       },
       "capacity": 100,
-      "registrationCount": 2,
+      "registrationCount": 3,
       "status": "PUBLISHED",
       "createdAt": "2026-11-27T05:26:43.148Z",
       "genderCategories": [
@@ -1360,7 +1360,7 @@
         "key": "1795861782029-1c28264a-Colours_Youth_Festival__Solo_Singing.png"
       },
       "capacity": 100,
-      "registrationCount": 10,
+      "registrationCount": 15,
       "status": "PUBLISHED",
       "createdAt": "2026-10-16T04:20:29.180Z",
       "genderCategories": [
@@ -1888,7 +1888,7 @@
         "key": "1796988240777-cef293f7-Split-Scene_Athletics_Sprint_Showdown.png"
       },
       "capacity": 100,
-      "registrationCount": 16,
+      "registrationCount": 17,
       "status": "PUBLISHED",
       "createdAt": "2026-11-16T05:18:19.408Z",
       "genderCategories": [
@@ -3209,7 +3209,7 @@
         "key": "1796900451276-b13ad67f-Dynamic_Women___s_Throwball_Action_Poster.png"
       },
       "capacity": 100,
-      "registrationCount": 1,
+      "registrationCount": 2,
       "status": "PUBLISHED",
       "createdAt": "2026-12-03T09:53:23.506Z",
       "sortOrder": 9
