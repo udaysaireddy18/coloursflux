@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T15:00:52.547Z",
+  "fetchedAt": "2026-12-30T21:13:45.834Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -998,7 +998,7 @@
         "key": "1795861252927-426e1f2d-Colours_Youth_Festival__Solo_Dance_Show.png"
       },
       "capacity": 100,
-      "registrationCount": 5,
+      "registrationCount": 7,
       "status": "PUBLISHED",
       "createdAt": "2026-11-27T05:34:17.240Z",
       "genderCategories": [
@@ -1180,7 +1180,7 @@
         "key": "1795862341823-13ad3479-Colours_Youth_Festival_Dance_Crew.png"
       },
       "capacity": 100,
-      "registrationCount": 2,
+      "registrationCount": 3,
       "status": "PUBLISHED",
       "createdAt": "2026-11-28T09:11:32.858Z",
       "genderCategories": [
@@ -2053,7 +2053,7 @@
         "key": "1796988306228-55caa795-Split-Scene_Athletics_Relay_Handoff.png"
       },
       "capacity": 100,
-      "registrationCount": 4,
+      "registrationCount": 5,
       "status": "PUBLISHED",
       "createdAt": "2026-12-01T10:11:06.188Z",
       "genderCategories": [
@@ -2386,7 +2386,7 @@
         "key": "1797049347068-941428bb-Blue__10_Strikes_Through_the_Tackle.png"
       },
       "capacity": 100,
-      "registrationCount": 1,
+      "registrationCount": 3,
       "status": "PUBLISHED",
       "createdAt": "2026-12-03T09:11:22.004Z",
       "sortOrder": 4
@@ -3373,7 +3373,7 @@
         "key": "1796987787049-a151c8ac-Championship_Table_Tennis_Doubles_Showdown.png"
       },
       "capacity": 100,
-      "registrationCount": 1,
+      "registrationCount": 2,
       "status": "PUBLISHED",
       "createdAt": "2026-12-03T10:02:50.861Z",
       "sortOrder": 10
