@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T08:38:19.996Z",
+  "fetchedAt": "2026-12-31T16:45:21.690Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -759,7 +759,7 @@
         "key": "1795862255824-7dae10d9-Vibrant_Classical_Dance_Solo_Festival_Poster.png"
       },
       "capacity": 100,
-      "registrationCount": 3,
+      "registrationCount": 4,
       "status": "PUBLISHED",
       "createdAt": "2026-11-27T05:26:43.148Z",
       "genderCategories": [
@@ -1430,7 +1430,7 @@
         "key": "1795861782029-1c28264a-Colours_Youth_Festival__Solo_Singing.png"
       },
       "capacity": 100,
-      "registrationCount": 20,
+      "registrationCount": 21,
       "status": "PUBLISHED",
       "createdAt": "2026-10-16T04:20:29.180Z",
       "genderCategories": [
@@ -1988,7 +1988,7 @@
         "key": "1796988240777-cef293f7-Split-Scene_Athletics_Sprint_Showdown.png"
       },
       "capacity": 100,
-      "registrationCount": 17,
+      "registrationCount": 18,
       "status": "PUBLISHED",
       "createdAt": "2026-11-16T05:18:19.408Z",
       "genderCategories": [
@@ -2516,7 +2516,7 @@
         "key": "1797049347068-941428bb-Blue__10_Strikes_Through_the_Tackle.png"
       },
       "capacity": 100,
-      "registrationCount": 3,
+      "registrationCount": 4,
       "status": "PUBLISHED",
       "createdAt": "2026-12-03T09:11:22.004Z",
       "sortOrder": 4
