@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T16:45:21.690Z",
+  "fetchedAt": "2026-12-31T22:18:34.531Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -2516,7 +2516,7 @@
         "key": "1797049347068-941428bb-Blue__10_Strikes_Through_the_Tackle.png"
       },
       "capacity": 100,
-      "registrationCount": 4,
+      "registrationCount": 5,
       "status": "PUBLISHED",
       "createdAt": "2026-12-03T09:11:22.004Z",
       "sortOrder": 4
