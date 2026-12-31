@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T21:13:45.834Z",
+  "fetchedAt": "2026-12-31T08:38:19.996Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -34,6 +34,16 @@
         "The judges' decisions shall be final. First and Second Prizes will be awarded to the winning teams. An opportunity for stage performance at COLOURS 2K27 will be provided to the prize-winning teams, Subject to the approval of the Cultural Committee."
       ],
       "department": [
+        {
+          "_id": "6b3349969dc62d4cbcdd8cff",
+          "name": "CME",
+          "alternativeNames": "CME"
+        },
+        {
+          "_id": "6b2cf16fb8db723e4ea3a0d5",
+          "name": "CCN",
+          "alternativeNames": "CCN"
+        },
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
           "alternativeNames": "117",
@@ -216,6 +226,16 @@
       ],
       "department": [
         {
+          "_id": "6b3349969dc62d4cbcdd8cff",
+          "name": "CME",
+          "alternativeNames": "CME"
+        },
+        {
+          "_id": "6b2cf16fb8db723e4ea3a0d5",
+          "name": "CCN",
+          "alternativeNames": "CCN"
+        },
+        {
           "_id": "6a9a9a319b972428eaa3ddc6",
           "alternativeNames": "117",
           "name": "BCA"
@@ -356,7 +376,7 @@
         "key": "1795863521124-e76f6e6a-Instrumental_Solo__Colours_Youth_Festival.png"
       },
       "capacity": 100,
-      "registrationCount": 4,
+      "registrationCount": 5,
       "status": "PUBLISHED",
       "createdAt": "2026-10-16T06:01:14.802Z",
       "sortOrder": 2,
@@ -397,6 +417,16 @@
         "The judges' decisions shall be final. First and Second Prizes will be awarded to the winning teams, and the prize-winning teams will be given an opportunity to perform on stage at COLOURS 2K27 Subject to the approval of the Cultural Committee."
       ],
       "department": [
+        {
+          "_id": "6b3349969dc62d4cbcdd8cff",
+          "name": "CME",
+          "alternativeNames": "CME"
+        },
+        {
+          "_id": "6b2cf16fb8db723e4ea3a0d5",
+          "name": "CCN",
+          "alternativeNames": "CCN"
+        },
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
           "alternativeNames": "117",
@@ -538,7 +568,7 @@
         "key": "1795860549798-421d0817-Colours_Youth_Festival__Instrumental_Group.png"
       },
       "capacity": 100,
-      "registrationCount": 1,
+      "registrationCount": 2,
       "status": "PUBLISHED",
       "createdAt": "2026-10-16T06:11:26.665Z",
       "sortOrder": 3,
@@ -578,6 +608,16 @@
         "Judges' decisions are final. First and Second Prizes will be awarded to the winning teams."
       ],
       "department": [
+        {
+          "_id": "6b3349969dc62d4cbcdd8cff",
+          "name": "CME",
+          "alternativeNames": "CME"
+        },
+        {
+          "_id": "6b2cf16fb8db723e4ea3a0d5",
+          "name": "CCN",
+          "alternativeNames": "CCN"
+        },
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
           "alternativeNames": "117",
@@ -858,6 +898,16 @@
       ],
       "department": [
         {
+          "_id": "6b3349969dc62d4cbcdd8cff",
+          "name": "CME",
+          "alternativeNames": "CME"
+        },
+        {
+          "_id": "6b2cf16fb8db723e4ea3a0d5",
+          "name": "CCN",
+          "alternativeNames": "CCN"
+        },
+        {
           "_id": "6a9a9a319b972428eaa3ddc6",
           "alternativeNames": "117",
           "name": "BCA"
@@ -1040,6 +1090,16 @@
       ],
       "department": [
         {
+          "_id": "6b3349969dc62d4cbcdd8cff",
+          "name": "CME",
+          "alternativeNames": "CME"
+        },
+        {
+          "_id": "6b2cf16fb8db723e4ea3a0d5",
+          "name": "CCN",
+          "alternativeNames": "CCN"
+        },
+        {
           "_id": "6a9a9a319b972428eaa3ddc6",
           "alternativeNames": "117",
           "name": "BCA"
@@ -1220,6 +1280,16 @@
       ],
       "department": [
         {
+          "_id": "6b3349969dc62d4cbcdd8cff",
+          "name": "CME",
+          "alternativeNames": "CME"
+        },
+        {
+          "_id": "6b2cf16fb8db723e4ea3a0d5",
+          "name": "CCN",
+          "alternativeNames": "CCN"
+        },
+        {
           "_id": "6a9a9a319b972428eaa3ddc6",
           "alternativeNames": "117",
           "name": "BCA"
@@ -1360,7 +1430,7 @@
         "key": "1795861782029-1c28264a-Colours_Youth_Festival__Solo_Singing.png"
       },
       "capacity": 100,
-      "registrationCount": 15,
+      "registrationCount": 20,
       "status": "PUBLISHED",
       "createdAt": "2026-10-16T04:20:29.180Z",
       "genderCategories": [
@@ -1401,6 +1471,16 @@
         "The judges' decisions shall be final. First and Second Prizes will be awarded to the winning teams, and the prize-winning teams will be given an opportunity to perform on stage at COLOURS 2K27.An opportunity for stage performance at COLOURS 2K27 will be provided to the prize-winning teams, Subject to the approval of the Cultural Committee."
       ],
       "department": [
+        {
+          "_id": "6b3349969dc62d4cbcdd8cff",
+          "name": "CME",
+          "alternativeNames": "CME"
+        },
+        {
+          "_id": "6b2cf16fb8db723e4ea3a0d5",
+          "name": "CCN",
+          "alternativeNames": "CCN"
+        },
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
           "alternativeNames": "117",
@@ -1582,6 +1662,16 @@
         "Judges' decisions are final. First and Second Prizes will be awarded to the winning teams."
       ],
       "department": [
+        {
+          "_id": "6b3349969dc62d4cbcdd8cff",
+          "name": "CME",
+          "alternativeNames": "CME"
+        },
+        {
+          "_id": "6b2cf16fb8db723e4ea3a0d5",
+          "name": "CCN",
+          "alternativeNames": "CCN"
+        },
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
           "alternativeNames": "117",
@@ -1838,17 +1928,27 @@
           "_id": "6a63357f29a814639ba8a54e",
           "alternativeNames": "CIV",
           "name": "CE"
+        },
+        {
+          "_id": "6b2cf16fb8db723e4ea3a0d5",
+          "name": "CCN",
+          "alternativeNames": "CCN"
+        },
+        {
+          "_id": "6b3349969dc62d4cbcdd8cff",
+          "name": "CME",
+          "alternativeNames": "CME"
         }
       ],
       "mode": "OFFLINE",
       "venue": {
-        "name": "KLB GROUND",
-        "address": "KLB GROUND",
+        "name": "BPD GROUND",
+        "address": "BPD GROUND",
         "link": "",
         "venueType": "Outdoor",
         "building": null,
         "floor": null,
-        "ground": "6a717bbfbad3214145097b7f",
+        "ground": "6a717bacbad3214145097b7e",
         "roomNo": ""
       },
       "participation": {
@@ -1921,6 +2021,16 @@
       ],
       "department": [
         {
+          "_id": "6b3349969dc62d4cbcdd8cff",
+          "name": "CME",
+          "alternativeNames": "CME"
+        },
+        {
+          "_id": "6b2cf16fb8db723e4ea3a0d5",
+          "name": "CCN",
+          "alternativeNames": "CCN"
+        },
+        {
           "_id": "6a9a9a319b972428eaa3ddc6",
           "alternativeNames": "117",
           "name": "BCA"
@@ -2007,13 +2117,13 @@
       ],
       "mode": "OFFLINE",
       "venue": {
-        "name": "KLB GROUND",
-        "address": "KLB GROUND",
+        "name": "BPD GROUND",
+        "address": "BPD GROUND",
         "link": "",
         "venueType": "Outdoor",
         "building": null,
         "floor": null,
-        "ground": "6a717bbfbad3214145097b7f",
+        "ground": "6a717bacbad3214145097b7e",
         "roomNo": ""
       },
       "participation": {
@@ -2086,6 +2196,16 @@
       ],
       "department": [
         {
+          "_id": "6b3349969dc62d4cbcdd8cff",
+          "name": "CME",
+          "alternativeNames": "CME"
+        },
+        {
+          "_id": "6b2cf16fb8db723e4ea3a0d5",
+          "name": "CCN",
+          "alternativeNames": "CCN"
+        },
+        {
           "_id": "6a9a9a319b972428eaa3ddc6",
           "alternativeNames": "117",
           "name": "BCA"
@@ -2172,13 +2292,13 @@
       ],
       "mode": "OFFLINE",
       "venue": {
-        "name": "KLB GROUND",
-        "address": "KLB GROUND",
+        "name": "BPD GROUND",
+        "address": "BPD GROUND",
         "link": "",
         "venueType": "Outdoor",
         "building": null,
         "floor": null,
-        "ground": "6a717bbfbad3214145097b7f",
+        "ground": "6a717bacbad3214145097b7e",
         "roomNo": ""
       },
       "participation": {
@@ -2218,7 +2338,7 @@
         "key": "1796986397514-c8897396-Dynamic_Track_and_Field_Duo.png"
       },
       "capacity": 100,
-      "registrationCount": 8,
+      "registrationCount": 9,
       "status": "PUBLISHED",
       "createdAt": "2026-12-01T10:58:44.037Z",
       "genderCategories": [
@@ -2249,6 +2369,16 @@
         "One Team From Each College/University (Max .16 Participants)"
       ],
       "department": [
+        {
+          "_id": "6b3349969dc62d4cbcdd8cff",
+          "name": "CME",
+          "alternativeNames": "CME"
+        },
+        {
+          "_id": "6b2cf16fb8db723e4ea3a0d5",
+          "name": "CCN",
+          "alternativeNames": "CCN"
+        },
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
           "alternativeNames": "117",
@@ -2414,6 +2544,16 @@
       ],
       "department": [
         {
+          "_id": "6b3349969dc62d4cbcdd8cff",
+          "name": "CME",
+          "alternativeNames": "CME"
+        },
+        {
+          "_id": "6b2cf16fb8db723e4ea3a0d5",
+          "name": "CCN",
+          "alternativeNames": "CCN"
+        },
+        {
           "_id": "6a9a9a319b972428eaa3ddc6",
           "alternativeNames": "117",
           "name": "BCA"
@@ -2577,6 +2717,16 @@
         "One Men & One Women Team From Each College (Max .12 Participants)"
       ],
       "department": [
+        {
+          "_id": "6b3349969dc62d4cbcdd8cff",
+          "name": "CME",
+          "alternativeNames": "CME"
+        },
+        {
+          "_id": "6b2cf16fb8db723e4ea3a0d5",
+          "name": "CCN",
+          "alternativeNames": "CCN"
+        },
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
           "alternativeNames": "117",
@@ -2880,7 +3030,7 @@
         "key": "1796987316521-921668b1-Split-Scene_Kabaddi_Showdown.png"
       },
       "capacity": 100,
-      "registrationCount": 2,
+      "registrationCount": 3,
       "status": "PUBLISHED",
       "createdAt": "2026-12-03T05:58:37.282Z",
       "sortOrder": 7
@@ -2907,6 +3057,16 @@
         "One Men & One Women Team From Each College (Max .12 Participants)"
       ],
       "department": [
+        {
+          "_id": "6b3349969dc62d4cbcdd8cff",
+          "name": "CME",
+          "alternativeNames": "CME"
+        },
+        {
+          "_id": "6b2cf16fb8db723e4ea3a0d5",
+          "name": "CCN",
+          "alternativeNames": "CCN"
+        },
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
           "alternativeNames": "117",
@@ -3073,6 +3233,16 @@
       ],
       "department": [
         {
+          "_id": "6b3349969dc62d4cbcdd8cff",
+          "name": "CME",
+          "alternativeNames": "CME"
+        },
+        {
+          "_id": "6b2cf16fb8db723e4ea3a0d5",
+          "name": "CCN",
+          "alternativeNames": "CCN"
+        },
+        {
           "_id": "6a9a9a319b972428eaa3ddc6",
           "alternativeNames": "117",
           "name": "BCA"
@@ -3159,13 +3329,13 @@
       ],
       "mode": "OFFLINE",
       "venue": {
-        "name": "KLB GROUND",
-        "address": "KLB GROUND",
+        "name": "BPD GROUND",
+        "address": "BPD GROUND",
         "link": "",
         "venueType": "Outdoor",
         "building": null,
         "floor": null,
-        "ground": "6a717bbfbad3214145097b7f",
+        "ground": "6a717bacbad3214145097b7e",
         "roomNo": ""
       },
       "participation": {
@@ -3236,6 +3406,16 @@
         "Maximum 2 participants from College"
       ],
       "department": [
+        {
+          "_id": "6b3349969dc62d4cbcdd8cff",
+          "name": "CME",
+          "alternativeNames": "CME"
+        },
+        {
+          "_id": "6b2cf16fb8db723e4ea3a0d5",
+          "name": "CCN",
+          "alternativeNames": "CCN"
+        },
         {
           "_id": "6a9a9a319b972428eaa3ddc6",
           "alternativeNames": "117",
