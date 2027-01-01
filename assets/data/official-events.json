@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T02:54:29.667Z",
+  "fetchedAt": "2027-01-01T10:38:00.240Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -1988,7 +1988,7 @@
         "key": "1796988240777-cef293f7-Split-Scene_Athletics_Sprint_Showdown.png"
       },
       "capacity": 100,
-      "registrationCount": 20,
+      "registrationCount": 21,
       "status": "PUBLISHED",
       "createdAt": "2026-11-16T05:18:19.408Z",
       "genderCategories": [
@@ -2163,7 +2163,7 @@
         "key": "1796988306228-55caa795-Split-Scene_Athletics_Relay_Handoff.png"
       },
       "capacity": 100,
-      "registrationCount": 5,
+      "registrationCount": 6,
       "status": "PUBLISHED",
       "createdAt": "2026-12-01T10:11:06.188Z",
       "genderCategories": [
@@ -3030,7 +3030,7 @@
         "key": "1796987316521-921668b1-Split-Scene_Kabaddi_Showdown.png"
       },
       "capacity": 100,
-      "registrationCount": 3,
+      "registrationCount": 4,
       "status": "PUBLISHED",
       "createdAt": "2026-12-03T05:58:37.282Z",
       "sortOrder": 7
