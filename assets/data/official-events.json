@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T10:38:00.240Z",
+  "fetchedAt": "2027-01-01T18:31:13.392Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -759,7 +759,7 @@
         "key": "1795862255824-7dae10d9-Vibrant_Classical_Dance_Solo_Festival_Poster.png"
       },
       "capacity": 100,
-      "registrationCount": 4,
+      "registrationCount": 5,
       "status": "PUBLISHED",
       "createdAt": "2026-11-27T05:26:43.148Z",
       "genderCategories": [
@@ -1048,7 +1048,7 @@
         "key": "1795861252927-426e1f2d-Colours_Youth_Festival__Solo_Dance_Show.png"
       },
       "capacity": 100,
-      "registrationCount": 7,
+      "registrationCount": 8,
       "status": "PUBLISHED",
       "createdAt": "2026-11-27T05:34:17.240Z",
       "genderCategories": [
@@ -1988,7 +1988,7 @@
         "key": "1796988240777-cef293f7-Split-Scene_Athletics_Sprint_Showdown.png"
       },
       "capacity": 100,
-      "registrationCount": 21,
+      "registrationCount": 23,
       "status": "PUBLISHED",
       "createdAt": "2026-11-16T05:18:19.408Z",
       "genderCategories": [
@@ -2163,7 +2163,7 @@
         "key": "1796988306228-55caa795-Split-Scene_Athletics_Relay_Handoff.png"
       },
       "capacity": 100,
-      "registrationCount": 6,
+      "registrationCount": 7,
       "status": "PUBLISHED",
       "createdAt": "2026-12-01T10:11:06.188Z",
       "genderCategories": [
@@ -2338,7 +2338,7 @@
         "key": "1796986397514-c8897396-Dynamic_Track_and_Field_Duo.png"
       },
       "capacity": 100,
-      "registrationCount": 9,
+      "registrationCount": 10,
       "status": "PUBLISHED",
       "createdAt": "2026-12-01T10:58:44.037Z",
       "genderCategories": [
@@ -2865,7 +2865,7 @@
         "key": "1796988102110-c1167cb4-Split-Court_Basketball_Showdown.png"
       },
       "capacity": 100,
-      "registrationCount": 4,
+      "registrationCount": 5,
       "status": "PUBLISHED",
       "createdAt": "2026-12-02T11:12:48.334Z",
       "sortOrder": 6
@@ -3553,7 +3553,7 @@
         "key": "1796987787049-a151c8ac-Championship_Table_Tennis_Doubles_Showdown.png"
       },
       "capacity": 100,
-      "registrationCount": 2,
+      "registrationCount": 5,
       "status": "PUBLISHED",
       "createdAt": "2026-12-03T10:02:50.861Z",
       "sortOrder": 10
