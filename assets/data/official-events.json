@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T18:31:13.392Z",
+  "fetchedAt": "2027-01-02T05:53:29.169Z",
   "source": "https://colours.adityauniversity.in/api/central-events?typeCode=COLORS&academicYear=2026-2027",
   "data": [
     {
@@ -1430,7 +1430,7 @@
         "key": "1795861782029-1c28264a-Colours_Youth_Festival__Solo_Singing.png"
       },
       "capacity": 100,
-      "registrationCount": 21,
+      "registrationCount": 23,
       "status": "PUBLISHED",
       "createdAt": "2026-10-16T04:20:29.180Z",
       "genderCategories": [
@@ -2338,7 +2338,7 @@
         "key": "1796986397514-c8897396-Dynamic_Track_and_Field_Duo.png"
       },
       "capacity": 100,
-      "registrationCount": 10,
+      "registrationCount": 11,
       "status": "PUBLISHED",
       "createdAt": "2026-12-01T10:58:44.037Z",
       "genderCategories": [
